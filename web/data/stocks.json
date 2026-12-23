@@ -697,40 +697,40 @@
     ],
     "series": [
       {
-        "period": "2025-Q3",
+        "period": "FY25-Q3",
         "actual_value": 10.2,
-        "metric_name": "季度净营收 (USD Billion)",
-        "metric_name_en": "Quarterly Net Revenue (USD Billion)"
+        "metric_name": "季度净营收 · 财年截至9月30日 (USD Billion)",
+        "metric_name_en": "Quarterly Net Revenue · FY ends Sep 30 (USD Billion)"
       },
       {
-        "period": "2025-Q4",
+        "period": "FY25-Q4",
         "actual_value": 10.7,
-        "metric_name": "季度净营收 (USD Billion)",
-        "metric_name_en": "Quarterly Net Revenue (USD Billion)"
+        "metric_name": "季度净营收 · 财年截至9月30日 (USD Billion)",
+        "metric_name_en": "Quarterly Net Revenue · FY ends Sep 30 (USD Billion)"
       },
       {
-        "period": "2026-Q1",
+        "period": "FY26-Q1",
         "actual_value": 10.9,
-        "metric_name": "季度净营收 (USD Billion)",
-        "metric_name_en": "Quarterly Net Revenue (USD Billion)"
+        "metric_name": "季度净营收 · 财年截至9月30日 (USD Billion)",
+        "metric_name_en": "Quarterly Net Revenue · FY ends Sep 30 (USD Billion)"
       },
       {
-        "period": "2026-Q2",
+        "period": "FY26-Q2",
         "actual_value": 11.2,
-        "metric_name": "季度净营收 (USD Billion)",
-        "metric_name_en": "Quarterly Net Revenue (USD Billion)"
+        "metric_name": "季度净营收 · 财年截至9月30日 (USD Billion)",
+        "metric_name_en": "Quarterly Net Revenue · FY ends Sep 30 (USD Billion)"
       },
       {
-        "period": "2026-Q3",
+        "period": "FY26-Q3",
         "actual_value": 11.6,
-        "metric_name": "季度净营收 (USD Billion)",
-        "metric_name_en": "Quarterly Net Revenue (USD Billion)"
+        "metric_name": "季度净营收 · 财年截至9月30日 (USD Billion)",
+        "metric_name_en": "Quarterly Net Revenue · FY ends Sep 30 (USD Billion)"
       },
       {
-        "period": "2026-Q4",
+        "period": "FY26-Q4",
         "actual_value": 12.14,
-        "metric_name": "季度净营收 (USD Billion)",
-        "metric_name_en": "Quarterly Net Revenue (USD Billion)"
+        "metric_name": "季度净营收 · 财年截至9月30日 (USD Billion)",
+        "metric_name_en": "Quarterly Net Revenue · FY ends Sep 30 (USD Billion)"
       }
     ],
     "perspectives": {

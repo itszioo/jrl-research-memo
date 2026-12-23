@@ -580,11 +580,13 @@
   function renderEarningsIntel(intel, ticker) {
     var safeTicker = typeof ticker === "string" ? ticker.trim().toUpperCase() : "";
     var briefBase = "./brief.html" + (safeTicker ? "?ticker=" + encodeURIComponent(safeTicker) : "");
-    var hasPanel = Boolean(els.klineIntelPanel && els.klineLayout);
+    var hasPanel = Boolean(els.klineIntelPanel);
     if (!intel || typeof intel !== "object") {
       if (hasPanel) {
         clearNode(els.klineIntelPanel);
         els.klineIntelPanel.hidden = true;
+      }
+      if (els.klineLayout) {
         els.klineLayout.classList.remove("has-intel");
       }
       if (els.lookbackSection) {
@@ -598,7 +600,9 @@
     if (hasPanel) {
       clearNode(els.klineIntelPanel);
       els.klineIntelPanel.hidden = false;
-      els.klineLayout.classList.add("has-intel");
+      if (els.klineLayout) {
+        els.klineLayout.classList.remove("has-intel");
+      }
 
       // Next expected earnings & conference call card
       var next = intel.next_earnings;

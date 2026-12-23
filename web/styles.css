@@ -1656,9 +1656,11 @@ code {
 }
 
 .kline-intel-panel {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
+  margin-top: 16px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  align-items: stretch;
   min-width: 0;
 }
 
@@ -1888,6 +1890,12 @@ code {
 
 @media (max-width: 1024px) {
   .kline-layout.has-intel {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 860px) {
+  .kline-intel-panel {
     grid-template-columns: 1fr;
   }
 }

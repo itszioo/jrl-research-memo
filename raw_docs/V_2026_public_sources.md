@@ -29,12 +29,12 @@
 
 | Fiscal Quarter | Net Revenue (USD Billion) | Source |
 | --- | ---: | --- |
-| 2025-Q3 | 10.20 | Visa Q3 FY2025 Release (`q4cdn.com`) |
-| 2025-Q4 | 10.70 | SEC Filing / Q4 FY2025 Release (`sec.gov`) |
-| 2026-Q1 | 10.90 | Stock Analysis / Investing.com |
-| 2026-Q2 | 11.20 | SEC Filing (`sec.gov`) |
-| 2026-Q3 | 11.60 | Visa Q3 FY2026 Release (`q4cdn.com`) |
-| 2026-Q4 | 12.14 | Stock Analysis / Visa Q4 FY2026 Release |
+| FY25-Q3 | 10.20 | Visa Q3 FY2025 Release (`q4cdn.com`) |
+| FY25-Q4 | 10.70 | SEC Filing / Q4 FY2025 Release (`sec.gov`) |
+| FY26-Q1 | 10.90 | Stock Analysis / Investing.com |
+| FY26-Q2 | 11.20 | SEC Filing (`sec.gov`) |
+| FY26-Q3 | 11.60 | Visa Q3 FY2026 Release (`q4cdn.com`) |
+| FY26-Q4 | 12.14 | Stock Analysis / Visa Q4 FY2026 Release |
 
 ---
 

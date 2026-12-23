@@ -155,6 +155,18 @@
       return year + "-" + String(month).padStart(2, "0") + "E";
     }
 
+    var fyQuarterMatch = text.match(/^FY(\d{2,4})-?Q([1-4])$/i);
+    if (fyQuarterMatch) {
+      var fyYear = parseInt(fyQuarterMatch[1], 10);
+      var fyQ = parseInt(fyQuarterMatch[2], 10) + step;
+      while (fyQ > 4) {
+        fyQ -= 4;
+        fyYear += 1;
+      }
+      var fyYearStr = fyQuarterMatch[1].length === 2 ? String(fyYear).padStart(2, "0") : String(fyYear);
+      return "FY" + fyYearStr + "-Q" + fyQ + "E";
+    }
+
     var quarterMatch = text.match(/^(\d{4})-?Q([1-4])$/i);
     if (quarterMatch) {
       var qYear = parseInt(quarterMatch[1], 10);
@@ -181,7 +193,7 @@
     if (/^\d{4}-\d{2}$/.test(firstPeriod)) {
       return "monthly";
     }
-    if (/^\d{4}-?Q[1-4]$/i.test(firstPeriod)) {
+    if (/^(?:FY)?\d{2,4}-?Q[1-4]$/i.test(firstPeriod)) {
       return "quarterly";
     }
     return "generic";
