@@ -38,6 +38,8 @@
     ohlcvData: null,
     ohlcvLoaded: false,
     ohlcvError: "",
+    activeKlineDate: null,
+    activeScenarioPeriod: null,
     listenersBound: false
   };
 
@@ -296,6 +298,7 @@
   }
 
   function hideKlineTooltip() {
+    state.activeKlineDate = null;
     if (els.klineTooltip) {
       els.klineTooltip.hidden = true;
       clearNode(els.klineTooltip);
@@ -371,12 +374,20 @@
     els.klineTooltip.appendChild(ohlLine);
     els.klineTooltip.appendChild(volLine);
 
-    var xPct = (xSvg / K_W) * 100;
     var yPct = (ySvg / K_H) * 100;
-    var clampedX = Math.max(16, Math.min(84, xPct));
     var placeBelow = yPct < 30;
-
-    els.klineTooltip.style.left = clampedX + "%";
+    if (els.klineStage && els.klineStage.scrollWidth > els.klineStage.clientWidth) {
+      var stageSvgW = els.klineSvg ? (els.klineSvg.getBoundingClientRect().width || els.klineStage.scrollWidth) : els.klineStage.scrollWidth;
+      var rawPx = (xSvg / K_W) * stageSvgW;
+      var minPx = els.klineStage.scrollLeft + 92;
+      var maxPx = els.klineStage.scrollLeft + els.klineStage.clientWidth - 92;
+      var clampedPx = minPx <= maxPx ? Math.max(minPx, Math.min(maxPx, rawPx)) : rawPx;
+      els.klineTooltip.style.left = clampedPx + "px";
+    } else {
+      var xPct = (xSvg / K_W) * 100;
+      var clampedX = Math.max(16, Math.min(84, xPct));
+      els.klineTooltip.style.left = clampedX + "%";
+    }
     els.klineTooltip.style.top = (placeBelow ? yPct + 6 : yPct - 4) + "%";
     els.klineTooltip.style.transform = placeBelow ? "translate(-50%, 0)" : "translate(-50%, -100%)";
     els.klineTooltip.hidden = false;
@@ -709,6 +720,7 @@
       });
 
       function onEnter() {
+        state.activeKlineDate = b.date;
         crosshair.setAttribute("x1", cx.toFixed(1));
         crosshair.setAttribute("x2", cx.toFixed(1));
         crosshair.setAttribute("visibility", "visible");
@@ -724,7 +736,14 @@
 
       hit.addEventListener("mouseenter", onEnter);
       hit.addEventListener("focus", onEnter);
-      hit.addEventListener("click", onEnter);
+      hit.addEventListener("click", function (ev) {
+        ev.stopPropagation();
+        if (state.activeKlineDate === b.date && els.klineTooltip && !els.klineTooltip.hidden) {
+          onLeave();
+        } else {
+          onEnter();
+        }
+      });
       hit.addEventListener("mouseleave", onLeave);
       hit.addEventListener("blur", onLeave);
       els.klineSvg.appendChild(hit);
@@ -744,6 +763,7 @@
 
   // Scenario projection chart (Phase 3)
   function hideTooltip() {
+    state.activeScenarioPeriod = null;
     if (els.tooltip) {
       els.tooltip.hidden = true;
       clearNode(els.tooltip);
@@ -1112,6 +1132,7 @@
       });
 
       function onEnter() {
+        state.activeScenarioPeriod = pt.period;
         dot.setAttribute("r", "5.5");
         showTooltip(pt, cx, cy, meta.unit);
       }
@@ -1123,7 +1144,14 @@
 
       hit.addEventListener("mouseenter", onEnter);
       hit.addEventListener("focus", onEnter);
-      hit.addEventListener("click", onEnter);
+      hit.addEventListener("click", function (ev) {
+        ev.stopPropagation();
+        if (state.activeScenarioPeriod === pt.period && els.tooltip && !els.tooltip.hidden) {
+          onLeave();
+        } else {
+          onEnter();
+        }
+      });
       hit.addEventListener("mouseleave", onLeave);
       hit.addEventListener("blur", onLeave);
 
@@ -1256,6 +1284,23 @@
     if (els.klineStage) {
       els.klineStage.addEventListener("mouseleave", hideKlineTooltip);
     }
+    document.addEventListener("click", function (ev) {
+      if (ev.target && typeof ev.target.closest === "function" && ev.target.closest(".chart-hit-target")) {
+        return;
+      }
+      if (els.tooltip && !els.tooltip.hidden) {
+        hideTooltip();
+      }
+      if (els.klineTooltip && !els.klineTooltip.hidden) {
+        hideKlineTooltip();
+        if (els.klineSvg) {
+          var ch = els.klineSvg.querySelector("line[stroke-dasharray='3 3']");
+          if (ch) {
+            ch.setAttribute("visibility", "hidden");
+          }
+        }
+      }
+    });
     if (window.ResearchI18n && typeof window.ResearchI18n.onChange === "function") {
       window.ResearchI18n.onChange(function () {
         applyModeUI();

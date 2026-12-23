@@ -1647,10 +1647,6 @@ code {
   align-items: start;
 }
 
-.kline-layout.has-intel {
-  grid-template-columns: minmax(0, 1fr) 336px;
-}
-
 .kline-main-col {
   min-width: 0;
 }
@@ -1888,12 +1884,6 @@ code {
   border-color: var(--insuff-border);
 }
 
-@media (max-width: 1024px) {
-  .kline-layout.has-intel {
-    grid-template-columns: 1fr;
-  }
-}
-
 @media (max-width: 860px) {
   .kline-intel-panel {
     grid-template-columns: 1fr;
@@ -2112,5 +2102,339 @@ code {
 @media (max-width: 520px) {
   .brief-kpi-grid {
     grid-template-columns: 1fr;
+  }
+}
+
+/* Stage 5: Mobile Responsive Refinement (<= 768px) */
+@media (max-width: 768px) {
+  html,
+  body {
+    overflow-x: clip;
+  }
+
+  .page-main,
+  .section-block,
+  .metric-card,
+  .chart-canvas-panel,
+  .chart-controls-panel,
+  .perspective-card,
+  .intel-card {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .page-main {
+    padding: 20px 12px 44px;
+  }
+
+  /* Two-row mobile header: brand + actions on row 1, 4-up ticker tabs on row 2 */
+  .header-inner {
+    flex-wrap: wrap;
+    padding: 10px 12px;
+    gap: 8px 10px;
+  }
+
+  .brand-group {
+    flex: 1 1 auto;
+    min-width: 0;
+    gap: 8px;
+  }
+
+  .brand-monogram {
+    width: 40px;
+    height: 32px;
+    font-size: 11.5px;
+  }
+
+  .brand-monogram-sub {
+    font-size: 5.5px;
+  }
+
+  .brand-titles {
+    min-width: 0;
+  }
+
+  .site-title {
+    font-size: 14.5px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .site-subtitle {
+    font-size: 9px;
+    letter-spacing: 0.08em;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .header-actions {
+    flex-shrink: 0;
+    gap: 6px;
+  }
+
+  .header-actions .btn-outline {
+    padding: 6px 9px;
+    font-size: 11.5px;
+    min-height: 32px;
+    white-space: nowrap;
+  }
+
+  .lang-btn {
+    padding: 6px 8px;
+    font-size: 11.5px;
+    min-height: 32px;
+  }
+
+  .ticker-nav {
+    order: 3;
+    flex: 0 0 100%;
+    width: 100%;
+    justify-content: stretch;
+    border-top: 1px solid #edf1f5;
+    padding-top: 8px;
+  }
+
+  .ticker-tabs {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    width: 100%;
+    gap: 6px;
+    padding: 0;
+    overflow-x: visible;
+  }
+
+  .ticker-tab {
+    width: 100%;
+    text-align: center;
+    padding: 8px 4px;
+    min-height: 36px;
+    font-size: 13px;
+    border: 1px solid var(--border-hairline);
+    border-bottom-width: 2px;
+  }
+
+  .ticker-tab[aria-selected="true"] {
+    border-color: var(--gs-blue);
+    border-bottom-color: var(--gs-blue);
+  }
+
+  /* Compact 2-column metrics grid */
+  .metrics-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .metric-card {
+    padding: 12px 11px 10px;
+    gap: 7px;
+  }
+
+  .metric-label {
+    font-size: 11.5px;
+    line-height: 1.35;
+    overflow-wrap: anywhere;
+  }
+
+  .metric-value-row {
+    flex-wrap: wrap;
+    min-height: 30px;
+    gap: 2px 5px;
+  }
+
+  .metric-value {
+    font-size: clamp(18px, 5vw, 23px);
+    line-height: 1.15;
+    overflow-wrap: anywhere;
+  }
+
+  .metric-value--empty {
+    font-size: 12.5px;
+    line-height: 1.35;
+  }
+
+  .metric-unit {
+    font-size: 10.5px;
+  }
+
+  .metric-meta {
+    padding-top: 7px;
+    font-size: 10.5px;
+  }
+
+  .metric-meta-line {
+    flex-wrap: wrap;
+    gap: 2px 6px;
+  }
+
+  .metric-quote-panel {
+    padding: 8px 10px;
+    font-size: 11px;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+  }
+
+  /* Scenario view top-chart / bottom-controls & touch-friendly sliders */
+  .chart-layout {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .chart-section-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .chart-mode-switch {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .chart-mode-btn {
+    padding: 8px 8px;
+    text-align: center;
+  }
+
+  .chart-canvas-panel {
+    padding: 12px 10px 10px;
+  }
+
+  .chart-controls-panel {
+    padding: 14px 12px;
+  }
+
+  .chart-slider {
+    height: 32px;
+    padding: 6px 0;
+    touch-action: pan-y;
+  }
+
+  .chart-slider::-webkit-slider-thumb {
+    width: 22px;
+    height: 22px;
+  }
+
+  .chart-slider::-moz-range-thumb {
+    width: 22px;
+    height: 22px;
+  }
+
+  .chart-reset-btn {
+    min-height: 32px;
+    padding: 5px 12px;
+  }
+
+  /* K-line chart local horizontal scroll so candlesticks & labels stay crisp */
+  #kline-stage {
+    overflow-x: auto;
+    overflow-y: hidden;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 4px;
+  }
+
+  .kline-chart-svg {
+    min-width: 640px;
+    width: 100%;
+    height: auto;
+  }
+
+  .kline-ohlc-bar {
+    gap: 3px 8px;
+    font-size: 11px;
+  }
+
+  /* Compact 2-column Top 20 holdings grid */
+  .holdings-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .holdings-table-wrap {
+    overflow-x: hidden;
+  }
+
+  .holdings-table {
+    table-layout: fixed;
+    width: 100%;
+    font-size: 11px;
+  }
+
+  .holdings-table thead th,
+  .holdings-table tbody td {
+    padding: 6px 4px;
+  }
+
+  .holding-bar-track {
+    display: none;
+  }
+
+  .col-rank,
+  .holding-rank {
+    width: 22px;
+    font-size: 10px;
+  }
+
+  .col-ticker,
+  .holding-ticker {
+    width: 44px;
+    font-size: 11px;
+  }
+
+  .col-name,
+  .holding-name {
+    width: auto;
+    max-width: none;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-size: 10.5px;
+  }
+
+  .col-weight,
+  .holding-weight-cell {
+    width: 46px;
+  }
+
+  .holding-weight-num {
+    min-width: 0;
+    font-size: 11px;
+  }
+
+  /* Full-viewport mobile drawer with sticky header & independent body scroll */
+  .info-drawer {
+    width: 100vw;
+    max-width: 100vw;
+    height: 100dvh;
+    border-left: none;
+  }
+
+  .drawer-header {
+    flex-shrink: 0;
+    position: sticky;
+    top: 0;
+    z-index: 2;
+    background-color: var(--bg-page);
+    padding: 14px 16px;
+  }
+
+  .drawer-close-btn {
+    min-height: 34px;
+    padding: 6px 14px;
+  }
+
+  .drawer-body {
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+    padding: 16px;
+  }
+
+  .footer-inner {
+    padding: 14px 12px;
+    font-size: 11.5px;
   }
 }

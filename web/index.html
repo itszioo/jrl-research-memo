@@ -4,10 +4,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>投资研究观察备忘录</title>
-  <link rel="stylesheet" href="./styles.css?v=20261223i">
-  <script src="./i18n.js?v=20261223i" defer></script>
-  <script src="./chart.js?v=20261223i" defer></script>
-  <script src="./app.js?v=20261223i" defer></script>
+  <link rel="stylesheet" href="./styles.css?v=20261223j">
+  <script src="./i18n.js?v=20261223j" defer></script>
+  <script src="./chart.js?v=20261223j" defer></script>
+  <script src="./app.js?v=20261223j" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -55,7 +55,7 @@
         <span class="updated-meta"><span data-i18n="updatedLabel">数据截止日期：</span><strong id="updated-at" class="tabular-num">—</strong></span>
       </div>
       <h2 id="ticker-name" class="conclusion-title">—</h2>
-      <p id="one-line-summary" class="conclusion-summary">请稍候，正在加载本地研究底稿。</p>
+      <p id="one-line-summary" class="conclusion-summary">请稍候，正在加载研究底稿数据。</p>
     </section>
 
     <section id="metrics-section" class="section-block" aria-labelledby="metrics-heading">
@@ -251,7 +251,7 @@
 
   <footer class="site-footer">
     <div class="footer-inner">
-      <span><span data-i18n="footerLeftPrefix">纯静态离线研究备忘录 · 数据源自本地 </span><code>web/data/stocks.json</code></span>
+      <span data-i18n="footerLeft">纯静态研究备忘录 · 全部指标源自公开归档底稿</span>
       <span data-i18n="footerRight">仅供事实整理与逻辑证伪参考，不构成投资建议</span>
     </div>
   </footer>
@@ -278,10 +278,10 @@
       <section class="drawer-section" aria-labelledby="about-heading">
         <h3 id="about-heading" class="drawer-section-title" data-i18n="aboutHeading">关于本项目</h3>
         <p class="drawer-text" data-i18n="aboutText">
-          本页面为零后端、零登录、零外部依赖的纯静态研究观察备忘录。所有数字均直接读取本地核对后的 web/data/stocks.json，并保留对应的报告周期、底稿文件名与原文摘录供人工抽查。
+          本页面为零后端、零登录、零外部依赖的纯静态研究观察备忘录。全部核心指标均源自公开财报与官方机构披露归档底稿，并完整保留报告周期、来源文件与原文摘录供逐项抽查。
         </p>
         <ul class="drawer-principles">
-          <li><strong data-i18n="principle1Lead">底稿优先：</strong><span data-i18n="principle1Body">每一项数值必须溯源至 raw_docs/ 归档的公开披露文本。</span></li>
+          <li><strong data-i18n="principle1Lead">底稿优先：</strong><span data-i18n="principle1Body">每一项非空数值均可溯源至公开披露归档底稿中的原文摘录。</span></li>
           <li><strong data-i18n="principle2Lead">严格防幻觉：</strong><span data-i18n="principle2Body">底稿缺失的口径一律记为 null 并显示“暂无数据 / 待核实”，不估算、不补全。</span></li>
           <li><strong data-i18n="principle3Lead">可证伪导向：</strong><span data-i18n="principle3Body">每个标的均列出明确的反方证伪红线，确保研究结论可被客观信号推翻。</span></li>
         </ul>
