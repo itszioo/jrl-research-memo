@@ -1,0 +1,1166 @@
+[
+  {
+    "ticker": "SPX",
+    "name": "标普500指数 (S&P 500)",
+    "chain_layer": "美股核心宽基指数 / 大盘基准",
+    "updated_at": "2026-12-22",
+    "one_line_summary": "盈利高增推动前瞻PE回落至16.9倍，高净利率持续性为核心变量。",
+    "metrics": [
+      {
+        "label": "指数收盘点位",
+        "value": 7318.07,
+        "unit": "Points",
+        "period": "2026-12-22",
+        "source_file": "SP500_2026Q4_public_sources.md",
+        "source_quote": "S&P 500 closing price on December 22, 2026: 7,318.07 (-0.42% vs. December 21 close of 7,349.16; CNN / Google Finance).",
+        "label_en": "Index Closing Level"
+      },
+      {
+        "label": "前瞻12个月市盈率 (Forward P/E)",
+        "value": 16.9,
+        "unit": "x",
+        "period": "2026-12-18",
+        "source_file": "SP500_2026Q4_public_sources.md",
+        "source_quote": "FactSet Earnings Insight (December 18, 2026): The forward 12-month P/E ratio for the S&P 500 is 16.9, below the 5-year average (19.7) and 10-year average (19.1).",
+        "label_en": "Forward 12M P/E Ratio"
+      },
+      {
+        "label": "预期营收同比增速",
+        "value": 14.6,
+        "unit": "%",
+        "period": "Q4 2026E",
+        "source_file": "SP500_2026Q4_public_sources.md",
+        "source_quote": "FactSet Earnings Insight (December 18, 2026): The estimated year-over-year revenue growth rate for Q4 2026 stood at 14.6%, above the 5-year average (8.3%) and 10-year average (7.0%).",
+        "label_en": "Est. YoY Revenue Growth"
+      },
+      {
+        "label": "预期盈利同比增速",
+        "value": 29.1,
+        "unit": "%",
+        "period": "Q4 2026E",
+        "source_file": "SP500_2026Q4_public_sources.md",
+        "source_quote": "FactSet Earnings Insight (December 18, 2026): For Q4 2026, the estimated year-over-year earnings growth rate for the S&P 500 is 29.1%.",
+        "label_en": "Est. YoY Earnings Growth"
+      },
+      {
+        "label": "预期净利率",
+        "value": 15.5,
+        "unit": "%",
+        "period": "CY 2026E",
+        "source_file": "SP500_2026Q4_public_sources.md",
+        "source_quote": "FactSet Earnings Insight (December 18, 2026): The estimated net profit margin for the S&P 500 for full-year 2026 was 15.5%, above the 10-year average (11.3%) and 15-year average (10.6%).",
+        "label_en": "Est. Net Profit Margin"
+      },
+      {
+        "label": "指数合并自由现金流",
+        "value": null,
+        "unit": "USD Billion",
+        "period": "2026",
+        "source_file": "SP500_2026Q4_public_sources.md",
+        "source_quote": "公开指数底稿未披露标普500指数口径的合并自由现金流与资本开支绝对值，按防幻觉规则记为 null。",
+        "label_en": "Consolidated Index FCF",
+        "source_quote_en": "Public index reports do not disclose consolidated index-level free cash flow or CapEx; recorded as null under anti-hallucination rules."
+      }
+    ],
+    "series": [
+      {
+        "period": "2026-05",
+        "actual_value": 7580.06,
+        "metric_name": "指数收盘点位 (Points)",
+        "metric_name_en": "Index Closing Level (Points)"
+      },
+      {
+        "period": "2026-06",
+        "actual_value": 7499.36,
+        "metric_name": "指数收盘点位 (Points)",
+        "metric_name_en": "Index Closing Level (Points)"
+      },
+      {
+        "period": "2026-07",
+        "actual_value": 7489.72,
+        "metric_name": "指数收盘点位 (Points)",
+        "metric_name_en": "Index Closing Level (Points)"
+      },
+      {
+        "period": "2026-08",
+        "actual_value": 7686.14,
+        "metric_name": "指数收盘点位 (Points)",
+        "metric_name_en": "Index Closing Level (Points)"
+      },
+      {
+        "period": "2026-09",
+        "actual_value": 7651.54,
+        "metric_name": "指数收盘点位 (Points)",
+        "metric_name_en": "Index Closing Level (Points)"
+      },
+      {
+        "period": "2026-10",
+        "actual_value": 7580.07,
+        "metric_name": "指数收盘点位 (Points)",
+        "metric_name_en": "Index Closing Level (Points)"
+      },
+      {
+        "period": "2026-11",
+        "actual_value": 7344.73,
+        "metric_name": "指数收盘点位 (Points)",
+        "metric_name_en": "Index Closing Level (Points)"
+      },
+      {
+        "period": "2026-12",
+        "actual_value": 7318.07,
+        "metric_name": "指数收盘点位 (Points)",
+        "metric_name_en": "Index Closing Level (Points)"
+      }
+    ],
+    "perspectives": {
+      "buffett": {
+        "name": "巴菲特",
+        "subtitle": "价值与护城河 · 安全边际核查",
+        "status": "pass",
+        "reason": "覆盖美股约80%-83%市值，前瞻PE 16.9倍低于10年均值19.1倍，盈利与净利率表现强劲。",
+        "source_prompt": "sou350121/investment-masters-handbook/investors/warren_buffett.md",
+        "name_en": "Warren Buffett",
+        "subtitle_en": "Moats & Intrinsic Value · Margin of Safety",
+        "reason_en": "Covers ~80%-83% of U.S. market cap; 16.9x forward P/E sits below the 10Y avg (19.1x) with resilient earnings and margins."
+      },
+      "duan_yongping": {
+        "name": "段永平",
+        "subtitle": "本分与商业模式 · 自由现金流核查",
+        "status": "insufficient",
+        "reason": "底稿未披露指数合并自由现金流与资本开支数据，股息率约1.08%-1.12%，缺乏直接现金流折现依据。",
+        "source_prompt": "sou350121/investment-masters-handbook/investors/duan_yongping.md",
+        "name_en": "Duan Yongping",
+        "subtitle_en": "Benfen & Business Model · Free Cash Flow",
+        "reason_en": "Archive lacks consolidated index FCF and CapEx figures; ~1.08%-1.12% dividend yield leaves insufficient cash-flow basis."
+      },
+      "munger": {
+        "name": "芒格",
+        "subtitle": "逆向思维 · 心理偏误与均值回归",
+        "status": "watch",
+        "reason": "2026年预期净利率15.5%远超10年均值11.3%，且科技巨头集中度高，须防范利润率回归。",
+        "source_prompt": "sou350121/investment-masters-handbook/investors/charlie_munger.md",
+        "name_en": "Charlie Munger",
+        "subtitle_en": "Inversion · Biases & Mean Reversion",
+        "reason_en": "2026E net margin of 15.5% sits well above the 10Y avg (11.3%), with high mega-cap concentration risking reversion."
+      },
+      "michael_burry": {
+        "name": "迈克尔·伯里",
+        "subtitle": "大空头原型 · 逆向与泡沫核查",
+        "status": "watch",
+        "reason": "2026E净利率15.5%远超10年均值11.3%且前20大权重占48.01%，缺自由现金流与CapEx核验，警惕盈利周期回撤。",
+        "source_prompt": "sou350121/investment-masters-handbook/investors/michael_burry.md",
+        "name_en": "Michael Burry",
+        "subtitle_en": "Contrarian · Bubble & Stress-Test Review",
+        "reason_en": "15.5% 2026E margin towers over the 11.3% 10Y norm and top 20 hold 48.01%; FCF & CapEx ROI lack verification."
+      },
+      "ray_dalio": {
+        "name": "瑞·达利欧",
+        "subtitle": "桥水创始人 · 周期与风险分散",
+        "status": "insufficient",
+        "reason": "前20大权重占48.01%且覆盖约80%-83%美股市值，但底稿缺实际利率、通胀与信用周期数据，暂不足以判定宏观周期。",
+        "source_prompt": "jazzqi/ray-dalio-skill + sou350121/investment-masters-handbook/investors/ray_dalio.md",
+        "name_en": "Ray Dalio",
+        "subtitle_en": "Bridgewater · Macro Cycles & Risk Parity",
+        "reason_en": "Top 20 account for 48.01% of an ~80%-83% U.S. cap index, but real rates, inflation & credit cycle data are absent."
+      }
+    },
+    "falsification_rules": [
+      "盈利周期证伪：FactSet后续季报跟踪中，标普500连续两个季度实际盈利同比增速跌破5%或转负，证伪AI驱动的高盈利扩张假设。",
+      "利润率回归证伪：标普500年度净利率由2026E的15.5%跌破10年均值11.3%，说明高利润率仅属阶段性景气而非结构性抬升。",
+      "估值安全边际失效：前瞻12个月市盈率在盈利预期下修的同时突破22倍（显著高于5年均值19.7倍），打破当前估值合理逻辑。"
+    ],
+    "top_holdings": {
+      "as_of": "2026-12",
+      "source_file": "SP500_2026Q4_public_sources.md",
+      "source_label": "Stock Analysis (SPY 口径)",
+      "items": [
+        {
+          "rank": 1,
+          "ticker": "AAPL",
+          "name": "Apple Inc.",
+          "weight": 7.85
+        },
+        {
+          "rank": 2,
+          "ticker": "NVDA",
+          "name": "NVIDIA Corporation",
+          "weight": 5.38
+        },
+        {
+          "rank": 3,
+          "ticker": "MSFT",
+          "name": "Microsoft Corporation",
+          "weight": 5.38
+        },
+        {
+          "rank": 4,
+          "ticker": "AMZN",
+          "name": "Amazon.com, Inc.",
+          "weight": 4.19
+        },
+        {
+          "rank": 5,
+          "ticker": "AVGO",
+          "name": "Broadcom Inc.",
+          "weight": 2.94
+        },
+        {
+          "rank": 6,
+          "ticker": "GOOGL",
+          "name": "Alphabet Inc. (Class A)",
+          "weight": 2.71
+        },
+        {
+          "rank": 7,
+          "ticker": "META",
+          "name": "Meta Platforms, Inc.",
+          "weight": 2.57
+        },
+        {
+          "rank": 8,
+          "ticker": "GOOG",
+          "name": "Alphabet Inc. (Class C)",
+          "weight": 2.18
+        },
+        {
+          "rank": 9,
+          "ticker": "TSLA",
+          "name": "Tesla, Inc.",
+          "weight": 1.75
+        },
+        {
+          "rank": 10,
+          "ticker": "BRK.B",
+          "name": "Berkshire Hathaway Inc. (Class B)",
+          "weight": 1.71
+        },
+        {
+          "rank": 11,
+          "ticker": "LLY",
+          "name": "Eli Lilly and Company",
+          "weight": 1.68
+        },
+        {
+          "rank": 12,
+          "ticker": "MU",
+          "name": "Micron Technology, Inc.",
+          "weight": 1.39
+        },
+        {
+          "rank": 13,
+          "ticker": "JPM",
+          "name": "JPMorgan Chase & Co.",
+          "weight": 1.3
+        },
+        {
+          "rank": 14,
+          "ticker": "AMD",
+          "name": "Advanced Micro Devices, Inc.",
+          "weight": 1.24
+        },
+        {
+          "rank": 15,
+          "ticker": "V",
+          "name": "Visa Inc.",
+          "weight": 1.2
+        },
+        {
+          "rank": 16,
+          "ticker": "XOM",
+          "name": "Exxon Mobil Corporation",
+          "weight": 1.03
+        },
+        {
+          "rank": 17,
+          "ticker": "JNJ",
+          "name": "Johnson & Johnson",
+          "weight": 0.97
+        },
+        {
+          "rank": 18,
+          "ticker": "WMT",
+          "name": "Walmart Inc.",
+          "weight": 0.87
+        },
+        {
+          "rank": 19,
+          "ticker": "MA",
+          "name": "Mastercard Incorporated",
+          "weight": 0.85
+        },
+        {
+          "rank": 20,
+          "ticker": "CSCO",
+          "name": "Cisco Systems, Inc.",
+          "weight": 0.82
+        }
+      ],
+      "source_label_en": "Stock Analysis (SPY)"
+    },
+    "name_en": "S&P 500 Index",
+    "chain_layer_en": "U.S. Core Broad Index / Large-Cap Benchmark",
+    "one_line_summary_en": "Strong earnings pulled forward P/E down to 16.9x; margin durability is the key variable.",
+    "falsification_rules_en": [
+      "Earnings cycle falsification: Actual S&P 500 YoY earnings growth falls below 5% or turns negative for two straight quarters in FactSet tracking.",
+      "Margin reversion falsification: Annual net profit margin drops from 15.5% (2026E) below the 10-year average of 11.3%.",
+      "Valuation safety failure: Forward 12M P/E exceeds 22x (well above the 5Y avg of 19.7x) while earnings estimates are revised lower."
+    ]
+  },
+  {
+    "ticker": "NDX",
+    "name": "纳斯达克100指数 (Nasdaq-100)",
+    "chain_layer": "美股科技成长基准 / 非金融大盘龙头",
+    "updated_at": "2026-12-22",
+    "one_line_summary": "科技占比68%且Q3盈利大增53.1%，AI资本开支回报与波动为核心变量。",
+    "metrics": [
+      {
+        "label": "指数收盘点位",
+        "value": 27528.26,
+        "unit": "Points",
+        "period": "2026-12-22",
+        "source_file": "NDX_2026Q4_public_sources.md",
+        "source_quote": "Nasdaq-100 (NDX) closing price on December 22, 2026: 27,528.26 (-1.33% for the session; Business Insider Markets; December 21 close: 27,748.21 per Nasdaq Global Index Watch).",
+        "label_en": "Index Closing Level"
+      },
+      {
+        "label": "滚动市盈率 (Trailing P/E)",
+        "value": 28.61,
+        "unit": "x",
+        "period": "2026-11-30",
+        "source_file": "NDX_2026Q4_public_sources.md",
+        "source_quote": "Siblis Research (November 2026): Nasdaq-100 trailing P/E multiple stood at 28.61x at the close of November 2026.",
+        "label_en": "Trailing P/E Ratio"
+      },
+      {
+        "label": "前瞻市盈率 (Forward P/E)",
+        "value": 19.97,
+        "unit": "x",
+        "period": "2026-11-30",
+        "source_file": "NDX_2026Q4_public_sources.md",
+        "source_quote": "Siblis Research (November 2026): Nasdaq-100 Forward P/E Ratio was 19.97x, with implied earnings growth of +43.3% and CAPE ratio of 50.90.",
+        "label_en": "Forward P/E Ratio"
+      },
+      {
+        "label": "盈利同比增速",
+        "value": 53.1,
+        "unit": "%",
+        "period": "Q3 2026",
+        "source_file": "NDX_2026Q4_public_sources.md",
+        "source_quote": "Nasdaq index commentary (late 2026): The Nasdaq-100 posted robust year-over-year Q3 2026 earnings growth tracking around 53.1% YoY.",
+        "label_en": "YoY Earnings Growth"
+      },
+      {
+        "label": "科技板块权重",
+        "value": 68,
+        "unit": "%",
+        "period": "Q3 2026",
+        "source_file": "NDX_2026Q4_public_sources.md",
+        "source_quote": "Nasdaq-100 Q3 2026 Factsheet (nasdaq.com): Technology sector weight ~68%, Consumer Discretionary ~15.1%, Telecommunications ~5.9%; top holdings NVDA ~8.36%, AAPL ~7.38%, MSFT ~5.78%, MU ~5.04%, AMD ~4.19%, AMZN ~4.08%.",
+        "label_en": "Technology Sector Weight"
+      },
+      {
+        "label": "指数合并自由现金流",
+        "value": null,
+        "unit": "USD Billion",
+        "period": "2026",
+        "source_file": "NDX_2026Q4_public_sources.md",
+        "source_quote": "公开指数底稿未披露纳斯达克100指数口径的合并自由现金流与资本开支绝对值，按防幻觉规则记为 null。",
+        "label_en": "Consolidated Index FCF",
+        "source_quote_en": "Public index reports do not disclose consolidated index-level free cash flow or CapEx; recorded as null under anti-hallucination rules."
+      }
+    ],
+    "series": [
+      {
+        "period": "2026-05",
+        "actual_value": 30333.18,
+        "metric_name": "指数收盘点位 (Points)",
+        "metric_name_en": "Index Closing Level (Points)"
+      },
+      {
+        "period": "2026-06",
+        "actual_value": 30276.35,
+        "metric_name": "指数收盘点位 (Points)",
+        "metric_name_en": "Index Closing Level (Points)"
+      },
+      {
+        "period": "2026-07",
+        "actual_value": 28274.2,
+        "metric_name": "指数收盘点位 (Points)",
+        "metric_name_en": "Index Closing Level (Points)"
+      },
+      {
+        "period": "2026-08",
+        "actual_value": 29456.97,
+        "metric_name": "指数收盘点位 (Points)",
+        "metric_name_en": "Index Closing Level (Points)"
+      },
+      {
+        "period": "2026-09",
+        "actual_value": 30408.5,
+        "metric_name": "指数收盘点位 (Points)",
+        "metric_name_en": "Index Closing Level (Points)"
+      },
+      {
+        "period": "2026-10",
+        "actual_value": 28384.85,
+        "metric_name": "指数收盘点位 (Points)",
+        "metric_name_en": "Index Closing Level (Points)"
+      },
+      {
+        "period": "2026-11",
+        "actual_value": 27065.43,
+        "metric_name": "指数收盘点位 (Points)",
+        "metric_name_en": "Index Closing Level (Points)"
+      },
+      {
+        "period": "2026-12",
+        "actual_value": 27528.26,
+        "metric_name": "指数收盘点位 (Points)",
+        "metric_name_en": "Index Closing Level (Points)"
+      }
+    ],
+    "perspectives": {
+      "buffett": {
+        "name": "巴菲特",
+        "subtitle": "价值与护城河 · 安全边际核查",
+        "status": "watch",
+        "reason": "Q3盈利增速53.1%且前瞻PE回落至19.97倍，但科技权重高达68%且CAPE达50.9倍，波动偏大。",
+        "source_prompt": "sou350121/investment-masters-handbook/investors/warren_buffett.md",
+        "name_en": "Warren Buffett",
+        "subtitle_en": "Moats & Intrinsic Value · Margin of Safety",
+        "reason_en": "Q3 earnings jumped 53.1% and forward P/E cooled to 19.97x, but 68% tech weight and 50.9x CAPE heighten volatility."
+      },
+      "duan_yongping": {
+        "name": "段永平",
+        "subtitle": "本分与商业模式 · 自由现金流核查",
+        "status": "insufficient",
+        "reason": "底稿缺少指数合并自由现金流与AI数据中心资本开支回报数据，股息率约0.6%，暂不足以判断。",
+        "source_prompt": "sou350121/investment-masters-handbook/investors/duan_yongping.md",
+        "name_en": "Duan Yongping",
+        "subtitle_en": "Benfen & Business Model · Free Cash Flow",
+        "reason_en": "Missing consolidated FCF and AI data-center CapEx return figures; ~0.6% dividend yield is insufficient to evaluate."
+      },
+      "munger": {
+        "name": "芒格",
+        "subtitle": "逆向思维 · 心理偏误与均值回归",
+        "status": "watch",
+        "reason": "前六大权重股高度集中于AI与硬件，2026年11月已现AI开支疲劳回调，需警惕周期与监管风险。",
+        "source_prompt": "sou350121/investment-masters-handbook/investors/charlie_munger.md",
+        "name_en": "Charlie Munger",
+        "subtitle_en": "Inversion · Biases & Mean Reversion",
+        "reason_en": "Top six holdings cluster heavily in AI and hardware; Nov 2026 already showed CapEx-fatigue pullback and regulatory risk."
+      },
+      "michael_burry": {
+        "name": "迈克尔·伯里",
+        "subtitle": "大空头原型 · 逆向与泡沫核查",
+        "status": "watch",
+        "reason": "CAPE达50.9倍且前六大权重集中于AI与硬件，2026年11月现开支疲劳回调，缺自由现金流与CapEx验证，警惕回撤。",
+        "source_prompt": "sou350121/investment-masters-handbook/investors/michael_burry.md",
+        "name_en": "Michael Burry",
+        "subtitle_en": "Contrarian · Bubble & Stress-Test Review",
+        "reason_en": "50.9x CAPE and heavy AI/hardware concentration saw a Nov 2026 pullback; lacks FCF and CapEx payback proof."
+      },
+      "ray_dalio": {
+        "name": "瑞·达利欧",
+        "subtitle": "桥水创始人 · 周期与风险分散",
+        "status": "insufficient",
+        "reason": "科技权重68%且CAPE达50.9倍，资产高度集中偏离风险平价原则；但底稿缺实际利率、通胀与信用周期数据，暂不足以判定。",
+        "source_prompt": "jazzqi/ray-dalio-skill + sou350121/investment-masters-handbook/investors/ray_dalio.md",
+        "name_en": "Ray Dalio",
+        "subtitle_en": "Bridgewater · Macro Cycles & Risk Parity",
+        "reason_en": "68% tech weight and 50.9x CAPE deviate sharply from risk parity; archive lacks real rates, inflation & credit data."
+      }
+    },
+    "falsification_rules": [
+      "AI资本开支回报证伪：纳斯达克100季度盈利同比增速从Q3的53.1%骤降至10%以下，同时大型科技股AI数据中心资本开支继续失控扩张。",
+      "头部集中度反噬：科技板块（权重68%）或前六大权重股（NVDA/AAPL/MSFT/MU/AMD/AMZN）出现系统性盈利下修，拖累指数较前高回撤超25%。",
+      "估值溢价崩塌：在利率重回上行或监管收紧背景下，纳斯达克100相对标普500的前瞻估值溢价收窄且盈利增速不再领先，削弱高波动配置价值。"
+    ],
+    "top_holdings": {
+      "as_of": "2026-12-22",
+      "source_file": "NDX_2026Q4_public_sources.md",
+      "source_label": "Stock Analysis (QQQ 口径)",
+      "items": [
+        {
+          "rank": 1,
+          "ticker": "AAPL",
+          "name": "Apple Inc.",
+          "weight": 8.34
+        },
+        {
+          "rank": 2,
+          "ticker": "MSFT",
+          "name": "Microsoft Corporation",
+          "weight": 5.7
+        },
+        {
+          "rank": 3,
+          "ticker": "NVDA",
+          "name": "NVIDIA Corporation",
+          "weight": 5.44
+        },
+        {
+          "rank": 4,
+          "ticker": "AMZN",
+          "name": "Amazon.com, Inc.",
+          "weight": 4.93
+        },
+        {
+          "rank": 5,
+          "ticker": "MU",
+          "name": "Micron Technology, Inc.",
+          "weight": 4.04
+        },
+        {
+          "rank": 6,
+          "ticker": "META",
+          "name": "Meta Platforms, Inc.",
+          "weight": 3.64
+        },
+        {
+          "rank": 7,
+          "ticker": "AMD",
+          "name": "Advanced Micro Devices, Inc.",
+          "weight": 3.59
+        },
+        {
+          "rank": 8,
+          "ticker": "TSLA",
+          "name": "Tesla, Inc.",
+          "weight": 3.45
+        },
+        {
+          "rank": 9,
+          "ticker": "AVGO",
+          "name": "Broadcom Inc.",
+          "weight": 3.1
+        },
+        {
+          "rank": 10,
+          "ticker": "SPCX",
+          "name": "Space Exploration Technologies Corp. (SpaceX)",
+          "weight": 2.98
+        },
+        {
+          "rank": 11,
+          "ticker": "GOOGL",
+          "name": "Alphabet Inc. (Class A)",
+          "weight": 2.85
+        },
+        {
+          "rank": 12,
+          "ticker": "WMT",
+          "name": "Walmart Inc.",
+          "weight": 2.76
+        },
+        {
+          "rank": 13,
+          "ticker": "GOOG",
+          "name": "Alphabet Inc. (Class C)",
+          "weight": 2.65
+        },
+        {
+          "rank": 14,
+          "ticker": "CSCO",
+          "name": "Cisco Systems, Inc.",
+          "weight": 2.38
+        },
+        {
+          "rank": 15,
+          "ticker": "PLTR",
+          "name": "Palantir Technologies Inc.",
+          "weight": 2.19
+        },
+        {
+          "rank": 16,
+          "ticker": "COST",
+          "name": "Costco Wholesale Corporation",
+          "weight": 2.15
+        },
+        {
+          "rank": 17,
+          "ticker": "PANW",
+          "name": "Palo Alto Networks, Inc.",
+          "weight": 1.86
+        },
+        {
+          "rank": 18,
+          "ticker": "INTC",
+          "name": "Intel Corporation",
+          "weight": 1.38
+        },
+        {
+          "rank": 19,
+          "ticker": "TXN",
+          "name": "Texas Instruments Incorporated",
+          "weight": 1.23
+        },
+        {
+          "rank": 20,
+          "ticker": "NFLX",
+          "name": "Netflix, Inc.",
+          "weight": 1.22
+        }
+      ],
+      "source_label_en": "Stock Analysis (QQQ)"
+    },
+    "name_en": "Nasdaq-100 Index",
+    "chain_layer_en": "U.S. Tech Growth Benchmark / Non-Financial Large-Caps",
+    "one_line_summary_en": "Tech accounts for 68% with +53.1% Q3 earnings; AI CapEx payback and volatility drive risk.",
+    "falsification_rules_en": [
+      "AI CapEx ROI falsification: Quarterly YoY earnings growth plunges from 53.1% (Q3) below 10% while mega-cap AI CapEx keeps accelerating.",
+      "Concentration backlash: Systemic earnings downgrades across tech (68% weight) or top six holdings trigger a >25% drawdown from peak.",
+      "Premium collapse: Higher rates or tighter regulation compress forward P/E premium vs. S&P 500 as earnings leadership fades."
+    ]
+  },
+  {
+    "ticker": "V",
+    "name": "维萨 (Visa Inc.)",
+    "chain_layer": "全球支付清算网络 / 金融基础设施双寡头",
+    "updated_at": "2026-12-22",
+    "one_line_summary": "FY26营收459亿美元且FCF达221亿，高现金流网络护城河稳固，估值约35倍。",
+    "metrics": [
+      {
+        "label": "净营收 (Net Revenue)",
+        "value": 45.9,
+        "unit": "USD Billion",
+        "period": "FY2026",
+        "source_file": "V_2026_public_sources.md",
+        "source_quote": "Visa FY2026 Earnings Release (q4cdn.com, ended Sep 30, 2026): Full-year FY2026 Net Revenue reached $45.9 billion (+15% nominal, +14% constant-dollar YoY).",
+        "label_en": "Net Revenue"
+      },
+      {
+        "label": "营业利润率 (Operating Margin)",
+        "value": 61.24,
+        "unit": "%",
+        "period": "FY2026",
+        "source_file": "V_2026_public_sources.md",
+        "source_quote": "Visa FY2026 Financial Results: Operating Margin stood at 61.24% (operating income of $28.1 billion on $45.9 billion net revenue).",
+        "label_en": "Operating Margin"
+      },
+      {
+        "label": "经营现金流 (Operating Cash Flow)",
+        "value": 23.73,
+        "unit": "USD Billion",
+        "period": "FY2026",
+        "source_file": "V_2026_public_sources.md",
+        "source_quote": "Visa FY2026 Financial Results: Operating Cash Flow was $23.728 billion ($23.7 billion).",
+        "label_en": "Operating Cash Flow"
+      },
+      {
+        "label": "自由现金流 (Free Cash Flow)",
+        "value": 22.1,
+        "unit": "USD Billion",
+        "period": "FY2026",
+        "source_file": "V_2026_public_sources.md",
+        "source_quote": "Visa FY2026 Financial Results: Free Cash Flow reached $22.1 billion (operating cash flow of $23.7 billion minus ~$1.7 billion CapEx).",
+        "label_en": "Free Cash Flow"
+      },
+      {
+        "label": "资本开支 (CapEx)",
+        "value": 1.7,
+        "unit": "USD Billion",
+        "period": "FY2026",
+        "source_file": "V_2026_public_sources.md",
+        "source_quote": "Visa FY2026 Financial Results: Capital Expenditures (CapEx) were approximately $1.7 billion.",
+        "label_en": "Capital Expenditures (CapEx)"
+      },
+      {
+        "label": "GAAP 净利润 (Net Income)",
+        "value": 23.5,
+        "unit": "USD Billion",
+        "period": "FY2026",
+        "source_file": "V_2026_public_sources.md",
+        "source_quote": "Visa FY2026 Earnings Release (q4cdn.com): GAAP Net Income was $23.5 billion ($23.504 billion, up 17% YoY); Non-GAAP Net Income was $25.3 billion.",
+        "label_en": "GAAP Net Income"
+      }
+    ],
+    "series": [
+      {
+        "period": "2025-Q3",
+        "actual_value": 10.2,
+        "metric_name": "季度净营收 (USD Billion)",
+        "metric_name_en": "Quarterly Net Revenue (USD Billion)"
+      },
+      {
+        "period": "2025-Q4",
+        "actual_value": 10.7,
+        "metric_name": "季度净营收 (USD Billion)",
+        "metric_name_en": "Quarterly Net Revenue (USD Billion)"
+      },
+      {
+        "period": "2026-Q1",
+        "actual_value": 10.9,
+        "metric_name": "季度净营收 (USD Billion)",
+        "metric_name_en": "Quarterly Net Revenue (USD Billion)"
+      },
+      {
+        "period": "2026-Q2",
+        "actual_value": 11.2,
+        "metric_name": "季度净营收 (USD Billion)",
+        "metric_name_en": "Quarterly Net Revenue (USD Billion)"
+      },
+      {
+        "period": "2026-Q3",
+        "actual_value": 11.6,
+        "metric_name": "季度净营收 (USD Billion)",
+        "metric_name_en": "Quarterly Net Revenue (USD Billion)"
+      },
+      {
+        "period": "2026-Q4",
+        "actual_value": 12.14,
+        "metric_name": "季度净营收 (USD Billion)",
+        "metric_name_en": "Quarterly Net Revenue (USD Billion)"
+      }
+    ],
+    "perspectives": {
+      "buffett": {
+        "name": "巴菲特",
+        "subtitle": "价值与护城河 · 安全边际核查",
+        "status": "pass",
+        "reason": "FY26净营收459亿美元、营业利润率61.24%且FCF达221亿美元，支付网络护城河深厚，唯35倍PE安全边际需留心。",
+        "source_prompt": "sou350121/investment-masters-handbook/investors/warren_buffett.md",
+        "name_en": "Warren Buffett",
+        "subtitle_en": "Moats & Intrinsic Value · Margin of Safety",
+        "reason_en": "FY26 revenue hit $45.9B, 61.24% margin and $22.1B FCF confirm a wide moat, though ~35x P/E warrants valuation discipline."
+      },
+      "duan_yongping": {
+        "name": "段永平",
+        "subtitle": "本分与商业模式 · 自由现金流核查",
+        "status": "pass",
+        "reason": "轻资产清算网络商业模式极简清晰，FY26自由现金流221亿美元、CapEx仅17亿美元，现金创造能力极强。",
+        "source_prompt": "sou350121/investment-masters-handbook/investors/duan_yongping.md",
+        "name_en": "Duan Yongping",
+        "subtitle_en": "Benfen & Business Model · Free Cash Flow",
+        "reason_en": "Asset-light clearing network is simple and durable; $22.1B FCF on just $1.7B CapEx shows exceptional cash conversion."
+      },
+      "munger": {
+        "name": "芒格",
+        "subtitle": "逆向思维 · 心理偏误与均值回归",
+        "status": "watch",
+        "reason": "61.24%超额利润率与双寡头格局极具吸引力，但滚动PE约35.4倍偏高，须防反垄断监管与费率下压。",
+        "source_prompt": "sou350121/investment-masters-handbook/investors/charlie_munger.md",
+        "name_en": "Charlie Munger",
+        "subtitle_en": "Inversion · Biases & Mean Reversion",
+        "reason_en": "A 61.24% operating margin and duopoly are compelling, but ~35.4x P/E faces antitrust and fee-cap tail risks."
+      },
+      "michael_burry": {
+        "name": "迈克尔·伯里",
+        "subtitle": "大空头原型 · 逆向与泡沫核查",
+        "status": "watch",
+        "reason": "现金流与CapEx比例优异，但股价438.82美元对应约35.4倍滚动PE估值偏贵，若消费放缓易触发杀估值。",
+        "source_prompt": "sou350121/investment-masters-handbook/investors/michael_burry.md",
+        "name_en": "Michael Burry",
+        "subtitle_en": "Contrarian · Bubble & Stress-Test Review",
+        "reason_en": "FCF-to-CapEx ratio is strong, yet $438.82 at ~35.4x trailing P/E leaves little cushion if spending cools."
+      },
+      "ray_dalio": {
+        "name": "瑞·达利欧",
+        "subtitle": "桥水创始人 · 周期与风险分散",
+        "status": "insufficient",
+        "reason": "营收受益名义消费增长具备一定抗通胀性，但底稿缺跨境消费弹性、实际利率与居民信用违约周期数据，暂不足以判定。",
+        "source_prompt": "jazzqi/ray-dalio-skill + sou350121/investment-masters-handbook/investors/ray_dalio.md",
+        "name_en": "Ray Dalio",
+        "subtitle_en": "Bridgewater · Macro Cycles & Risk Parity",
+        "reason_en": "Nominal spending tailwinds offer modest inflation buffer, but cross-border, real-rate & credit-default data are missing."
+      }
+    },
+    "falsification_rules": [
+      "护城河侵蚀证伪：受各国监管降费或实时支付/稳定币替代冲击，Visa 年度营业利润率跌破 55% 或净营收增速连续两季低于 5%。",
+      "现金流质量恶化：年度自由现金流转化率（FCF/净利润）跌破 80%，或因诉讼和解与技术重投入导致 CapEx 连续跃升至 35 亿美元以上。",
+      "估值泡沫证伪：在季度净营收增速回落至个位数背景下，滚动市盈率仍维持 35 倍以上，打破高估值靠双位数增长消化的逻辑。"
+    ],
+    "name_en": "Visa Inc.",
+    "chain_layer_en": "Global Payment Network / Financial Infrastructure Duopoly",
+    "one_line_summary_en": "FY26 revenue $45.9B and FCF $22.1B underpin a wide network moat at ~35x trailing P/E.",
+    "falsification_rules_en": [
+      "Moat erosion: Regulatory fee caps or real-time/stablecoin alternatives push annual operating margin below 55% or revenue growth under 5% for two quarters.",
+      "Cash-flow deterioration: FCF conversion (FCF / Net Income) drops below 80%, or litigation/tech spend lifts CapEx above $3.5B.",
+      "Multiple fragility: Quarterly revenue growth slips to single digits while trailing P/E stays above 35x, breaking growth-driven multiple support."
+    ],
+    "earnings_intel": {
+      "next_earnings": {
+        "quarter": "Q1 FY2027",
+        "date": "2027-01-28",
+        "date_status": "estimated",
+        "session": "美股盘后（预计）",
+        "session_en": "After Market Close (Est.)",
+        "call_note": "以 Visa IR 官方日历最终确认时间为准。",
+        "call_note_en": "Subject to final confirmation on Visa IR Events Calendar.",
+        "watchpoints": [
+          "FY27 假日季跨境交易与美国消费增速是否守住双位数",
+          "BioCatch 并表后的增值服务 (VAS) 增长与 OpEx 影响",
+          "MDL 1720 和解案与诉讼准备金最新进展"
+        ],
+        "watchpoints_en": [
+          "Holiday-quarter cross-border & U.S. payments volume durability",
+          "VAS revenue momentum and OpEx impact post-BioCatch close",
+          "Updates on MDL 1720 swipe-fee settlement and litigation provisions"
+        ]
+      },
+      "last_call": {
+        "title": "Q4 & FY2026 财报电话会",
+        "title_en": "Q4 & FY2026 Earnings Call",
+        "date": "2026-10-27",
+        "source_file": "V_2026_public_sources.md",
+        "highlights": [
+          "Q4 净营收 $12.1B (+13%)，Non-GAAP EPS $3.48 (+17%)，全年营收约 $45.9B–$46B (+15%)。",
+          "跨境交易量（除欧洲内）同比 +14%：旅游 +13%，跨境电商 +17%。",
+          "全球支付量 +9%（美国 +10%），处理笔数 742 亿笔 (+10%)；增值服务 (VAS) 营收大增 31% 至 $4B。",
+          "FY27 指引为低双位数营收与调整后运营费用增长；季度股息 +16% 至 $0.78，FY26 回购 $20.5B。"
+        ],
+        "highlights_en": [
+          "Q4 net revenue $12.1B (+13% YoY), Non-GAAP EPS $3.48 (+17%); FY26 revenue ~$45.9B–$46B (+15%).",
+          "Cross-border volume (ex-intra-Europe) +14% constant-dollar YoY (travel +13%, e-commerce +17%).",
+          "Global payments volume +9% (U.S. +10%), 74.2B processed txns (+10%); VAS jumped +31% to $4B.",
+          "FY27 initial guide: low double-digit revenue & adj. OpEx growth; dividend +16% to $0.78, buybacks $20.5B."
+        ]
+      },
+      "lookback_12m": {
+        "period": "2025-12 至 2026-12",
+        "period_en": "Dec 2025 – Dec 2026",
+        "source_file": "V_2026_public_sources.md",
+        "items": [
+          {
+            "date": "2026-11",
+            "category": "监管雷点",
+            "category_en": "Regulatory Risk",
+            "event": "MDL 1720 约 380 亿美元商户刷卡费和解案最终听证，超 1,000 家商户反对。",
+            "event_en": "Final hearing on revised $38B MDL 1720 swipe-fee settlement; >1,000 merchants objected.",
+            "status": "pending",
+            "status_label": "尚未兑现 · 待裁决",
+            "status_label_en": "Pending Ruling",
+            "outcome": "若法官驳回和解协议，案件将在 2027 年进入联邦庭审；暂未压降当期盈利。",
+            "outcome_en": "If rejected, moves to 2027 federal trial; no immediate hit to FY26 earnings."
+          },
+          {
+            "date": "2026",
+            "category": "立法雷点",
+            "category_en": "Legislative Risk",
+            "event": "《信用卡竞争法案》(CCCA) 拟强制双网络路由，获高层表态支持。",
+            "event_en": "Bipartisan Credit Card Competition Act (CCCA) pushed dual-network routing with political backing.",
+            "status": "mitigated",
+            "status_label": "尚未兑现 · 停滞中",
+            "status_label_en": "Stalled",
+            "outcome": "截至 2026 年底仍卡在委员会阶段未单独表决，未形成实质费率压制。",
+            "outcome_en": "Remained stalled in committee through late 2026 without a standalone floor vote."
+          },
+          {
+            "date": "2026",
+            "category": "司法与计提",
+            "category_en": "Litigation",
+            "event": "DOJ 借记卡反垄断案持续；Q2 FY26 计提 $311M 诉讼准备金及参与 $167.5M ATM 和解。",
+            "event_en": "DOJ debit antitrust case continued; $311M Q2 FY26 provision and $167.5M ATM settlement.",
+            "status": "partial",
+            "status_label": "部分兑现 · 已计提",
+            "status_label_en": "Partially Realized",
+            "outcome": "局部诉讼费用与和解已计提，核心清算网络市占暂未出现结构性分流。",
+            "outcome_en": "Discrete charges provisioned; core debit/credit network volumes remained resilient."
+          },
+          {
+            "date": "2026-12",
+            "category": "并购公告",
+            "category_en": "M&A",
+            "event": "12-01 完成 $2.4B 现金收购 BioCatch；02 月完成 $1.5B 收购 Prisma/Newpay。",
+            "event_en": "Closed $2.4B BioCatch deal (Dec 1) and $1.5B Prisma/Newpay deal (Feb 2026).",
+            "status": "realized",
+            "status_label": "已兑现 · 已交割",
+            "status_label_en": "Completed",
+            "outcome": "补强实时反欺诈与拉美清算基建，支撑 VAS 营收 Q4 同比 +31%。",
+            "outcome_en": "Expanded fraud-defense and LatAm rails, reinforcing +31% Q4 VAS growth."
+          },
+          {
+            "date": "2026-10",
+            "category": "股东回报",
+            "category_en": "Capital Return",
+            "event": "季度股息上调 16% 至 $0.78/股；FY26 回购 $20.5B（剩余授权 $24.4B）。",
+            "event_en": "Raised quarterly dividend +16% to $0.78/sh; repurchased $20.5B in FY26 ($24.4B left).",
+            "status": "realized",
+            "status_label": "已兑现 · 持续执行",
+            "status_label_en": "Executed",
+            "outcome": "由 FY26 充沛自由现金流 ($22.1B) 支撑，持续兑现每股回报。",
+            "outcome_en": "Fully backed by $22.1B FY26 FCF supporting ongoing per-share compounding."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "ticker": "MA",
+    "name": "万事达 (Mastercard Inc.)",
+    "chain_layer": "全球支付清算网络 / 金融基础设施双寡头",
+    "updated_at": "2026-12-22",
+    "one_line_summary": "Q3营收98.1亿美元增14%、营业利润率59.8%，轻资产高FCF，PE约33倍。",
+    "metrics": [
+      {
+        "label": "季度净营收 (Net Revenue)",
+        "value": 9.81,
+        "unit": "USD Billion",
+        "period": "Q3 2026",
+        "source_file": "MA_2026_public_sources.md",
+        "source_quote": "Mastercard Q3 2026 Earnings Release (q4cdn.com, ended Sep 30, 2026): Q3 2026 Net Revenue was $9.807 billion ($9.8 billion), up 14% YoY.",
+        "label_en": "Quarterly Net Revenue"
+      },
+      {
+        "label": "GAAP 营业利润率 (Operating Margin)",
+        "value": 59.8,
+        "unit": "%",
+        "period": "Q3 2026",
+        "source_file": "MA_2026_public_sources.md",
+        "source_quote": "Mastercard Q3 2026 Earnings Release (q4cdn.com / sec.gov): GAAP Operating Margin was 59.8% (Adjusted Non-GAAP Operating Margin 60.5%).",
+        "label_en": "GAAP Operating Margin"
+      },
+      {
+        "label": "季度经营现金流 (Operating Cash Flow)",
+        "value": 5.09,
+        "unit": "USD Billion",
+        "period": "Q3 2026",
+        "source_file": "MA_2026_public_sources.md",
+        "source_quote": "Mastercard Q3 2026 Cash Flow Data: Q3 2026 Operating Cash Flow was approximately $5.09 billion (-10.2% YoY).",
+        "label_en": "Quarterly Operating Cash Flow"
+      },
+      {
+        "label": "季度自由现金流 (Free Cash Flow)",
+        "value": 4.87,
+        "unit": "USD Billion",
+        "period": "Q3 2026",
+        "source_file": "MA_2026_public_sources.md",
+        "source_quote": "Mastercard Q3 2026 Cash Flow Data: Q3 2026 Free Cash Flow was approximately $4.87 billion (operating cash flow minus CapEx).",
+        "label_en": "Quarterly Free Cash Flow"
+      },
+      {
+        "label": "季度资本开支 (CapEx)",
+        "value": 222,
+        "unit": "USD Million",
+        "period": "Q3 2026",
+        "source_file": "MA_2026_public_sources.md",
+        "source_quote": "Mastercard Q3 2026 Cash Flow Data: Q3 2026 Capital Expenditures (CapEx) were $222 million (+24.7% YoY).",
+        "label_en": "Quarterly CapEx"
+      },
+      {
+        "label": "季度 GAAP 净利润 (Net Income)",
+        "value": 4.63,
+        "unit": "USD Billion",
+        "period": "Q3 2026",
+        "source_file": "MA_2026_public_sources.md",
+        "source_quote": "Mastercard Q3 2026 Earnings Release (q4cdn.com): GAAP Net Income reached $4.63 billion ($4.6 billion, +18% YoY; Adjusted $4.7 billion).",
+        "label_en": "Quarterly GAAP Net Income"
+      }
+    ],
+    "series": [
+      {
+        "period": "2025-Q1",
+        "actual_value": 7.25,
+        "metric_name": "季度净营收 (USD Billion)",
+        "metric_name_en": "Quarterly Net Revenue (USD Billion)"
+      },
+      {
+        "period": "2025-Q2",
+        "actual_value": 8.13,
+        "metric_name": "季度净营收 (USD Billion)",
+        "metric_name_en": "Quarterly Net Revenue (USD Billion)"
+      },
+      {
+        "period": "2025-Q3",
+        "actual_value": 8.6,
+        "metric_name": "季度净营收 (USD Billion)",
+        "metric_name_en": "Quarterly Net Revenue (USD Billion)"
+      },
+      {
+        "period": "2025-Q4",
+        "actual_value": 8.81,
+        "metric_name": "季度净营收 (USD Billion)",
+        "metric_name_en": "Quarterly Net Revenue (USD Billion)"
+      },
+      {
+        "period": "2026-Q1",
+        "actual_value": 8.4,
+        "metric_name": "季度净营收 (USD Billion)",
+        "metric_name_en": "Quarterly Net Revenue (USD Billion)"
+      },
+      {
+        "period": "2026-Q2",
+        "actual_value": 9.28,
+        "metric_name": "季度净营收 (USD Billion)",
+        "metric_name_en": "Quarterly Net Revenue (USD Billion)"
+      },
+      {
+        "period": "2026-Q3",
+        "actual_value": 9.81,
+        "metric_name": "季度净营收 (USD Billion)",
+        "metric_name_en": "Quarterly Net Revenue (USD Billion)"
+      }
+    ],
+    "perspectives": {
+      "buffett": {
+        "name": "巴菲特",
+        "subtitle": "价值与护城河 · 安全边际核查",
+        "status": "pass",
+        "reason": "Q3营收98.1亿美元增14%、营业利润率59.8%、单季FCF 48.7亿美元，双寡头网络壁垒深厚，持续复利能力突出。",
+        "source_prompt": "sou350121/investment-masters-handbook/investors/warren_buffett.md",
+        "name_en": "Warren Buffett",
+        "subtitle_en": "Moats & Intrinsic Value · Margin of Safety",
+        "reason_en": "Q3 revenue $9.81B (+14%), 59.8% margin and $4.87B FCF highlight durable duopoly compounding power."
+      },
+      "duan_yongping": {
+        "name": "段永平",
+        "subtitle": "本分与商业模式 · 自由现金流核查",
+        "status": "pass",
+        "reason": "全球清算网络商业模式简单可理解，单季CapEx仅2.22亿美元而FCF达48.7亿美元，现金流折现底座扎实。",
+        "source_prompt": "sou350121/investment-masters-handbook/investors/duan_yongping.md",
+        "name_en": "Duan Yongping",
+        "subtitle_en": "Benfen & Business Model · Free Cash Flow",
+        "reason_en": "Simple global payment rail; $4.87B quarterly FCF on only $222M CapEx anchors long-term cash-flow visibility."
+      },
+      "munger": {
+        "name": "芒格",
+        "subtitle": "逆向思维 · 心理偏误与均值回归",
+        "status": "watch",
+        "reason": "高利润率与轻资产属性极佳，但单季经营现金流同比回落10.2%且PE约32.6-34.5倍，须防监管与估值回调。",
+        "source_prompt": "sou350121/investment-masters-handbook/investors/charlie_munger.md",
+        "name_en": "Charlie Munger",
+        "subtitle_en": "Inversion · Biases & Mean Reversion",
+        "reason_en": "Elite margin and asset-light model, though Q3 OCF dipped 10.2% YoY and ~32.6x-34.5x P/E invites regulatory/valuation scrutiny."
+      },
+      "michael_burry": {
+        "name": "迈克尔·伯里",
+        "subtitle": "大空头原型 · 逆向与泡沫核查",
+        "status": "watch",
+        "reason": "单季CapEx同比增24.7%而经营现金流降10.2%，669.88美元对应约33倍PE偏贵，须跟踪现金流背离是否持续。",
+        "source_prompt": "sou350121/investment-masters-handbook/investors/michael_burry.md",
+        "name_en": "Michael Burry",
+        "subtitle_en": "Contrarian · Bubble & Stress-Test Review",
+        "reason_en": "CapEx rose 24.7% while OCF fell 10.2% YoY; at $669.88 (~33x P/E), watch whether cash-flow divergence persists."
+      },
+      "ray_dalio": {
+        "name": "瑞·达利欧",
+        "subtitle": "桥水创始人 · 周期与风险分散",
+        "status": "insufficient",
+        "reason": "支付网络受全球名义消费与跨境周期驱动，但底稿缺实际利率、通胀走势与全球信贷违约数据，暂不足以判定宏观周期。",
+        "source_prompt": "jazzqi/ray-dalio-skill + sou350121/investment-masters-handbook/investors/ray_dalio.md",
+        "name_en": "Ray Dalio",
+        "subtitle_en": "Bridgewater · Macro Cycles & Risk Parity",
+        "reason_en": "Driven by nominal global consumption and cross-border flows, but real rates, inflation & credit data are absent."
+      }
+    },
+    "falsification_rules": [
+      "现金流背离证伪：经营现金流同比负增长（Q3为-10.2%）连续延续两个季度以上，且与净营收双位数增长持续脱节。",
+      "双寡头壁垒松动：受欧美监管限费或账户直连支付分流影响，GAAP 营业利润率由 59.8% 持续滑落至 53% 以下。",
+      "估值消化失效：季度净营收同比增速跌破 8% 而滚动市盈率仍高于 32 倍，引发高估值向大盘均值回归。"
+    ],
+    "name_en": "Mastercard Inc.",
+    "chain_layer_en": "Global Payment Network / Financial Infrastructure Duopoly",
+    "one_line_summary_en": "Q3 revenue $9.81B (+14%), 59.8% margin & strong FCF at ~33x trailing P/E.",
+    "falsification_rules_en": [
+      "Cash-flow divergence: Operating cash flow YoY decline (Q3: -10.2%) persists for two more quarters despite double-digit revenue growth.",
+      "Duopoly pressure: Regulatory fee caps or account-to-account rails push GAAP operating margin from 59.8% down below 53%.",
+      "Multiple compression: Revenue growth slows below 8% while trailing P/E remains above 32x, triggering reversion toward market multiples."
+    ],
+    "earnings_intel": {
+      "next_earnings": {
+        "quarter": "Q4 & FY2026",
+        "date": "2027-01-28",
+        "date_status": "estimated",
+        "session": "美股盘前（预计）",
+        "session_en": "Before Market Open (Est.)",
+        "call_note": "依据往年一月下旬惯例估算，以 Mastercard IR 官宣为准。",
+        "call_note_en": "Based on historical late-Jan cadence; pending Mastercard IR confirmation.",
+        "watchpoints": [
+          "Q3 经营现金流 -10.2% 与营收 +14% 背离是否在 Q4 修复",
+          "跨境旅游增速与中东地缘影响是否继续缓和",
+          "BVNK 稳定币基建整合进展及 2027 年全年指引"
+        ],
+        "watchpoints_en": [
+          "Whether Q3 OCF dip (-10.2%) vs. revenue (+14%) normalizes in Q4",
+          "Cross-border travel recovery amid Middle East geopolitical headwinds",
+          "BVNK stablecoin integration traction and FY2027 guidance"
+        ]
+      },
+      "last_call": {
+        "title": "Q3 2026 财报电话会",
+        "title_en": "Q3 2026 Earnings Call",
+        "date": "2026-10-29",
+        "source_file": "MA_2026_public_sources.md",
+        "highlights": [
+          "Q3 净营收 $9.8B (+14%)，调整后净利润 $4.7B (+18%)，稀释 EPS $5.31 (+21%)，调整后营业利润率 60.5%。",
+          "全球跨境交易量 +11%（本币）：旅游回升至 +8%（Q2 为 +6%），非旅游无卡支付 +15%。",
+          "增值服务 (VAS) 营收同比大增 19%，由网络安全、反欺诈与数据洞察驱动。",
+          "GDV $3.0T (+7%)、切换交易笔数 +9%、全球发卡 38 亿张；完成 BVNK 收购推进链上结算布局。"
+        ],
+        "highlights_en": [
+          "Q3 net revenue $9.8B (+14% YoY), Adj. net income $4.7B (+18%), EPS $5.31 (+21%), Adj. op margin 60.5%.",
+          "Cross-border volume +11% (local FX): travel improved to +8% (from +6% in Q2), non-travel CNP +15%.",
+          "Value-Added Services (VAS) grew +19% YoY, led by cyber, fraud defense, and data insights.",
+          "GDV $3.0T (+7%), switched txns +9%, 3.8B credentials globally; BVNK closed to bridge fiat & stablecoins."
+        ]
+      },
+      "lookback_12m": {
+        "period": "2025-12 至 2026-12",
+        "period_en": "Dec 2025 – Dec 2026",
+        "source_file": "MA_2026_public_sources.md",
+        "items": [
+          {
+            "date": "2026-11",
+            "category": "监管雷点",
+            "category_en": "Regulatory Risk",
+            "event": "MDL 1720 商户刷卡费和解案 11-16 举行公平听证，近千家商户提出反对。",
+            "event_en": "Nov 16 fairness hearing on MDL 1720 swipe-fee settlement; ~1,000 merchants objected.",
+            "status": "pending",
+            "status_label": "尚未兑现 · 待裁决",
+            "status_label_en": "Pending Ruling",
+            "outcome": "若协议遭驳回将于 2027 年开庭审理；当前尚未冲击营业利润率 (59.8%)。",
+            "outcome_en": "Faces 2027 federal trial if rejected; operating margin (59.8%) unaffected so far."
+          },
+          {
+            "date": "2026",
+            "category": "诉讼与立法",
+            "category_en": "Litigation & Law",
+            "event": "$167.5M ATM 费用集体和解（万事达出资 $78.7M，2027-02 终审）；CCCA 法案持续游说。",
+            "event_en": "$167.5M ATM fee settlement ($78.7M MA share, Feb 2027 hearing); CCCA lobbying active.",
+            "status": "partial",
+            "status_label": "部分兑现 · 影响可控",
+            "status_label_en": "Partially Realized",
+            "outcome": "ATM 和解金额相对利润体量较小；CCCA 仍卡在委员会未通过表决。",
+            "outcome_en": "ATM settlement modest vs. earnings; CCCA remained stalled in committee."
+          },
+          {
+            "date": "2026-10",
+            "category": "财务雷点",
+            "category_en": "Financial Signal",
+            "event": "Q3 经营现金流同比降 10.2% ($5.09B)，同时 CapEx 同比增 24.7% ($222M)。",
+            "event_en": "Q3 operating cash flow fell -10.2% YoY ($5.09B) while CapEx rose +24.7% ($222M).",
+            "status": "realized",
+            "status_label": "已显现 · 需复核",
+            "status_label_en": "Observed · Monitor",
+            "outcome": "与净营收 +14% 形成阶段性背离，需在 Q4 确认是否为时间性因素。",
+            "outcome_en": "Temporary divergence vs. +14% revenue; monitor Q4 cash-flow normalization."
+          },
+          {
+            "date": "2026-08",
+            "category": "并购公告",
+            "category_en": "M&A",
+            "event": "03 月宣布、08-03 完成最高 $1.8B 收购稳定币基建平台 BVNK。",
+            "event_en": "Announced in March and closed up-to-$1.8B acquisition of stablecoin firm BVNK (Aug 3).",
+            "status": "realized",
+            "status_label": "已兑现 · 已交割",
+            "status_label_en": "Completed",
+            "outcome": "融合法币与链上 B2B/跨境结算通道，主动卡位新型支付基础设施。",
+            "outcome_en": "Combined fiat & on-chain B2B rails, proactively hedging payment disruption."
+          },
+          {
+            "date": "2026-12",
+            "category": "股东回报",
+            "category_en": "Capital Return",
+            "event": "12-01 宣布季度股息上调 15% 至 $1.00/股，并新增 $16B 回购授权。",
+            "event_en": "Raised quarterly dividend +15% to $1.00/sh and added $16B buyback program (Dec 1).",
+            "status": "realized",
+            "status_label": "已兑现 · 持续执行",
+            "status_label_en": "Executed",
+            "outcome": "衔接旧计划剩余 $4.1B 额度，展现管理层对现金流的长期信心。",
+            "outcome_en": "Follows $4.1B remaining under prior plan, signaling strong cash-flow confidence."
+          }
+        ]
+      }
+    }
+  }
+]

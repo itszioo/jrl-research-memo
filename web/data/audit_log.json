@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "source_markdown": "logs/audit_log.md",
+  "status": "待补充真实记录",
+  "status_en": "Pending Real Entries",
+  "note": "尚未检测到 logs/audit_log.md 中的真实人工纠偏记录。以下为标准字段模板（非真实案例），后续在 logs/audit_log.md 记录真实误读并同步至本文件后即可自动展示。",
+  "note_en": "No real manual correction entries were detected in logs/audit_log.md yet. Below is the standard schema template (not a real case). Once real misreads are logged and synced here, they will display automatically.",
+  "entries": [
+    {
+      "id": "TEMPLATE-001",
+      "date": "待补充",
+      "date_en": "Pending",
+      "ticker": "待补充",
+      "ticker_en": "Pending",
+      "is_template": true,
+      "error_type": "待补充真实记录 · 模板结构",
+      "error_type_en": "Pending Real Entry · Template Schema",
+      "ai_misread": "待补充真实记录（记录 AI 初次提取时出现的错误数字、量级混淆或错误口径）",
+      "ai_misread_en": "Pending real entry (document the erroneous figure, unit mix-up, or wrong basis from initial AI extraction).",
+      "source_truth": "待补充真实记录（记录原始财报/公告底稿中的真实原文、数值与币种量级）",
+      "source_truth_en": "Pending real entry (document the verified verbatim excerpt, value, currency, and unit from source filings).",
+      "guardrail_rule": "待补充真实记录（记录为此在 scripts/validate_data.py 或提取规则中新增的拦截约束）",
+      "guardrail_rule_en": "Pending real entry (document the guardrail added to scripts/validate_data.py or extraction prompts)."
+    }
+  ]
+}

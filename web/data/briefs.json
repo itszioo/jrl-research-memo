@@ -1,0 +1,256 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-23",
+  "briefs": {
+    "V": {
+      "ticker": "V",
+      "report_title": "Visa (V) 财报电话会深度解读与前瞻简报",
+      "report_title_en": "Visa (V) Earnings Call Deep Dive & Preview Brief",
+      "executive_takeaway": "FY2026 是 Visa 近 15 年来增速最强的完整财年（剔除疫后反弹）：净营收约 $45.9B–$46B（+15%），自由现金流达 $22.1B，营业利润率维持 61.24%。高毛利的增值服务（VAS）Q4 同比大增 31% 至 $4.0B，成为第二增长曲线；核心风险仍集中在 35 倍滚动估值下的反垄断诉讼与和解进展（MDL 1720 与 DOJ 借记卡案）。",
+      "executive_takeaway_en": "FY2026 marked Visa's strongest revenue expansion in over 15 years (ex-pandemic rebound), with net revenue reaching ~$45.9B–$46B (+15% YoY), FCF of $22.1B, and a 61.24% operating margin. Value-Added Services (VAS) accelerated +31% YoY in Q4 to $4.0B as the second growth engine, while ~35x trailing P/E keeps attention focused on antitrust litigation (MDL 1720 and DOJ debit case).",
+      "kpis": [
+        {
+          "label": "Q4 净营收",
+          "label_en": "Q4 Net Revenue",
+          "value": "$12.1B",
+          "delta": "+13% YoY",
+          "period": "Q4 FY2026"
+        },
+        {
+          "label": "Q4 Non-GAAP EPS",
+          "label_en": "Q4 Non-GAAP EPS",
+          "value": "$3.48",
+          "delta": "+17% YoY",
+          "period": "Q4 FY2026"
+        },
+        {
+          "label": "跨境交易量 (除欧洲内)",
+          "label_en": "Cross-Border (ex-Intra-EU)",
+          "value": "+14%",
+          "delta": "Constant $",
+          "period": "Q4 FY2026"
+        },
+        {
+          "label": "增值服务 (VAS) 营收",
+          "label_en": "VAS Revenue",
+          "value": "$4.0B",
+          "delta": "+31% YoY",
+          "period": "Q4 FY2026"
+        }
+      ],
+      "call_sections": [
+        {
+          "title": "核心支付与跨境交易拆解",
+          "title_en": "Core Payments & Cross-Border Breakdown",
+          "summary": "高频交易与高利润率跨境通道同步加速，显示北美与全球消费韧性依然扎实。",
+          "summary_en": "Transaction volume and high-margin cross-border lanes accelerated together, underscoring resilient global spending.",
+          "bullets": [
+            "Q4 全球支付量（恒定汇率）同比 +9%，其中美国市场同比 +10%，受稳健就业及夏季消费（含世界杯效应）带动。",
+            "Q4 处理交易笔数达 742 亿笔，同比增长 10%。",
+            "跨境交易量（不含欧洲内部）恒定汇率同比 +14%（FY26 全年 +12%），其中跨境旅游 +13%，跨境电商 +17%。"
+          ],
+          "bullets_en": [
+            "Global payments volume rose +9% YoY (constant dollar) in Q4, with U.S. volume up +10% aided by healthy employment and summer events (including FIFA World Cup).",
+            "Processed transactions reached 74.2 billion in Q4, up +10% YoY.",
+            "Cross-border volume excluding intra-Europe grew +14% YoY (FY26: +12%), split between travel (+13%) and e-commerce (+17%)."
+          ]
+        },
+        {
+          "title": "增值服务 (VAS) 与战略并购落地",
+          "title_en": "Value-Added Services & Strategic M&A",
+          "summary": "通过高附加值风控与区域清算基础设施收购，降低对纯交易通道费的单一依赖。",
+          "summary_en": "High-margin fraud defense and regional payment infrastructure M&A diversify revenue beyond pure swipe fees.",
+          "bullets": [
+            "Q4 增值服务 (VAS) 营收同比增长 31% 至 $4.0B，成为拉动净营收超预期的核心增量。",
+            "2026-12-01 完成 $2.4B 全现金收购行为生物识别反欺诈厂商 BioCatch，强化账户接管与实时欺诈防御。",
+            "2026-02 完成 $1.5B 收购阿根廷 Prisma Medios de Pago 与 Newpay，升级南美发卡处理与实时支付基建。"
+          ],
+          "bullets_en": [
+            "Q4 Value-Added Services (VAS) surged +31% YoY to $4.0B, driving top-line outperformance.",
+            "Closed the $2.4B all-cash acquisition of behavioral biometrics firm BioCatch on Dec 1, 2026 to strengthen real-time scam defense.",
+            "Completed the $1.5B Prisma Medios de Pago and Newpay acquisition in Feb 2026 to modernize Southern Cone issuer processing."
+          ]
+        },
+        {
+          "title": "业绩指引与股东回报节奏",
+          "title_en": "FY2027 Guidance & Capital Return Pace",
+          "summary": "管理层给出稳健的 FY27 初步框架，并用高强度回购与提息持续兑现自由现金流回报。",
+          "summary_en": "Management framed steady FY27 expectations while returning nearly all FCF via dividends and buybacks.",
+          "bullets": [
+            "FY2027 初步运营指引：净营收与调整后运营费用均预计实现低双位数（Low double-digit）增长。",
+            "董事会将季度现金股息上调 16% 至 $0.78/股（原为 $0.67/股）。",
+            "FY2026 全年累计回购约 $20.5B（约 6,100 万股 A 类股，均价 $335.49）；截至财年末剩余回购授权 $24.4B。"
+          ],
+          "bullets_en": [
+            "Initial FY2027 guidance calls for low double-digit net revenue and adjusted operating expense growth.",
+            "Board hiked the quarterly cash dividend by +16% to $0.78 per share (up from $0.67).",
+            "Repurchased $20.5B of Class A shares (~61M shares at $335.49 avg) in FY2026, leaving $24.4B in remaining authorization."
+          ]
+        },
+        {
+          "title": "电话会遗留问题与潜在雷点",
+          "title_en": "Open Questions & Key Risk Overhangs",
+          "summary": "基本面暂无裂痕，但法律与政策变量仍是压制估值进一步扩张的主要悬顶之剑。",
+          "summary_en": "Fundamentals remain intact, but legal and legislative overhangs cap multiple expansion.",
+          "bullets": [
+            "MDL 1720 约 $38B 商户刷卡费和解案遭超 1,000 家商户反对；若法官驳回协议，2027 年将转入联邦庭审。",
+            "DOJ 借记卡反垄断案持续推进，Q2 FY26 已计提 $311M 诉讼准备金，需关注是否出现行为性限制。",
+            "《信用卡竞争法案》(CCCA) 截至 2026 年底仍停滞在委员会，但在政治高层表态背景下需持续监控立法动向。"
+          ],
+          "bullets_en": [
+            "Over 1,000 merchants objected to the revised $38B MDL 1720 swipe-fee settlement; rejection pushes the case to a 2027 federal trial.",
+            "The DOJ debit antitrust lawsuit remains active following a $311M Q2 FY26 litigation provision; watch for behavioral remedies.",
+            "The Credit Card Competition Act (CCCA) stayed stalled in committee through end-2026 but retains high-profile political backing."
+          ]
+        }
+      ],
+      "next_earnings_deep": {
+        "bull_signals": [
+          "FY27 Q1 假日季跨境交易量（除欧洲内）继续维持 12%+ 恒定汇率增速。",
+          "BioCatch 并表后 VAS 营收增速保持 20%+，且未显著拖累营业利润率（守住 60%+）。",
+          "管理层上调 FY27 全年净营收指引或维持高额季度回购力度（≥ $4B/季）。"
+        ],
+        "bull_signals_en": [
+          "Holiday-quarter cross-border volume (ex-intra-Europe) holds 12%+ constant-dollar growth.",
+          "VAS revenue sustains 20%+ growth post-BioCatch close while keeping operating margin above 60%.",
+          "Upward revision to FY27 net revenue guidance or continued buyback pace (≥ $4B/quarter)."
+        ],
+        "bear_signals": [
+          "美国支付量增速明显跌破 6%，或跨境电商/旅游增速骤降至个位数。",
+          "因 MDL 1720 / DOJ 诉讼再次计提大额准备金（明显高于日常水平），或客户激励比例加速攀升。",
+          "监管表态趋严引发市场对“费率封顶”及双寡头定价权的重新折价。"
+        ],
+        "bear_signals_en": [
+          "U.S. payments volume decelerates sharply below 6% or cross-border growth drops to single digits.",
+          "Another sizable litigation provision tied to MDL 1720 / DOJ debit scrutiny, or rising client incentives.",
+          "Renewed legislative/regulatory push for fee caps triggering multiple compression."
+        ]
+      }
+    },
+    "MA": {
+      "ticker": "MA",
+      "report_title": "Mastercard (MA) 财报电话会深度解读与前瞻简报",
+      "report_title_en": "Mastercard (MA) Earnings Call Deep Dive & Preview Brief",
+      "executive_takeaway": "万事达 Q3 2026 业绩全面超预期：净营收 $9.8B（+14%）、稀释 EPS $5.31（+21%）、调整后营业利润率抬升至 60.5%。增值服务 (+19%) 与 BVNK 稳定币基础设施收购构筑了面向未来的护城河；下一季最需要交叉验证的异常信号是 Q3 经营现金流同比回落 10.2% 与 CapEx 上升 24.7% 的短期背离。",
+      "executive_takeaway_en": "Mastercard delivered a clean Q3 2026 beat with $9.8B net revenue (+14% YoY), diluted EPS of $5.31 (+21%), and a 60.5% adjusted operating margin. Value-Added Services (+19%) and the BVNK stablecoin acquisition strengthen long-term rails; the key item to verify next quarter is the divergence between Q3 operating cash flow (-10.2% YoY) and rising CapEx (+24.7%).",
+      "kpis": [
+        {
+          "label": "Q3 净营收",
+          "label_en": "Q3 Net Revenue",
+          "value": "$9.8B",
+          "delta": "+14% YoY",
+          "period": "Q3 2026"
+        },
+        {
+          "label": "Q3 稀释 EPS",
+          "label_en": "Q3 Diluted EPS",
+          "value": "$5.31",
+          "delta": "+21% YoY",
+          "period": "Q3 2026"
+        },
+        {
+          "label": "调整后营业利润率",
+          "label_en": "Adj. Operating Margin",
+          "value": "60.5%",
+          "delta": "+0.7 pct",
+          "period": "Q3 2026"
+        },
+        {
+          "label": "增值服务 (VAS) 增速",
+          "label_en": "VAS Revenue Growth",
+          "value": "+19%",
+          "delta": "YoY",
+          "period": "Q3 2026"
+        }
+      ],
+      "call_sections": [
+        {
+          "title": "核心支付与跨境交易拆解",
+          "title_en": "Core Payments & Cross-Border Breakdown",
+          "summary": "国际业务增速快于美国本土，跨境旅游环比回暖但仍受部分地缘因素扰动。",
+          "summary_en": "International volume outpaced the U.S., while cross-border travel edged higher sequentially despite regional geopolitical noise.",
+          "bullets": [
+            "Q3 总交易金额 (GDV) 达 $3.0T，本币同比 +7%（美国 +6%，国际市场 +8%）；切换交易笔数同比 +9%。",
+            "全球跨境交易量本币同比 +11%：其中跨境旅游增速由 Q2 的 +6% 回升至 +8%（部分受中东局势牵制），非旅游无卡支付 +15%。",
+            "全球在网发卡及支付凭证数量达 38 亿张。"
+          ],
+          "bullets_en": [
+            "Gross Dollar Volume (GDV) reached $3.0T (+7% local currency YoY; U.S. +6%, international +8%); switched transactions rose +9%.",
+            "Cross-border volume grew +11% (local FX): travel improved to +8% from +6% in Q2 (tempered by Middle East tensions), non-travel CNP +15%.",
+            "Total cards and payment credentials worldwide reached 3.8 billion."
+          ]
+        },
+        {
+          "title": "增值服务 (VAS) 与战略并购落地",
+          "title_en": "Value-Added Services & Stablecoin Rails",
+          "summary": "网络安全、数据洞察驱动 VAS 持续跑赢核心支付，同时主动将链上稳定币纳入结算版图。",
+          "summary_en": "Cybersecurity and data insights kept VAS outgrowing core rails, while BVNK brings enterprise stablecoin settlement in-house.",
+          "bullets": [
+            "Q3 增值服务与解决方案 (VAS) 净营收同比 +19%，显著快于核心支付交易量增速，主要受网络安全、欺诈风控与客户运营工具拉动。",
+            "2026-08-03 正式完成收购企业级稳定币基础设施平台 BVNK（2026-03 宣布，交易上限最高 $1.8B）。",
+            "管理层将该收购定位为连接传统法币与链上 B2B/跨境财资结算的 Global Money Platform 底座。"
+          ],
+          "bullets_en": [
+            "Value-Added Services & Solutions net revenue expanded +19% YoY, led by cybersecurity, fraud mitigation, and consumer engagement.",
+            "Completed the up-to-$1.8B acquisition of enterprise stablecoin infrastructure firm BVNK on August 3, 2026.",
+            "Positioned as a core pillar of Mastercard's Global Money Platform bridging fiat rails with on-chain B2B and cross-border settlement."
+          ]
+        },
+        {
+          "title": "现金流异动与股东回报节奏",
+          "title_en": "Cash-Flow Divergence & Capital Return",
+          "summary": "董事会大幅提高回购与股息释放信心，但单季现金流同比回落值得重点追踪。",
+          "summary_en": "The board signaled strong confidence via larger buybacks and a dividend hike, though Q3 OCF slipped YoY.",
+          "bullets": [
+            "Q3 单季经营现金流约 $5.09B（同比 -10.2%），自由现金流约 $4.87B，单季 CapEx 为 $222M（同比 +24.7%）。",
+            "2026-12-01 宣布季度现金股息上调 15% 至 $1.00/股（原为 $0.87/股），股权登记日 2027-01-08，派息日 2027-02-09。",
+            "同步批准新的 $16B A 类股回购计划（在 2025-12 旧 $14B 计划剩余 $4.1B 额度用完后生效）。"
+          ],
+          "bullets_en": [
+            "Q3 operating cash flow was ~$5.09B (-10.2% YoY), free cash flow ~$4.87B, and CapEx $222M (+24.7% YoY).",
+            "Raised quarterly dividend +15% to $1.00/sh on Dec 1, 2026 (record date Jan 8, 2027; payable Feb 9, 2027).",
+            "Approved a new $16B Class A buyback program, effective after the $4.1B remaining from the Dec 2025 $14B plan."
+          ]
+        },
+        {
+          "title": "电话会遗留问题与潜在雷点",
+          "title_en": "Open Questions & Key Risk Overhangs",
+          "summary": "警惕现金流背离延续及欧美商户诉讼、ATM 和解案件进入终审窗口。",
+          "summary_en": "Monitor whether cash-flow divergence persists alongside pending U.S. antitrust and ATM settlement rulings.",
+          "bullets": [
+            "MDL 1720 商户刷卡费和解案已于 2026-11-16 举行最终公平听证，近千家商户提出反对；若遭驳回将在 2027 年开庭。",
+            "$167.5M ATM 费用和解案中万事达承担 $78.7M，最终批准听证预计于 2027 年 2 月举行。",
+            "需在 Q4 财报验证 Q3 经营现金流 -10.2% 是否仅为税款/营运资本时间差所致。"
+          ],
+          "bullets_en": [
+            "Nearly 1,000 merchants opposed the MDL 1720 swipe-fee settlement at the Nov 16 fairness hearing; rejection triggers a 2027 trial.",
+            "Mastercard's share of the $167.5M ATM fee settlement is $78.7M, with final approval hearing slated for Feb 2027.",
+            "Verify in Q4 whether the -10.2% Q3 OCF dip was purely timing/working-capital noise rather than a structural trend."
+          ]
+        }
+      ],
+      "next_earnings_deep": {
+        "bull_signals": [
+          "Q4 经营现金流恢复双位数正增长，证伪“现金流与营收持续背离”的担忧。",
+          "跨境旅游量维持 8%+ 甚至加速，且 VAS 保持接近 20% 的高增长。",
+          "给出稳健的 FY2027 营收与利润率指引，BVNK 早期商业化披露积极。"
+        ],
+        "bull_signals_en": [
+          "Q4 operating cash flow rebounds to positive YoY growth, resolving the Q3 divergence concern.",
+          "Cross-border travel holds 8%+ (or accelerates) while VAS maintains ~20% growth.",
+          "Constructive FY2027 revenue/margin outlook with early BVNK commercialization updates."
+        ],
+        "bear_signals": [
+          "经营现金流连续第二个季度同比负增长，同时 CapEx 增速维持高位。",
+          "美国 GDV 增速跌破 4% 或中东等区域地缘冲突继续拖累高毛利跨境旅游。",
+          "MDL 1720 遭到法院驳回确认转入 2027 庭审，引发市场对和解成本上调的担忧。"
+        ],
+        "bear_signals_en": [
+          "Operating cash flow declines YoY for a second straight quarter while CapEx keeps rising fast.",
+          "U.S. GDV drops below 4% or geopolitical disruptions further weigh on cross-border travel.",
+          "Court rejects MDL 1720 settlement, locking in a 2027 federal antitrust trial."
+        ]
+      }
+    }
+  }
+}
