@@ -14,7 +14,7 @@
 
 ## Core Verbatim Facts & Excerpts
 
-- S&P 500 closing price on December 22, 2026: 7,318.07 (-0.42% vs. December 21 close of 7,349.16; CNN / Google Finance).
+- S&P 500 closing price on December 22, 2026: 7,318.07 (-0.42% vs. December 21 close of 7,349.16; CNN / Google Finance; December 21 close cross-verified with Yahoo Finance `^GSPC`: 7,349.16).
 - FactSet Earnings Insight (December 18, 2026): The forward 12-month P/E ratio for the S&P 500 is 16.9, below the 5-year average (19.7) and 10-year average (19.1).
 - FactSet Earnings Insight (December 18, 2026): The estimated year-over-year revenue growth rate for Q4 2026 stood at 14.6%, above the 5-year average (8.3%) and 10-year average (7.0%).
 - FactSet Earnings Insight (December 18, 2026): For Q4 2026, the estimated year-over-year earnings growth rate for the S&P 500 is 29.1%.

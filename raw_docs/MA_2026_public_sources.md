@@ -12,13 +12,14 @@
 
 ## Core Verbatim Facts & Excerpts
 
-- Mastercard Q3 2026 Earnings Release (q4cdn.com, ended Sep 30, 2026): Q3 2026 Net Revenue was $9.807 billion ($9.8 billion), up 14% YoY.
-- Mastercard Q3 2026 Earnings Release (q4cdn.com / sec.gov): GAAP Operating Margin was 59.8% (Adjusted Non-GAAP Operating Margin 60.5%).
-- Mastercard Q3 2026 Cash Flow Data: Q3 2026 Operating Cash Flow was approximately $5.09 billion (-10.2% YoY).
-- Mastercard Q3 2026 Cash Flow Data: Q3 2026 Free Cash Flow was approximately $4.87 billion (operating cash flow minus CapEx).
-- Mastercard Q3 2026 Cash Flow Data: Q3 2026 Capital Expenditures (CapEx) were $222 million (+24.7% YoY).
-- Mastercard Q3 2026 Earnings Release (q4cdn.com): GAAP Net Income reached $4.63 billion ($4.6 billion, +18% YoY; Adjusted $4.7 billion).
-- Market Data (December 22, 2026): Mastercard (NYSE: MA) closed at $669.88 (Macrotrends / Mastercard IR); Trailing P/E ~32.6x-34.5x (Macrotrends / YCharts).
+- Mastercard Q3 2026 Earnings Release & Form 10-Q (SEC / Mastercard IR, ended Sep 30, 2026): Q3 2026 Net Revenue was $9.81 billion ($9,807 million), up 14% YoY.
+- Mastercard Q3 2026 Earnings Release & Form 10-Q (SEC / Mastercard IR): GAAP Operating Margin was 59.8% (Adjusted Non-GAAP Operating Margin 60.5%).
+- Mastercard Q3 2026 Form 10-Q Cash Flow Data (three months ended Sep 30, 2026): Q3 2026 Operating Cash Flow was $5.09 billion ($5,090 million, -10.2% YoY).
+- Mastercard Q3 2026 Form 10-Q Cash Flow Data (three months ended Sep 30, 2026): Q3 2026 Capital Expenditures (CapEx) were $222 million ($0.222 billion, +24.7% YoY).
+- Mastercard Q3 2026 Form 10-Q Cash Flow Data (three months ended Sep 30, 2026): Q3 2026 Free Cash Flow was $4.87 billion ($4,868 million = $5,090M operating cash flow minus $222M CapEx).
+- Mastercard Q3 2026 Earnings Release & Form 10-Q (SEC / Mastercard IR): Q3 2026 GAAP Net Income reached $4.63 billion (+18% YoY; GAAP Diluted EPS $5.28; Adjusted Net Income $4.7B / Adjusted EPS $5.31).
+- Market Data (December 22, 2026, Mastercard IR / Yahoo Finance parity): Mastercard (NYSE: MA) closed at $669.88 (+$10.89 / +1.65% vs. Dec 21 close of $658.99).
+- Valuation Basis (December 22, 2026, SEC TTM GAAP EPS basis): Trailing GAAP P/E = 35.04x ($669.88 Dec 22 close divided by $19.12 TTM GAAP diluted EPS through Q3 2026).
 
 ---
 

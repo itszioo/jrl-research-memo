@@ -4,17 +4,17 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>投资研究观察备忘录</title>
-  <link rel="stylesheet" href="./styles.css?v=20261223g">
-  <script src="./i18n.js?v=20261223g" defer></script>
-  <script src="./chart.js?v=20261223g" defer></script>
-  <script src="./app.js?v=20261223g" defer></script>
+  <link rel="stylesheet" href="./styles.css?v=20261223h">
+  <script src="./i18n.js?v=20261223h" defer></script>
+  <script src="./chart.js?v=20261223h" defer></script>
+  <script src="./app.js?v=20261223h" defer></script>
 </head>
 <body>
   <header class="site-header">
     <div class="header-inner">
       <div class="brand-group">
         <div class="brand-monogram" aria-hidden="true">
-          <span>JRl</span>
+          <span>JRL</span>
           <span class="brand-monogram-sub">RESEARCH</span>
         </div>
         <div class="brand-titles">
@@ -74,25 +74,25 @@
         </div>
         <div class="chart-mode-switch" role="tablist" aria-label="图表视图切换">
           <button
-            id="chart-mode-kline"
-            class="chart-mode-btn"
-            type="button"
-            role="tab"
-            aria-selected="true"
-            data-i18n="modeKline"
-          >日K线与成交量</button>
-          <button
             id="chart-mode-scenario"
             class="chart-mode-btn"
             type="button"
             role="tab"
-            aria-selected="false"
+            aria-selected="true"
             data-i18n="modeScenario"
           >走势与情景推演</button>
+          <button
+            id="chart-mode-kline"
+            class="chart-mode-btn"
+            type="button"
+            role="tab"
+            aria-selected="false"
+            data-i18n="modeKline"
+          >日K线与成交量</button>
         </div>
       </div>
 
-      <div id="kline-view" class="kline-view">
+      <div id="kline-view" class="kline-view" hidden>
         <div id="kline-layout" class="kline-layout">
           <div class="kline-main-col">
             <div class="kline-toolbar">
@@ -128,7 +128,7 @@
         </div>
       </div>
 
-      <div id="scenario-view" class="chart-layout" hidden>
+      <div id="scenario-view" class="chart-layout">
         <div class="chart-canvas-panel">
           <div class="chart-legend" aria-label="图例">
             <span class="legend-item">
@@ -164,7 +164,7 @@
 
           <div class="chart-control-group">
             <div class="chart-control-label-row">
-              <label for="chart-growth-slider" class="chart-control-label" data-i18n="growthLabel">未来单期增速假设</label>
+              <label id="chart-growth-label" for="chart-growth-slider" class="chart-control-label" data-i18n="growthLabel">未来单期增速假设</label>
               <output id="chart-growth-value" for="chart-growth-slider" class="chart-control-output tabular-num">+2%</output>
             </div>
             <input
@@ -185,7 +185,7 @@
 
           <div class="chart-control-group">
             <div class="chart-control-label-row">
-              <label for="chart-margin-slider" class="chart-control-label" data-i18n="marginLabel">盈利 / 安全边际修正系数</label>
+              <label id="chart-margin-label" for="chart-margin-slider" class="chart-control-label" data-i18n="marginLabel">盈利 / 安全边际修正系数</label>
               <output id="chart-margin-value" for="chart-margin-slider" class="chart-control-output tabular-num">1.00×</output>
             </div>
             <input
@@ -289,10 +289,10 @@
       <section class="drawer-section" aria-labelledby="audit-heading">
         <div class="drawer-section-head">
           <h3 id="audit-heading" class="drawer-section-title" data-i18n="auditHeading">纠偏与审计日志</h3>
-          <span class="section-tag">PHASE 04</span>
+          <span class="section-tag" data-i18n="auditTag">DATA AUDIT</span>
         </div>
         <div id="audit-log-container" class="audit-log-container">
-          <p class="audit-placeholder-text" data-i18n="auditEmpty">纠偏日志模块已预留，将在第 4 阶段接入数据修正记录与版本对照。</p>
+          <p class="audit-placeholder-text" data-i18n="auditLoading">正在加载数据纠偏与审计记录…</p>
         </div>
       </section>
     </div>

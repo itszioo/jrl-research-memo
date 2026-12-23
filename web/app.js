@@ -92,8 +92,9 @@
       };
     }
 
+    var maxFrac = Math.abs(value) > 0 && Math.abs(value) < 1 ? 3 : 2;
     var formatted = value.toLocaleString("en-US", {
-      maximumFractionDigits: 2
+      maximumFractionDigits: maxFrac
     });
     return {
       isEmpty: false,
@@ -383,9 +384,11 @@
       var sourceFile = typeof topHoldings.source_file === "string" && topHoldings.source_file.trim()
         ? topHoldings.source_file.trim()
         : "raw_docs";
-      els.holdingsFootnote.textContent = isEn
+      var noteText = i18nPick(topHoldings, "note");
+      var baseFoot = isEn
         ? "Source archive: " + sourceFile + " (multi-class shares such as Alphabet Class A/C are listed separately per index convention; weights fluctuate daily)."
         : "底稿来源：" + sourceFile + "（多类别股票如 Alphabet Class A/C 按指数口径分别列示，权重随市价每日浮动）。";
+      els.holdingsFootnote.textContent = noteText ? baseFoot + " " + noteText : baseFoot;
     }
   }
 

@@ -33,7 +33,7 @@
     currentStock: null,
     growthPct: DEFAULT_GROWTH,
     marginFactor: DEFAULT_MARGIN,
-    activeMode: "kline",
+    activeMode: "scenario",
     klineDays: 40,
     ohlcvData: null,
     ohlcvLoaded: false,
@@ -57,8 +57,10 @@
     stage: document.getElementById("chart-stage"),
     tooltip: document.getElementById("chart-tooltip"),
     subtitle: document.getElementById("chart-metric-subtitle"),
+    growthLabel: document.getElementById("chart-growth-label"),
     growthSlider: document.getElementById("chart-growth-slider"),
     growthValue: document.getElementById("chart-growth-value"),
+    marginLabel: document.getElementById("chart-margin-label"),
     marginSlider: document.getElementById("chart-margin-slider"),
     marginValue: document.getElementById("chart-margin-value"),
     resetBtn: document.getElementById("chart-reset-btn"),
@@ -165,6 +167,53 @@
     }
 
     return "+" + step + "期";
+  }
+
+  function detectSeriesCadence(stock) {
+    var series = stock && Array.isArray(stock.series) ? stock.series : [];
+    var firstPeriod = "";
+    for (var i = 0; i < series.length; i += 1) {
+      if (series[i] && typeof series[i].period === "string" && series[i].period.trim()) {
+        firstPeriod = series[i].period.trim();
+        break;
+      }
+    }
+    if (/^\d{4}-\d{2}$/.test(firstPeriod)) {
+      return "monthly";
+    }
+    if (/^\d{4}-?Q[1-4]$/i.test(firstPeriod)) {
+      return "quarterly";
+    }
+    return "generic";
+  }
+
+  function getDefaultGrowthForStock(stock) {
+    var cadence = detectSeriesCadence(stock);
+    if (cadence === "monthly") return 1;
+    if (cadence === "quarterly") return 3;
+    return DEFAULT_GROWTH;
+  }
+
+  function updateSliderLabels(stock) {
+    var cadence = detectSeriesCadence(stock);
+    if (els.growthLabel) {
+      if (cadence === "monthly") {
+        els.growthLabel.textContent = i18nT("growthLabelMonthly");
+      } else if (cadence === "quarterly") {
+        els.growthLabel.textContent = i18nT("growthLabelQuarterly");
+      } else {
+        els.growthLabel.textContent = i18nT("growthLabel");
+      }
+    }
+    if (els.marginLabel) {
+      if (cadence === "monthly") {
+        els.marginLabel.textContent = i18nT("marginLabelIndex");
+      } else if (cadence === "quarterly") {
+        els.marginLabel.textContent = i18nT("marginLabelEquity");
+      } else {
+        els.marginLabel.textContent = i18nT("marginLabel");
+      }
+    }
   }
 
   function formatGrowthOutput(pct) {
@@ -782,12 +831,15 @@
     }
 
     if (els.formula) {
+      var cadence = detectSeriesCadence(state.currentStock);
+      var unitSuffixZh = cadence === "monthly" ? " / 月" : (cadence === "quarterly" ? " / 季" : " / 期");
+      var unitSuffixEn = cadence === "monthly" ? " per mo" : (cadence === "quarterly" ? " per qtr" : " per period");
       var gText = state.growthPct >= 0 ? "+ " + state.growthPct + "%" : "- " + Math.abs(state.growthPct) + "%";
       els.formula.textContent = i18nLang() === "en"
-        ? "Projected = Latest Actual (" + fmtNum(lastActual) + ") × (1 " + gText + ")^n × " +
+        ? "Projected = Latest Actual (" + fmtNum(lastActual) + ") × (1 " + gText + unitSuffixEn + ")^n × " +
           state.marginFactor.toFixed(2) + " (n = 1, 2, 3; Warning Line = Peak × 0.90 = " +
           fmtNum(warningValue) + (unit ? " " + unit : "") + ")"
-        : "情景推演值 = 最近一期实际值 (" + fmtNum(lastActual) + ") × (1 " + gText + ")^n × " +
+        : "情景推演值 = 最近一期实际值 (" + fmtNum(lastActual) + ") × (1 " + gText + unitSuffixZh + ")^n × " +
           state.marginFactor.toFixed(2) + "（n = 1, 2, 3；红色警戒参考线 = 阶段高点 × 0.90 = " +
           fmtNum(warningValue) + (unit ? " " + unit : "") + "）";
     }
@@ -1073,6 +1125,7 @@
   }
 
   function applyModeUI() {
+    updateSliderLabels(state.currentStock);
     var isKline = state.activeMode === "kline";
     if (els.modeKlineBtn) {
       els.modeKlineBtn.setAttribute("aria-selected", isKline ? "true" : "false");
@@ -1178,7 +1231,7 @@
 
     if (els.resetBtn) {
       els.resetBtn.addEventListener("click", function () {
-        state.growthPct = DEFAULT_GROWTH;
+        state.growthPct = getDefaultGrowthForStock(state.currentStock);
         state.marginFactor = DEFAULT_MARGIN;
         syncControlInputs();
         drawScenario();
@@ -1202,7 +1255,7 @@
     bindControlsOnce();
     loadOhlcvOnce();
     state.currentStock = stock || null;
-    state.growthPct = DEFAULT_GROWTH;
+    state.growthPct = getDefaultGrowthForStock(state.currentStock);
     state.marginFactor = DEFAULT_MARGIN;
     syncControlInputs();
     applyModeUI();

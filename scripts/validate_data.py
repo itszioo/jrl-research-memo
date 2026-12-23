@@ -13,7 +13,34 @@ DEFAULT_RAW_DOCS = ROOT / "raw_docs"
 REQUIRED_PERSPECTIVES = ("buffett", "duan_yongping", "munger", "michael_burry", "ray_dalio")
 ALLOWED_STATUSES = {"pass", "watch", "insufficient"}
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
-CASHFLOW_KEYWORDS = ("现金流", "fcf", "ocf", "cash flow")
+USD_SCALE_RE = re.compile(r"\bUSD\s+(Million|Billion|Trillion)\b", re.IGNORECASE)
+PE_TEXT_RE = re.compile(r"(市盈率|\bp/e\b|\bpe\b)", re.IGNORECASE)
+PRICE_TEXT_RE = re.compile(r"(股价|\bstock\s+price\b)", re.IGNORECASE)
+CAPEX_KEYWORDS = ("资本开支", "capex", "capital expenditure")
+OCF_KEYWORDS = ("经营现金流", "operating cash flow", "ocf")
+FCF_KEYWORDS = ("自由现金流", "free cash flow", "fcf")
+
+
+def matches_keywords(metric: dict, keywords: tuple[str, ...]) -> bool:
+    combined = f"{metric.get('label', '')} {metric.get('label_en', '')}".lower()
+    return any(kw in combined for kw in keywords)
+
+
+def gather_ticker_prose(item: dict) -> str:
+    parts: list[str] = []
+    if is_non_empty_str(item.get("one_line_summary")):
+        parts.append(item["one_line_summary"])
+    perspectives = item.get("perspectives")
+    if isinstance(perspectives, dict):
+        for pv in perspectives.values():
+            if isinstance(pv, dict) and is_non_empty_str(pv.get("reason")):
+                parts.append(pv["reason"])
+    rules = item.get("falsification_rules")
+    if isinstance(rules, list):
+        for r in rules:
+            if is_non_empty_str(r):
+                parts.append(r)
+    return " ".join(parts)
 
 
 def configure_stdout() -> None:
@@ -46,8 +73,7 @@ def is_valid_date(val) -> bool:
 
 
 def is_cashflow_metric(metric: dict) -> bool:
-    label = str(metric.get("label", "")).lower()
-    return any(kw in label for kw in CASHFLOW_KEYWORDS)
+    return matches_keywords(metric, OCF_KEYWORDS + FCF_KEYWORDS)
 
 
 def validate_dataset(data_path: Path, raw_docs_dir: Path) -> tuple[dict, int]:
@@ -293,6 +319,86 @@ def validate_dataset(data_path: Path, raw_docs_dir: Path) -> tuple[dict, int]:
                 f"[{label_id}] 规则3 缺失值与视角状态逻辑一致（缺失 {stock_null_count}/{metric_count} 项）"
             )
 
+        # Rule 6: Intra-ticker monetary unit scale consistency (Million vs Billion vs Trillion)
+        usd_scales: dict[str, list[str]] = {}
+        if isinstance(metrics, list):
+            for metric in metrics:
+                if not isinstance(metric, dict) or metric.get("value") is None:
+                    continue
+                unit_str = str(metric.get("unit", ""))
+                m = USD_SCALE_RE.search(unit_str)
+                if m:
+                    scale = m.group(1).capitalize()
+                    usd_scales.setdefault(scale, []).append(str(metric.get("label", "unknown")))
+        if len(usd_scales) > 1:
+            detail = "; ".join(f"USD {sc}: {', '.join(lbls)}" for sc, lbls in sorted(usd_scales.items()))
+            failures.append(f"[{label_id}] 规则6 同标的货币量级混用: {detail}（请统一量级以免误读）")
+        else:
+            scale_desc = next(iter(usd_scales.keys()), "无多货币量级指标")
+            passes.append(f"[{label_id}] 规则6 同标的货币量级一致（{scale_desc}）")
+
+        # Rule 7: Commentary valuation/price citations must exist as non-null metric cards
+        prose = gather_ticker_prose(item)
+        prose_no_cape = re.sub(r"\bcape\b", "", prose, flags=re.IGNORECASE)
+        mentions_pe = bool(PE_TEXT_RE.search(prose_no_cape))
+        mentions_price = bool(PRICE_TEXT_RE.search(prose))
+        has_pe_card = False
+        has_price_card = False
+        if isinstance(metrics, list):
+            for metric in metrics:
+                if not isinstance(metric, dict) or not is_finite_number(metric.get("value")):
+                    continue
+                lbl_all = f"{metric.get('label', '')} {metric.get('label_en', '')}".lower()
+                if "市盈率" in lbl_all or "p/e" in lbl_all:
+                    has_pe_card = True
+                if "股价" in lbl_all or "price" in lbl_all:
+                    has_price_card = True
+        rule7_ok = True
+        if mentions_pe and not has_pe_card:
+            failures.append(f"[{label_id}] 规则7 结论/点评引用了 PE 或市盈率，但 metrics 缺少非空市盈率指标卡。")
+            rule7_ok = False
+        if mentions_price and not has_price_card:
+            failures.append(f"[{label_id}] 规则7 结论/点评引用了股价，但 metrics 缺少非空股价指标卡。")
+            rule7_ok = False
+        if rule7_ok:
+            passes.append(f"[{label_id}] 规则7 正文估值/股价引用均已入表溯源")
+
+        # Rule 8: Cash-flow arithmetic reconciliation (OCF - CapEx = FCF)
+        ocf_m = None
+        capex_m = None
+        fcf_m = None
+        if isinstance(metrics, list):
+            for metric in metrics:
+                if not isinstance(metric, dict) or not is_finite_number(metric.get("value")):
+                    continue
+                if ocf_m is None and matches_keywords(metric, OCF_KEYWORDS):
+                    ocf_m = metric
+                elif capex_m is None and matches_keywords(metric, CAPEX_KEYWORDS):
+                    capex_m = metric
+                elif fcf_m is None and matches_keywords(metric, FCF_KEYWORDS):
+                    fcf_m = metric
+        if ocf_m and capex_m and fcf_m:
+            same_unit = str(ocf_m.get("unit", "")).strip().lower() == str(capex_m.get("unit", "")).strip().lower() == str(fcf_m.get("unit", "")).strip().lower()
+            same_period = str(ocf_m.get("period", "")).strip() == str(capex_m.get("period", "")).strip() == str(fcf_m.get("period", "")).strip()
+            if not (same_unit and same_period):
+                failures.append(
+                    f"[{label_id}] 规则8 现金流三项（OCF/CapEx/FCF）单位或周期不一致，无法对账。"
+                )
+            else:
+                expected_fcf = float(ocf_m["value"]) - float(capex_m["value"])
+                actual_fcf = float(fcf_m["value"])
+                diff = abs(expected_fcf - actual_fcf)
+                if diff > 0.05:
+                    failures.append(
+                        f"[{label_id}] 规则8 现金流算术冲突: OCF({ocf_m['value']}) - CapEx({capex_m['value']}) = {expected_fcf:.3f} != FCF({actual_fcf:.3f})，误差 {diff:.3f}"
+                    )
+                else:
+                    passes.append(
+                        f"[{label_id}] 规则8 现金流算术自洽: {ocf_m['value']} - {capex_m['value']} = {expected_fcf:.3f} ≈ FCF {actual_fcf}（误差 {diff:.3f}）"
+                    )
+        else:
+            passes.append(f"[{label_id}] 规则8 现金流对账跳过（该标的无完整非空 OCF/CapEx/FCF 三项）")
+
     coverage_pct = (traceable_metrics / non_null_metrics * 100.0) if non_null_metrics > 0 else 100.0
     report = {
         "data_path": str(data_path),
@@ -355,7 +461,7 @@ def print_report(report: dict) -> None:
 
 def main() -> int:
     configure_stdout()
-    parser = argparse.ArgumentParser(description="Validate web/data/stocks.json against 6 anti-hallucination rules.")
+    parser = argparse.ArgumentParser(description="Validate web/data/stocks.json against 8 anti-hallucination & audit rules.")
     parser.add_argument("--file", type=Path, default=DEFAULT_DATA_FILE, help="Path to stocks.json")
     parser.add_argument("--raw-docs", type=Path, default=DEFAULT_RAW_DOCS, help="Path to raw_docs directory")
     args = parser.parse_args()

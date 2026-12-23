@@ -15,11 +15,11 @@
 
 ## Core Verbatim Facts & Excerpts
 
-- Nasdaq-100 (NDX) closing price on December 22, 2026: 27,528.26 (-1.33% for the session; Business Insider Markets; December 21 close: 27,748.21 per Nasdaq Global Index Watch).
+- Nasdaq-100 (^NDX) closing level on December 22, 2026: 27,528.26 (-369.66 pts / -1.33% vs. December 21 close of 27,897.92; Yahoo Finance / Business Insider Markets).
 - Siblis Research (November 2026): Nasdaq-100 trailing P/E multiple stood at 28.61x at the close of November 2026.
 - Siblis Research (November 2026): Nasdaq-100 Forward P/E Ratio was 19.97x, with implied earnings growth of +43.3% and CAPE ratio of 50.90.
 - Nasdaq index commentary (late 2026): The Nasdaq-100 posted robust year-over-year Q3 2026 earnings growth tracking around 53.1% YoY.
-- Nasdaq-100 Q3 2026 Factsheet (nasdaq.com): Technology sector weight ~68%, Consumer Discretionary ~15.1%, Telecommunications ~5.9%; top holdings NVDA ~8.36%, AAPL ~7.38%, MSFT ~5.78%, MU ~5.04%, AMD ~4.19%, AMZN ~4.08%.
+- Nasdaq-100 Q3 2026 Official Factsheet (nasdaq.com): Technology sector weight ~68%, Consumer Discretionary ~15.1%, Telecommunications ~5.9% (constituent weights updated to December 22, 2026 in Top 20 table below).
 - Nasdaq index commentary (late 2026): Pure index dividend yield commonly cited near ~0.6% (QQQ 30-day SEC yield ~0.45%); NDX fell 4.65% in November 2026 amid AI data-center spending fatigue and regulatory concerns.
 - 公开指数底稿未披露纳斯达克100指数口径的合并自由现金流与资本开支绝对值，按防幻觉规则记为 null。
 
@@ -64,3 +64,5 @@
 | 18 | INTC | Intel Corporation | 1.38% |
 | 19 | TXN | Texas Instruments Incorporated | 1.23% |
 | 20 | NFLX | Netflix, Inc. | 1.22% |
+
+> Constituent Verification Note (SPCX): SpaceX completed its Nasdaq IPO on June 12, 2026 under ticker SPCX and joined the Nasdaq-100 Index via fast-track inclusion prior to market open on July 7, 2026 (Nasdaq / Invesco QQQ official holdings).

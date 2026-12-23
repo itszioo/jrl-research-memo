@@ -12,7 +12,7 @@
         "unit": "Points",
         "period": "2026-12-22",
         "source_file": "SP500_2026Q4_public_sources.md",
-        "source_quote": "S&P 500 closing price on December 22, 2026: 7,318.07 (-0.42% vs. December 21 close of 7,349.16; CNN / Google Finance).",
+        "source_quote": "S&P 500 closing price on December 22, 2026: 7,318.07 (-0.42% vs. December 21 close of 7,349.16; CNN / Google Finance; December 21 close cross-verified with Yahoo Finance `^GSPC`: 7,349.16).",
         "label_en": "Index Closing Level"
       },
       {
@@ -319,7 +319,7 @@
         "unit": "Points",
         "period": "2026-12-22",
         "source_file": "NDX_2026Q4_public_sources.md",
-        "source_quote": "Nasdaq-100 (NDX) closing price on December 22, 2026: 27,528.26 (-1.33% for the session; Business Insider Markets; December 21 close: 27,748.21 per Nasdaq Global Index Watch).",
+        "source_quote": "Nasdaq-100 (^NDX) closing level on December 22, 2026: 27,528.26 (-369.66 pts / -1.33% vs. December 21 close of 27,897.92; Yahoo Finance / Business Insider Markets).",
         "label_en": "Index Closing Level"
       },
       {
@@ -355,7 +355,7 @@
         "unit": "%",
         "period": "Q3 2026",
         "source_file": "NDX_2026Q4_public_sources.md",
-        "source_quote": "Nasdaq-100 Q3 2026 Factsheet (nasdaq.com): Technology sector weight ~68%, Consumer Discretionary ~15.1%, Telecommunications ~5.9%; top holdings NVDA ~8.36%, AAPL ~7.38%, MSFT ~5.78%, MU ~5.04%, AMD ~4.19%, AMZN ~4.08%.",
+        "source_quote": "Nasdaq-100 Q3 2026 Official Factsheet (nasdaq.com): Technology sector weight ~68%, Consumer Discretionary ~15.1%, Telecommunications ~5.9% (constituent weights updated to December 22, 2026 in Top 20 table below).",
         "label_en": "Technology Sector Weight"
       },
       {
@@ -473,7 +473,7 @@
     },
     "falsification_rules": [
       "AI资本开支回报证伪：纳斯达克100季度盈利同比增速从Q3的53.1%骤降至10%以下，同时大型科技股AI数据中心资本开支继续失控扩张。",
-      "头部集中度反噬：科技板块（权重68%）或前六大权重股（NVDA/AAPL/MSFT/MU/AMD/AMZN）出现系统性盈利下修，拖累指数较前高回撤超25%。",
+      "头部集中度反噬：科技板块（权重68%）或前六大权重股（AAPL/MSFT/NVDA/AMZN/MU/META，合计约32.09%）出现系统性盈利下修，拖累指数较前高回撤超25%。",
       "估值溢价崩塌：在利率重回上行或监管收紧背景下，纳斯达克100相对标普500的前瞻估值溢价收窄且盈利增速不再领先，削弱高波动配置价值。"
     ],
     "top_holdings": {
@@ -602,14 +602,16 @@
           "weight": 1.22
         }
       ],
-      "source_label_en": "Stock Analysis (QQQ)"
+      "source_label_en": "Stock Analysis (QQQ)",
+      "note": "注：第10大权重股 SPCX（SpaceX）已于 2026-06-12 在纳斯达克上市，并于 2026-07-07 通过快速通道正式纳入纳指 100（Nasdaq / Invesco QQQ 官方口径）。",
+      "note_en": "Note: #10 holding SPCX (SpaceX) completed its Nasdaq IPO on 2026-06-12 and joined the Nasdaq-100 via fast-track inclusion on 2026-07-07 (Nasdaq / Invesco QQQ)."
     },
     "name_en": "Nasdaq-100 Index",
     "chain_layer_en": "U.S. Tech Growth Benchmark / Non-Financial Large-Caps",
     "one_line_summary_en": "Tech accounts for 68% with +53.1% Q3 earnings; AI CapEx payback and volatility drive risk.",
     "falsification_rules_en": [
       "AI CapEx ROI falsification: Quarterly YoY earnings growth plunges from 53.1% (Q3) below 10% while mega-cap AI CapEx keeps accelerating.",
-      "Concentration backlash: Systemic earnings downgrades across tech (68% weight) or top six holdings trigger a >25% drawdown from peak.",
+      "Concentration backlash: Systemic earnings downgrades across tech (68% weight) or Dec 22 top six holdings (AAPL/MSFT/NVDA/AMZN/MU/META, ~32.09%) trigger a >25% drawdown from peak.",
       "Premium collapse: Higher rates or tighter regulation compress forward P/E premium vs. S&P 500 as earnings leadership fades."
     ]
   },
@@ -618,61 +620,79 @@
     "name": "维萨 (Visa Inc.)",
     "chain_layer": "全球支付清算网络 / 金融基础设施双寡头",
     "updated_at": "2026-12-22",
-    "one_line_summary": "FY26营收459亿美元且FCF达221亿，高现金流网络护城河稳固，估值约35倍。",
+    "one_line_summary": "FY26全年营收459亿美元、FCF 220.6亿，高现金流网络护城河稳固，滚动PE 35.61倍。",
     "metrics": [
       {
-        "label": "净营收 (Net Revenue)",
+        "label": "全年净营收 (Net Revenue)",
         "value": 45.9,
         "unit": "USD Billion",
         "period": "FY2026",
         "source_file": "V_2026_public_sources.md",
-        "source_quote": "Visa FY2026 Earnings Release (q4cdn.com, ended Sep 30, 2026): Full-year FY2026 Net Revenue reached $45.9 billion (+15% nominal, +14% constant-dollar YoY).",
-        "label_en": "Net Revenue"
+        "source_quote": "Visa FY2026 Form 10-K (SEC, ended Sep 30, 2026): Full-year FY2026 Net Revenue reached $45.90 billion ($45,903 million, +15% nominal, +14% constant-dollar YoY).",
+        "label_en": "Full-Year Net Revenue"
       },
       {
-        "label": "营业利润率 (Operating Margin)",
+        "label": "全年营业利润率 (Operating Margin)",
         "value": 61.24,
         "unit": "%",
         "period": "FY2026",
         "source_file": "V_2026_public_sources.md",
-        "source_quote": "Visa FY2026 Financial Results: Operating Margin stood at 61.24% (operating income of $28.1 billion on $45.9 billion net revenue).",
-        "label_en": "Operating Margin"
+        "source_quote": "Visa FY2026 Form 10-K (SEC, ended Sep 30, 2026): Operating Margin stood at 61.24% (operating income of $28.1 billion on $45.90 billion net revenue).",
+        "label_en": "Full-Year Operating Margin"
       },
       {
-        "label": "经营现金流 (Operating Cash Flow)",
+        "label": "全年经营现金流 (Operating Cash Flow)",
         "value": 23.73,
         "unit": "USD Billion",
         "period": "FY2026",
         "source_file": "V_2026_public_sources.md",
-        "source_quote": "Visa FY2026 Financial Results: Operating Cash Flow was $23.728 billion ($23.7 billion).",
-        "label_en": "Operating Cash Flow"
+        "source_quote": "Visa FY2026 Form 10-K (SEC, ended Sep 30, 2026): Operating Cash Flow (cash provided by operating activities) was $23.73 billion ($23,728 million).",
+        "label_en": "Full-Year Operating Cash Flow"
       },
       {
-        "label": "自由现金流 (Free Cash Flow)",
-        "value": 22.1,
+        "label": "全年自由现金流 (Free Cash Flow)",
+        "value": 22.06,
         "unit": "USD Billion",
         "period": "FY2026",
         "source_file": "V_2026_public_sources.md",
-        "source_quote": "Visa FY2026 Financial Results: Free Cash Flow reached $22.1 billion (operating cash flow of $23.7 billion minus ~$1.7 billion CapEx).",
-        "label_en": "Free Cash Flow"
+        "source_quote": "Visa FY2026 Form 10-K (SEC, ended Sep 30, 2026): Free Cash Flow reached $22.06 billion ($22,057 million = $23,728M operating cash flow minus $1,671M CapEx; arithmetically reconciled).",
+        "label_en": "Full-Year Free Cash Flow"
       },
       {
-        "label": "资本开支 (CapEx)",
-        "value": 1.7,
+        "label": "全年资本开支 (CapEx)",
+        "value": 1.67,
         "unit": "USD Billion",
         "period": "FY2026",
         "source_file": "V_2026_public_sources.md",
-        "source_quote": "Visa FY2026 Financial Results: Capital Expenditures (CapEx) were approximately $1.7 billion.",
-        "label_en": "Capital Expenditures (CapEx)"
+        "source_quote": "Visa FY2026 Form 10-K (SEC, ended Sep 30, 2026): Capital Expenditures (property, equipment & technology additions) were $1.67 billion ($1,671 million).",
+        "label_en": "Full-Year CapEx"
       },
       {
-        "label": "GAAP 净利润 (Net Income)",
+        "label": "全年 GAAP 净利润 (Net Income)",
         "value": 23.5,
         "unit": "USD Billion",
         "period": "FY2026",
         "source_file": "V_2026_public_sources.md",
-        "source_quote": "Visa FY2026 Earnings Release (q4cdn.com): GAAP Net Income was $23.5 billion ($23.504 billion, up 17% YoY); Non-GAAP Net Income was $25.3 billion.",
-        "label_en": "GAAP Net Income"
+        "source_quote": "Visa FY2026 Form 10-K (SEC, ended Sep 30, 2026): GAAP Net Income was $23.50 billion ($23,504 million, +17% YoY); GAAP Diluted Class A EPS was $12.32 (Non-GAAP Net Income $25.31 billion / Non-GAAP EPS $13.27).",
+        "label_en": "Full-Year GAAP Net Income"
+      },
+      {
+        "label": "收盘股价 (Close Price)",
+        "value": 438.72,
+        "unit": "USD",
+        "period": "2026-12-22",
+        "source_file": "V_2026_public_sources.md",
+        "source_quote": "Market Data (December 22, 2026, Stock Analysis / Yahoo Finance parity): Visa (NYSE: V) closed at $438.72 (+$6.02 / +1.39% vs. Dec 21 close of $432.70).",
+        "label_en": "Closing Stock Price"
+      },
+      {
+        "label": "滚动市盈率 (Trailing GAAP P/E)",
+        "value": 35.61,
+        "unit": "x",
+        "period": "2026-12-22",
+        "source_file": "V_2026_public_sources.md",
+        "source_quote": "Valuation Basis (December 22, 2026, SEC Form 10-K GAAP EPS basis): Trailing GAAP P/E = 35.61x ($438.72 Dec 22 close divided by $12.32 FY2026 GAAP diluted EPS).",
+        "label_en": "Trailing GAAP P/E"
       }
     ],
     "series": [
@@ -718,41 +738,41 @@
         "name": "巴菲特",
         "subtitle": "价值与护城河 · 安全边际核查",
         "status": "pass",
-        "reason": "FY26净营收459亿美元、营业利润率61.24%且FCF达221亿美元，支付网络护城河深厚，唯35倍PE安全边际需留心。",
+        "reason": "FY26全年净营收459亿美元、营业利润率61.24%且FCF达220.6亿美元，支付网络护城河深厚，唯35.61倍PE安全边际需留心。",
         "source_prompt": "sou350121/investment-masters-handbook/investors/warren_buffett.md",
         "name_en": "Warren Buffett",
         "subtitle_en": "Moats & Intrinsic Value · Margin of Safety",
-        "reason_en": "FY26 revenue hit $45.9B, 61.24% margin and $22.1B FCF confirm a wide moat, though ~35x P/E warrants valuation discipline."
+        "reason_en": "Full-year FY26 revenue hit $45.90B, 61.24% margin and $22.06B FCF confirm a wide moat, though 35.61x P/E warrants discipline."
       },
       "duan_yongping": {
         "name": "段永平",
         "subtitle": "本分与商业模式 · 自由现金流核查",
         "status": "pass",
-        "reason": "轻资产清算网络商业模式极简清晰，FY26自由现金流221亿美元、CapEx仅17亿美元，现金创造能力极强。",
+        "reason": "轻资产清算网络商业模式极简清晰，FY26全年自由现金流220.6亿美元、CapEx仅16.7亿美元，现金创造能力极强。",
         "source_prompt": "sou350121/investment-masters-handbook/investors/duan_yongping.md",
         "name_en": "Duan Yongping",
         "subtitle_en": "Benfen & Business Model · Free Cash Flow",
-        "reason_en": "Asset-light clearing network is simple and durable; $22.1B FCF on just $1.7B CapEx shows exceptional cash conversion."
+        "reason_en": "Asset-light clearing network is simple and durable; $22.06B FCF on just $1.67B CapEx shows exceptional cash conversion."
       },
       "munger": {
         "name": "芒格",
         "subtitle": "逆向思维 · 心理偏误与均值回归",
         "status": "watch",
-        "reason": "61.24%超额利润率与双寡头格局极具吸引力，但滚动PE约35.4倍偏高，须防反垄断监管与费率下压。",
+        "reason": "61.24%超额利润率与双寡头格局极具吸引力，但滚动PE达35.61倍偏高，须防反垄断监管与费率下压。",
         "source_prompt": "sou350121/investment-masters-handbook/investors/charlie_munger.md",
         "name_en": "Charlie Munger",
         "subtitle_en": "Inversion · Biases & Mean Reversion",
-        "reason_en": "A 61.24% operating margin and duopoly are compelling, but ~35.4x P/E faces antitrust and fee-cap tail risks."
+        "reason_en": "A 61.24% operating margin and duopoly are compelling, but 35.61x GAAP P/E faces antitrust and fee-cap tail risks."
       },
       "michael_burry": {
         "name": "迈克尔·伯里",
         "subtitle": "大空头原型 · 逆向与泡沫核查",
         "status": "watch",
-        "reason": "现金流与CapEx比例优异，但股价438.82美元对应约35.4倍滚动PE估值偏贵，若消费放缓易触发杀估值。",
+        "reason": "现金流与CapEx比例优异，但股价438.72美元对应35.61倍滚动GAAP PE估值偏贵，若消费放缓易触发杀估值。",
         "source_prompt": "sou350121/investment-masters-handbook/investors/michael_burry.md",
         "name_en": "Michael Burry",
         "subtitle_en": "Contrarian · Bubble & Stress-Test Review",
-        "reason_en": "FCF-to-CapEx ratio is strong, yet $438.82 at ~35.4x trailing P/E leaves little cushion if spending cools."
+        "reason_en": "FCF-to-CapEx ratio is strong, yet $438.72 at 35.61x trailing GAAP P/E leaves little cushion if spending cools."
       },
       "ray_dalio": {
         "name": "瑞·达利欧",
@@ -772,7 +792,7 @@
     ],
     "name_en": "Visa Inc.",
     "chain_layer_en": "Global Payment Network / Financial Infrastructure Duopoly",
-    "one_line_summary_en": "FY26 revenue $45.9B and FCF $22.1B underpin a wide network moat at ~35x trailing P/E.",
+    "one_line_summary_en": "Full-year FY26 revenue $45.90B and FCF $22.06B anchor a wide moat at 35.61x trailing P/E.",
     "falsification_rules_en": [
       "Moat erosion: Regulatory fee caps or real-time/stablecoin alternatives push annual operating margin below 55% or revenue growth under 5% for two quarters.",
       "Cash-flow deterioration: FCF conversion (FCF / Net Income) drops below 80%, or litigation/tech spend lifts CapEx above $3.5B.",
@@ -878,8 +898,8 @@
             "status": "realized",
             "status_label": "已兑现 · 持续执行",
             "status_label_en": "Executed",
-            "outcome": "由 FY26 充沛自由现金流 ($22.1B) 支撑，持续兑现每股回报。",
-            "outcome_en": "Fully backed by $22.1B FY26 FCF supporting ongoing per-share compounding."
+            "outcome": "由 FY26 充沛自由现金流 ($22.06B) 支撑，持续兑现每股回报。",
+            "outcome_en": "Fully backed by $22.06B FY26 FCF supporting ongoing per-share compounding."
           }
         ]
       }
@@ -890,61 +910,79 @@
     "name": "万事达 (Mastercard Inc.)",
     "chain_layer": "全球支付清算网络 / 金融基础设施双寡头",
     "updated_at": "2026-12-22",
-    "one_line_summary": "Q3营收98.1亿美元增14%、营业利润率59.8%，轻资产高FCF，PE约33倍。",
+    "one_line_summary": "Q3单季营收98.1亿美元增14%、营业利润率59.8%，轻资产高FCF，滚动PE 35.04倍。",
     "metrics": [
       {
-        "label": "季度净营收 (Net Revenue)",
+        "label": "单季净营收 (Net Revenue)",
         "value": 9.81,
         "unit": "USD Billion",
         "period": "Q3 2026",
         "source_file": "MA_2026_public_sources.md",
-        "source_quote": "Mastercard Q3 2026 Earnings Release (q4cdn.com, ended Sep 30, 2026): Q3 2026 Net Revenue was $9.807 billion ($9.8 billion), up 14% YoY.",
+        "source_quote": "Mastercard Q3 2026 Earnings Release & Form 10-Q (SEC / Mastercard IR, ended Sep 30, 2026): Q3 2026 Net Revenue was $9.81 billion ($9,807 million), up 14% YoY.",
         "label_en": "Quarterly Net Revenue"
       },
       {
-        "label": "GAAP 营业利润率 (Operating Margin)",
+        "label": "单季 GAAP 营业利润率 (Operating Margin)",
         "value": 59.8,
         "unit": "%",
         "period": "Q3 2026",
         "source_file": "MA_2026_public_sources.md",
-        "source_quote": "Mastercard Q3 2026 Earnings Release (q4cdn.com / sec.gov): GAAP Operating Margin was 59.8% (Adjusted Non-GAAP Operating Margin 60.5%).",
-        "label_en": "GAAP Operating Margin"
+        "source_quote": "Mastercard Q3 2026 Earnings Release & Form 10-Q (SEC / Mastercard IR): GAAP Operating Margin was 59.8% (Adjusted Non-GAAP Operating Margin 60.5%).",
+        "label_en": "Quarterly GAAP Operating Margin"
       },
       {
-        "label": "季度经营现金流 (Operating Cash Flow)",
+        "label": "单季经营现金流 (Operating Cash Flow)",
         "value": 5.09,
         "unit": "USD Billion",
         "period": "Q3 2026",
         "source_file": "MA_2026_public_sources.md",
-        "source_quote": "Mastercard Q3 2026 Cash Flow Data: Q3 2026 Operating Cash Flow was approximately $5.09 billion (-10.2% YoY).",
+        "source_quote": "Mastercard Q3 2026 Form 10-Q Cash Flow Data (three months ended Sep 30, 2026): Q3 2026 Operating Cash Flow was $5.09 billion ($5,090 million, -10.2% YoY).",
         "label_en": "Quarterly Operating Cash Flow"
       },
       {
-        "label": "季度自由现金流 (Free Cash Flow)",
+        "label": "单季自由现金流 (Free Cash Flow)",
         "value": 4.87,
         "unit": "USD Billion",
         "period": "Q3 2026",
         "source_file": "MA_2026_public_sources.md",
-        "source_quote": "Mastercard Q3 2026 Cash Flow Data: Q3 2026 Free Cash Flow was approximately $4.87 billion (operating cash flow minus CapEx).",
+        "source_quote": "Mastercard Q3 2026 Form 10-Q Cash Flow Data (three months ended Sep 30, 2026): Q3 2026 Free Cash Flow was $4.87 billion ($4,868 million = $5,090M operating cash flow minus $222M CapEx).",
         "label_en": "Quarterly Free Cash Flow"
       },
       {
-        "label": "季度资本开支 (CapEx)",
-        "value": 222,
-        "unit": "USD Million",
+        "label": "单季资本开支 (CapEx)",
+        "value": 0.222,
+        "unit": "USD Billion",
         "period": "Q3 2026",
         "source_file": "MA_2026_public_sources.md",
-        "source_quote": "Mastercard Q3 2026 Cash Flow Data: Q3 2026 Capital Expenditures (CapEx) were $222 million (+24.7% YoY).",
+        "source_quote": "Mastercard Q3 2026 Form 10-Q Cash Flow Data (three months ended Sep 30, 2026): Q3 2026 Capital Expenditures (CapEx) were $222 million ($0.222 billion, +24.7% YoY).",
         "label_en": "Quarterly CapEx"
       },
       {
-        "label": "季度 GAAP 净利润 (Net Income)",
+        "label": "单季 GAAP 净利润 (Net Income)",
         "value": 4.63,
         "unit": "USD Billion",
         "period": "Q3 2026",
         "source_file": "MA_2026_public_sources.md",
-        "source_quote": "Mastercard Q3 2026 Earnings Release (q4cdn.com): GAAP Net Income reached $4.63 billion ($4.6 billion, +18% YoY; Adjusted $4.7 billion).",
+        "source_quote": "Mastercard Q3 2026 Earnings Release & Form 10-Q (SEC / Mastercard IR): Q3 2026 GAAP Net Income reached $4.63 billion (+18% YoY; GAAP Diluted EPS $5.28; Adjusted Net Income $4.7B / Adjusted EPS $5.31).",
         "label_en": "Quarterly GAAP Net Income"
+      },
+      {
+        "label": "收盘股价 (Close Price)",
+        "value": 669.88,
+        "unit": "USD",
+        "period": "2026-12-22",
+        "source_file": "MA_2026_public_sources.md",
+        "source_quote": "Market Data (December 22, 2026, Mastercard IR / Yahoo Finance parity): Mastercard (NYSE: MA) closed at $669.88 (+$10.89 / +1.65% vs. Dec 21 close of $658.99).",
+        "label_en": "Closing Stock Price"
+      },
+      {
+        "label": "滚动市盈率 (Trailing GAAP P/E)",
+        "value": 35.04,
+        "unit": "x",
+        "period": "2026-12-22",
+        "source_file": "MA_2026_public_sources.md",
+        "source_quote": "Valuation Basis (December 22, 2026, SEC TTM GAAP EPS basis): Trailing GAAP P/E = 35.04x ($669.88 Dec 22 close divided by $19.12 TTM GAAP diluted EPS through Q3 2026).",
+        "label_en": "Trailing GAAP P/E"
       }
     ],
     "series": [
@@ -1006,7 +1044,7 @@
         "name": "段永平",
         "subtitle": "本分与商业模式 · 自由现金流核查",
         "status": "pass",
-        "reason": "全球清算网络商业模式简单可理解，单季CapEx仅2.22亿美元而FCF达48.7亿美元，现金流折现底座扎实。",
+        "reason": "全球清算网络商业模式简单可理解，单季CapEx仅2.22亿美元（0.222 USD Billion）而FCF达48.7亿美元，现金流折现底座扎实。",
         "source_prompt": "sou350121/investment-masters-handbook/investors/duan_yongping.md",
         "name_en": "Duan Yongping",
         "subtitle_en": "Benfen & Business Model · Free Cash Flow",
@@ -1016,21 +1054,21 @@
         "name": "芒格",
         "subtitle": "逆向思维 · 心理偏误与均值回归",
         "status": "watch",
-        "reason": "高利润率与轻资产属性极佳，但单季经营现金流同比回落10.2%且PE约32.6-34.5倍，须防监管与估值回调。",
+        "reason": "高利润率与轻资产属性极佳，但单季经营现金流同比回落10.2%且滚动GAAP PE达35.04倍，须防监管与估值回调。",
         "source_prompt": "sou350121/investment-masters-handbook/investors/charlie_munger.md",
         "name_en": "Charlie Munger",
         "subtitle_en": "Inversion · Biases & Mean Reversion",
-        "reason_en": "Elite margin and asset-light model, though Q3 OCF dipped 10.2% YoY and ~32.6x-34.5x P/E invites regulatory/valuation scrutiny."
+        "reason_en": "Elite margin and asset-light model, though Q3 OCF dipped 10.2% YoY and 35.04x GAAP P/E invites regulatory/valuation scrutiny."
       },
       "michael_burry": {
         "name": "迈克尔·伯里",
         "subtitle": "大空头原型 · 逆向与泡沫核查",
         "status": "watch",
-        "reason": "单季CapEx同比增24.7%而经营现金流降10.2%，669.88美元对应约33倍PE偏贵，须跟踪现金流背离是否持续。",
+        "reason": "单季CapEx同比增24.7%而经营现金流降10.2%，股价669.88美元对应35.04倍滚动PE偏贵，须跟踪现金流背离是否持续。",
         "source_prompt": "sou350121/investment-masters-handbook/investors/michael_burry.md",
         "name_en": "Michael Burry",
         "subtitle_en": "Contrarian · Bubble & Stress-Test Review",
-        "reason_en": "CapEx rose 24.7% while OCF fell 10.2% YoY; at $669.88 (~33x P/E), watch whether cash-flow divergence persists."
+        "reason_en": "CapEx rose 24.7% while OCF fell 10.2% YoY; at $669.88 (35.04x GAAP P/E), watch whether cash-flow divergence persists."
       },
       "ray_dalio": {
         "name": "瑞·达利欧",
@@ -1050,7 +1088,7 @@
     ],
     "name_en": "Mastercard Inc.",
     "chain_layer_en": "Global Payment Network / Financial Infrastructure Duopoly",
-    "one_line_summary_en": "Q3 revenue $9.81B (+14%), 59.8% margin & strong FCF at ~33x trailing P/E.",
+    "one_line_summary_en": "Q3 single-quarter revenue $9.81B (+14%), 59.8% margin & $4.87B FCF at 35.04x trailing P/E.",
     "falsification_rules_en": [
       "Cash-flow divergence: Operating cash flow YoY decline (Q3: -10.2%) persists for two more quarters despite double-digit revenue growth.",
       "Duopoly pressure: Regulatory fee caps or account-to-account rails push GAAP operating margin from 59.8% down below 53%.",

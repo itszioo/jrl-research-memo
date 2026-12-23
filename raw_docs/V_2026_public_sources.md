@@ -12,13 +12,14 @@
 
 ## Core Verbatim Facts & Excerpts
 
-- Visa FY2026 Earnings Release (q4cdn.com, ended Sep 30, 2026): Full-year FY2026 Net Revenue reached $45.9 billion (+15% nominal, +14% constant-dollar YoY).
-- Visa FY2026 Financial Results: Operating Margin stood at 61.24% (operating income of $28.1 billion on $45.9 billion net revenue).
-- Visa FY2026 Financial Results: Operating Cash Flow was $23.728 billion ($23.7 billion).
-- Visa FY2026 Financial Results: Free Cash Flow reached $22.1 billion (operating cash flow of $23.7 billion minus ~$1.7 billion CapEx).
-- Visa FY2026 Financial Results: Capital Expenditures (CapEx) were approximately $1.7 billion.
-- Visa FY2026 Earnings Release (q4cdn.com): GAAP Net Income was $23.5 billion ($23.504 billion, up 17% YoY); Non-GAAP Net Income was $25.3 billion.
-- Market Data (December 22, 2026): Visa (NYSE: V) closed at $438.82 (+1.41%; Zacks); Trailing P/E ~35.39x-35.58x (GuruFocus / MarketBeat).
+- Visa FY2026 Form 10-K (SEC, ended Sep 30, 2026): Full-year FY2026 Net Revenue reached $45.90 billion ($45,903 million, +15% nominal, +14% constant-dollar YoY).
+- Visa FY2026 Form 10-K (SEC, ended Sep 30, 2026): Operating Margin stood at 61.24% (operating income of $28.1 billion on $45.90 billion net revenue).
+- Visa FY2026 Form 10-K (SEC, ended Sep 30, 2026): Operating Cash Flow (cash provided by operating activities) was $23.73 billion ($23,728 million).
+- Visa FY2026 Form 10-K (SEC, ended Sep 30, 2026): Capital Expenditures (property, equipment & technology additions) were $1.67 billion ($1,671 million).
+- Visa FY2026 Form 10-K (SEC, ended Sep 30, 2026): Free Cash Flow reached $22.06 billion ($22,057 million = $23,728M operating cash flow minus $1,671M CapEx; arithmetically reconciled).
+- Visa FY2026 Form 10-K (SEC, ended Sep 30, 2026): GAAP Net Income was $23.50 billion ($23,504 million, +17% YoY); GAAP Diluted Class A EPS was $12.32 (Non-GAAP Net Income $25.31 billion / Non-GAAP EPS $13.27).
+- Market Data (December 22, 2026, Stock Analysis / Yahoo Finance parity): Visa (NYSE: V) closed at $438.72 (+$6.02 / +1.39% vs. Dec 21 close of $432.70).
+- Valuation Basis (December 22, 2026, SEC Form 10-K GAAP EPS basis): Trailing GAAP P/E = 35.61x ($438.72 Dec 22 close divided by $12.32 FY2026 GAAP diluted EPS).
 
 ---
 
