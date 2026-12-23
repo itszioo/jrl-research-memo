@@ -1084,8 +1084,74 @@
       });
   }
 
+  function bindSmartHeader() {
+    var header = document.querySelector(".site-header");
+    if (!header) {
+      return;
+    }
+
+    var lastY = Math.max(0, window.scrollY || window.pageYOffset || 0);
+    var downAcc = 0;
+    var upAcc = 0;
+    var ticking = false;
+
+    function updateHeader() {
+      ticking = false;
+      var currentY = window.scrollY || window.pageYOffset || 0;
+
+      if (els.drawer && els.drawer.classList.contains("is-open")) {
+        lastY = currentY;
+        return;
+      }
+
+      if (currentY <= 60) {
+        header.classList.remove("is-hidden");
+        header.classList.remove("is-elevated");
+        downAcc = 0;
+        upAcc = 0;
+        lastY = Math.max(0, currentY);
+        return;
+      }
+
+      var maxScroll = document.documentElement.scrollHeight;
+      if (window.innerHeight + currentY >= maxScroll - 20) {
+        lastY = currentY;
+        return;
+      }
+
+      var delta = currentY - lastY;
+      lastY = currentY;
+
+      if (delta > 0) {
+        downAcc += delta;
+        upAcc = 0;
+        if (downAcc > 14) {
+          header.classList.add("is-hidden");
+          header.classList.remove("is-elevated");
+          downAcc = 0;
+        }
+      } else if (delta < 0) {
+        upAcc += -delta;
+        downAcc = 0;
+        if (upAcc > 10) {
+          header.classList.remove("is-hidden");
+          header.classList.add("is-elevated");
+          upAcc = 0;
+        }
+      }
+    }
+
+    window.addEventListener("scroll", function () {
+      if (!ticking) {
+        ticking = true;
+        window.requestAnimationFrame(updateHeader);
+      }
+    }, { passive: true });
+  }
+
   bindLanguageSwitch();
   bindDrawerEvents();
+  bindSmartHeader();
   loadData();
   loadPersonas();
   loadAuditLog();

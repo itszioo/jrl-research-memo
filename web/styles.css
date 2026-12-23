@@ -73,10 +73,20 @@ code {
 .site-header {
   position: sticky;
   top: 0;
-  z-index: 20;
-  background-color: rgba(255, 255, 255, 0.96);
+  z-index: 40;
+  background-color: var(--bg-page);
   border-top: 3px solid var(--gs-navy);
   border-bottom: 1px solid var(--border-hairline);
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+  will-change: transform;
+}
+
+.site-header.is-hidden {
+  transform: translateY(-100%);
+}
+
+.site-header.is-elevated {
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
 }
 
 .header-inner {
