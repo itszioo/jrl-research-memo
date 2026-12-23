@@ -1,0 +1,37 @@
+name: Update Daily OHLCV & Volume
+
+on:
+  schedule:
+    # Mon-Fri 22:30 UTC (after U.S. regular market close)
+    - cron: "30 22 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-market-data:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch latest daily OHLCV and volume
+        run: python scripts/update_daily_ohlcv.py
+
+      - name: Commit updated market_ohlcv.json if changed
+        run: |
+          if git diff --quiet -- web/data/market_ohlcv.json; then
+            echo "No changes in market_ohlcv.json"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add web/data/market_ohlcv.json
+          git commit -m "chore: update daily OHLCV & volume"
+          git push
