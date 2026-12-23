@@ -12,7 +12,6 @@
   };
 
   var els = {
-    tabs: document.getElementById("brief-ticker-tabs"),
     banner: document.getElementById("brief-status-banner"),
     tickerBadge: document.getElementById("brief-ticker-badge"),
     chainLayer: document.getElementById("brief-chain-layer"),
@@ -72,29 +71,6 @@
     } catch (e) {
       return "";
     }
-  }
-
-  function renderTabs() {
-    clearNode(els.tabs);
-    state.availableTickers.forEach(function (ticker) {
-      var btn = document.createElement("button");
-      btn.type = "button";
-      btn.className = "ticker-tab";
-      btn.setAttribute("role", "tab");
-      btn.setAttribute("aria-selected", ticker === state.activeTicker ? "true" : "false");
-      btn.textContent = ticker;
-      btn.addEventListener("click", function () {
-        if (state.activeTicker !== ticker) {
-          state.activeTicker = ticker;
-          if (window.history && window.history.replaceState) {
-            window.history.replaceState(null, "", "./brief.html?ticker=" + encodeURIComponent(ticker) + window.location.hash);
-          }
-          renderTabs();
-          renderBrief();
-        }
-      });
-      els.tabs.appendChild(btn);
-    });
   }
 
   function renderKpis(kpis) {
@@ -381,7 +357,8 @@
     hideBanner();
 
     document.title = pick(brief, "report_title") || t("briefPageTitle");
-    els.tickerBadge.textContent = ticker;
+    var stockName = pick(stock, "name");
+    els.tickerBadge.textContent = stockName ? ticker + " · " + stockName : ticker;
     els.chainLayer.textContent = pick(stock, "chain_layer") || "—";
     els.updatedAt.textContent = stock.updated_at || "—";
     els.title.textContent = pick(brief, "report_title") || pick(stock, "name");
@@ -422,8 +399,69 @@
     });
   }
 
+  function bindSmartHeader() {
+    var header = document.querySelector(".site-header");
+    if (!header) {
+      return;
+    }
+
+    var lastY = Math.max(0, window.scrollY || window.pageYOffset || 0);
+    var downAcc = 0;
+    var upAcc = 0;
+    var ticking = false;
+
+    function updateHeader() {
+      ticking = false;
+      var currentY = window.scrollY || window.pageYOffset || 0;
+
+      if (currentY <= 60) {
+        header.classList.remove("is-hidden");
+        header.classList.remove("is-elevated");
+        downAcc = 0;
+        upAcc = 0;
+        lastY = Math.max(0, currentY);
+        return;
+      }
+
+      var maxScroll = document.documentElement.scrollHeight;
+      if (window.innerHeight + currentY >= maxScroll - 20) {
+        lastY = currentY;
+        return;
+      }
+
+      var delta = currentY - lastY;
+      lastY = currentY;
+
+      if (delta > 0) {
+        downAcc += delta;
+        upAcc = 0;
+        if (downAcc > 14) {
+          header.classList.add("is-hidden");
+          header.classList.remove("is-elevated");
+          downAcc = 0;
+        }
+      } else if (delta < 0) {
+        upAcc += -delta;
+        downAcc = 0;
+        if (upAcc > 10) {
+          header.classList.remove("is-hidden");
+          header.classList.add("is-elevated");
+          upAcc = 0;
+        }
+      }
+    }
+
+    window.addEventListener("scroll", function () {
+      if (!ticking) {
+        ticking = true;
+        window.requestAnimationFrame(updateHeader);
+      }
+    }, { passive: true });
+  }
+
   function init() {
     bindLang();
+    bindSmartHeader();
     Promise.all([
       fetch(STOCKS_URL, { cache: "no-store" }).then(function (r) { if (!r.ok) throw new Error("stocks HTTP " + r.status); return r.json(); }),
       fetch(BRIEFS_URL, { cache: "no-store" }).then(function (r) { if (!r.ok) throw new Error("briefs HTTP " + r.status); return r.json(); })
@@ -443,7 +481,6 @@
         } else if (state.availableTickers.length > 0) {
           state.activeTicker = state.availableTickers[0];
         }
-        renderTabs();
         renderBrief();
         scrollToHashIfPresent();
       })
