@@ -20,6 +20,7 @@
 - Visa FY2026 Form 10-K (SEC, ended Sep 30, 2026): GAAP Net Income was $23.50 billion ($23,504 million, +17% YoY); GAAP Diluted Class A EPS was $12.32 (Non-GAAP Net Income $25.31 billion / Non-GAAP EPS $13.27).
 - Market Data (December 22, 2026, Stock Analysis / Yahoo Finance parity): Visa (NYSE: V) closed at $438.72 (+$6.02 / +1.39% vs. Dec 21 close of $432.70).
 - Valuation Basis (December 22, 2026, SEC Form 10-K GAAP EPS basis): Trailing GAAP P/E = 35.61x ($438.72 Dec 22 close divided by $12.32 FY2026 GAAP diluted EPS).
+- Macro Rate Backdrop (December 2026, FRED / BLS): U.S. 10Y Treasury yield 5.02% (DGS10, Dec 21), 10Y TIPS real yield 2.87% (DFII10, Dec 21), Core CPI 2.9% YoY (Nov 2026, released Dec 10).
 
 ---
 

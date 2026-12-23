@@ -24,6 +24,14 @@
 
 ---
 
+## Official U.S. Macro Anchors (December 2026, FRED & BLS)
+
+- FRED / U.S. Department of the Treasury (series DGS10, December 21, 2026): U.S. 10-Year Treasury Constant Maturity nominal yield stood at 5.02%.
+- FRED / U.S. Department of the Treasury (series DFII10, December 21, 2026): U.S. 10-Year TIPS inflation-indexed real yield stood at 2.87% (implied 10Y breakeven inflation 2.15%).
+- U.S. Bureau of Labor Statistics (BLS CPI release on December 10, 2026, covering November 2026): Core CPI (all items less food and energy) rose 2.9% YoY (+0.2% MoM); Headline CPI rose 3.7% YoY.
+
+---
+
 ## Verified 2026 Monthly Closing Prices (May 2026 – December 2026)
 
 | Period | Exact Date | Closing Level (Points) | Sources |

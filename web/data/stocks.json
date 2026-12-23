@@ -60,6 +60,33 @@
         "source_quote": "公开指数底稿未披露标普500指数口径的合并自由现金流与资本开支绝对值，按防幻觉规则记为 null。",
         "label_en": "Consolidated Index FCF",
         "source_quote_en": "Public index reports do not disclose consolidated index-level free cash flow or CapEx; recorded as null under anti-hallucination rules."
+      },
+      {
+        "label": "美国10年期国债收益率",
+        "value": 5.02,
+        "unit": "%",
+        "period": "2026-12-21",
+        "source_file": "SP500_2026Q4_public_sources.md",
+        "source_quote": "FRED / U.S. Department of the Treasury (series DGS10, December 21, 2026): U.S. 10-Year Treasury Constant Maturity nominal yield stood at 5.02%.",
+        "label_en": "U.S. 10Y Treasury Yield"
+      },
+      {
+        "label": "10年期TIPS实际利率",
+        "value": 2.87,
+        "unit": "%",
+        "period": "2026-12-21",
+        "source_file": "SP500_2026Q4_public_sources.md",
+        "source_quote": "FRED / U.S. Department of the Treasury (series DFII10, December 21, 2026): U.S. 10-Year TIPS inflation-indexed real yield stood at 2.87% (implied 10Y breakeven inflation 2.15%).",
+        "label_en": "U.S. 10Y TIPS Real Yield"
+      },
+      {
+        "label": "美国核心CPI同比",
+        "value": 2.9,
+        "unit": "%",
+        "period": "2026-11 (12-10发布)",
+        "source_file": "SP500_2026Q4_public_sources.md",
+        "source_quote": "U.S. Bureau of Labor Statistics (BLS CPI release on December 10, 2026, covering November 2026): Core CPI (all items less food and energy) rose 2.9% YoY (+0.2% MoM); Headline CPI rose 3.7% YoY.",
+        "label_en": "U.S. Core CPI YoY"
       }
     ],
     "series": [
@@ -156,12 +183,12 @@
       "ray_dalio": {
         "name": "瑞·达利欧",
         "subtitle": "桥水创始人 · 周期与风险分散",
-        "status": "insufficient",
-        "reason": "前20大权重占48.01%且覆盖约80%-83%美股市值，但底稿缺实际利率、通胀与信用周期数据，暂不足以判定宏观周期。",
+        "status": "watch",
+        "reason": "10Y美债5.02%、TIPS实际利率2.87%叠加核心CPI 2.9%形成高贴现压制，前瞻盈利收益率(5.92%)仅高出无风险利率约90bp，且前20权重占48.01%，风险溢价偏薄。",
         "source_prompt": "jazzqi/ray-dalio-skill + sou350121/investment-masters-handbook/investors/ray_dalio.md",
         "name_en": "Ray Dalio",
         "subtitle_en": "Bridgewater · Macro Cycles & Risk Parity",
-        "reason_en": "Top 20 account for 48.01% of an ~80%-83% U.S. cap index, but real rates, inflation & credit cycle data are absent."
+        "reason_en": "5.02% 10Y yield, 2.87% real yield and 2.9% core CPI anchor tight discounting; ~5.92% fwd earnings yield leaves only ~90bp ERP with 48.01% top-20 concentration."
       }
     },
     "falsification_rules": [
@@ -326,19 +353,28 @@
         "label": "滚动市盈率 (Trailing P/E)",
         "value": 28.61,
         "unit": "x",
-        "period": "2026-11-30",
+        "period": "2026-11-30 (滞后于收盘点位)",
         "source_file": "NDX_2026Q4_public_sources.md",
-        "source_quote": "Siblis Research (November 2026): Nasdaq-100 trailing P/E multiple stood at 28.61x at the close of November 2026.",
+        "source_quote": "Siblis Research (November 30, 2026 month-end release; lags Dec 22 index close): Nasdaq-100 trailing P/E multiple stood at 28.61x.",
         "label_en": "Trailing P/E Ratio"
       },
       {
         "label": "前瞻市盈率 (Forward P/E)",
         "value": 19.97,
         "unit": "x",
-        "period": "2026-11-30",
+        "period": "2026-11-30 (滞后于收盘点位)",
         "source_file": "NDX_2026Q4_public_sources.md",
-        "source_quote": "Siblis Research (November 2026): Nasdaq-100 Forward P/E Ratio was 19.97x, with implied earnings growth of +43.3% and CAPE ratio of 50.90.",
+        "source_quote": "Siblis Research (November 30, 2026 month-end release; lags Dec 22 index close): Nasdaq-100 Forward P/E Ratio was 19.97x (implied earnings growth +43.3%).",
         "label_en": "Forward P/E Ratio"
+      },
+      {
+        "label": "周期调整市盈率 (CAPE)",
+        "value": 50.9,
+        "unit": "x",
+        "period": "2026-11-30 (滞后于收盘点位)",
+        "source_file": "NDX_2026Q4_public_sources.md",
+        "source_quote": "Siblis Research (November 30, 2026 month-end release; lags Dec 22 index close): Nasdaq-100 Cyclically Adjusted P/E (CAPE) ratio stood at 50.90x.",
+        "label_en": "Shiller CAPE Ratio"
       },
       {
         "label": "盈利同比增速",
@@ -367,6 +403,33 @@
         "source_quote": "公开指数底稿未披露纳斯达克100指数口径的合并自由现金流与资本开支绝对值，按防幻觉规则记为 null。",
         "label_en": "Consolidated Index FCF",
         "source_quote_en": "Public index reports do not disclose consolidated index-level free cash flow or CapEx; recorded as null under anti-hallucination rules."
+      },
+      {
+        "label": "美国10年期国债收益率",
+        "value": 5.02,
+        "unit": "%",
+        "period": "2026-12-21",
+        "source_file": "NDX_2026Q4_public_sources.md",
+        "source_quote": "FRED / U.S. Department of the Treasury (series DGS10, December 21, 2026): U.S. 10-Year Treasury Constant Maturity nominal yield stood at 5.02%.",
+        "label_en": "U.S. 10Y Treasury Yield"
+      },
+      {
+        "label": "10年期TIPS实际利率",
+        "value": 2.87,
+        "unit": "%",
+        "period": "2026-12-21",
+        "source_file": "NDX_2026Q4_public_sources.md",
+        "source_quote": "FRED / U.S. Department of the Treasury (series DFII10, December 21, 2026): U.S. 10-Year TIPS inflation-indexed real yield stood at 2.87% (implied 10Y breakeven inflation 2.15%).",
+        "label_en": "U.S. 10Y TIPS Real Yield"
+      },
+      {
+        "label": "美国核心CPI同比",
+        "value": 2.9,
+        "unit": "%",
+        "period": "2026-11 (12-10发布)",
+        "source_file": "NDX_2026Q4_public_sources.md",
+        "source_quote": "U.S. Bureau of Labor Statistics (BLS CPI release on December 10, 2026, covering November 2026): Core CPI (all items less food and energy) rose 2.9% YoY (+0.2% MoM); Headline CPI rose 3.7% YoY.",
+        "label_en": "U.S. Core CPI YoY"
       }
     ],
     "series": [
@@ -463,12 +526,12 @@
       "ray_dalio": {
         "name": "瑞·达利欧",
         "subtitle": "桥水创始人 · 周期与风险分散",
-        "status": "insufficient",
-        "reason": "科技权重68%且CAPE达50.9倍，资产高度集中偏离风险平价原则；但底稿缺实际利率、通胀与信用周期数据，暂不足以判定。",
+        "status": "watch",
+        "reason": "10Y美债5.02%、实际利率2.87%叠加核心CPI 2.9%，高贴现环境不利长久期科技资产；CAPE达50.9倍且科技占比68%，显著偏离风险平价原则。",
         "source_prompt": "jazzqi/ray-dalio-skill + sou350121/investment-masters-handbook/investors/ray_dalio.md",
         "name_en": "Ray Dalio",
         "subtitle_en": "Bridgewater · Macro Cycles & Risk Parity",
-        "reason_en": "68% tech weight and 50.9x CAPE deviate sharply from risk parity; archive lacks real rates, inflation & credit data."
+        "reason_en": "5.02% 10Y yield, 2.87% real yield and 2.9% core CPI pressure long-duration tech; 50.9x CAPE and 68% tech weight sharply diverge from risk parity."
       }
     },
     "falsification_rules": [
@@ -620,7 +683,7 @@
     "name": "维萨 (Visa Inc.)",
     "chain_layer": "全球支付清算网络 / 金融基础设施双寡头",
     "updated_at": "2026-12-22",
-    "one_line_summary": "FY26全年营收459亿美元、FCF 220.6亿，高现金流网络护城河稳固，滚动PE 35.61倍。",
+    "one_line_summary": "FY26全年营收459亿美元、营业利润率61.24%；跨境(+14%)与VAS(+31%)快于MA，唯须盯DOJ反垄断诉讼与35.61倍PE。",
     "metrics": [
       {
         "label": "全年净营收 (Net Revenue)",
@@ -778,11 +841,11 @@
         "name": "瑞·达利欧",
         "subtitle": "桥水创始人 · 周期与风险分散",
         "status": "insufficient",
-        "reason": "营收受益名义消费增长具备一定抗通胀性，但底稿缺跨境消费弹性、实际利率与居民信用违约周期数据，暂不足以判定。",
+        "reason": "10Y美债5.02%、实际利率2.87%与核心CPI 2.9%构成高利率背景，名义消费具韧性；但缺居民信贷违约率与跨境弹性数据，暂保留证据不足。",
         "source_prompt": "jazzqi/ray-dalio-skill + sou350121/investment-masters-handbook/investors/ray_dalio.md",
         "name_en": "Ray Dalio",
         "subtitle_en": "Bridgewater · Macro Cycles & Risk Parity",
-        "reason_en": "Nominal spending tailwinds offer modest inflation buffer, but cross-border, real-rate & credit-default data are missing."
+        "reason_en": "Against 5.02% 10Y yield, 2.87% real yield and 2.9% core CPI, nominal spend holds up, but household credit-default data remain absent."
       }
     },
     "falsification_rules": [
@@ -792,7 +855,7 @@
     ],
     "name_en": "Visa Inc.",
     "chain_layer_en": "Global Payment Network / Financial Infrastructure Duopoly",
-    "one_line_summary_en": "Full-year FY26 revenue $45.90B and FCF $22.06B anchor a wide moat at 35.61x trailing P/E.",
+    "one_line_summary_en": "FY26 $45.90B revenue & 61.24% margin outpace MA in cross-border (+14%) & VAS (+31%); watch DOJ debit suit at 35.61x P/E.",
     "falsification_rules_en": [
       "Moat erosion: Regulatory fee caps or real-time/stablecoin alternatives push annual operating margin below 55% or revenue growth under 5% for two quarters.",
       "Cash-flow deterioration: FCF conversion (FCF / Net Income) drops below 80%, or litigation/tech spend lifts CapEx above $3.5B.",
@@ -910,61 +973,61 @@
     "name": "万事达 (Mastercard Inc.)",
     "chain_layer": "全球支付清算网络 / 金融基础设施双寡头",
     "updated_at": "2026-12-22",
-    "one_line_summary": "Q3单季营收98.1亿美元增14%、营业利润率59.8%，轻资产高FCF，滚动PE 35.04倍。",
+    "one_line_summary": "TTM营收362.9亿、FCF转化率94.8%略胜Visa；率先交割BVNK稳定币，但须盯Q3经营现金流同比-10.2%背离。",
     "metrics": [
       {
-        "label": "单季净营收 (Net Revenue)",
-        "value": 9.81,
+        "label": "TTM 净营收 (Net Revenue)",
+        "value": 36.29,
         "unit": "USD Billion",
-        "period": "Q3 2026",
+        "period": "TTM (至2026-09-30)",
         "source_file": "MA_2026_public_sources.md",
-        "source_quote": "Mastercard Q3 2026 Earnings Release & Form 10-Q (SEC / Mastercard IR, ended Sep 30, 2026): Q3 2026 Net Revenue was $9.81 billion ($9,807 million), up 14% YoY.",
-        "label_en": "Quarterly Net Revenue"
+        "source_quote": "Mastercard TTM through Q3 2026 (12 months ended Sep 30, 2026; SEC Form 10-K/10-Q via Stock Analysis & Macrotrends): TTM Net Revenue reached $36.29 billion ($36,288 million; Q3 2026 single-quarter $9.81B, +14% YoY).",
+        "label_en": "TTM Net Revenue"
       },
       {
-        "label": "单季 GAAP 营业利润率 (Operating Margin)",
-        "value": 59.8,
+        "label": "TTM GAAP 营业利润率 (Operating Margin)",
+        "value": 58.6,
         "unit": "%",
-        "period": "Q3 2026",
+        "period": "TTM (至2026-09-30)",
         "source_file": "MA_2026_public_sources.md",
-        "source_quote": "Mastercard Q3 2026 Earnings Release & Form 10-Q (SEC / Mastercard IR): GAAP Operating Margin was 59.8% (Adjusted Non-GAAP Operating Margin 60.5%).",
-        "label_en": "Quarterly GAAP Operating Margin"
+        "source_quote": "Mastercard TTM through Q3 2026 (12 months ended Sep 30, 2026; SEC Form 10-K/10-Q via Macrotrends): TTM GAAP Operating Margin was 58.60% (TTM operating income $21.266 billion on $36.288 billion revenue; Q3 2026 single-quarter GAAP 59.8% / Adj. 60.5%).",
+        "label_en": "TTM GAAP Operating Margin"
       },
       {
-        "label": "单季经营现金流 (Operating Cash Flow)",
-        "value": 5.09,
+        "label": "TTM 经营现金流 (Operating Cash Flow)",
+        "value": 16.86,
         "unit": "USD Billion",
-        "period": "Q3 2026",
+        "period": "TTM (至2026-09-30)",
         "source_file": "MA_2026_public_sources.md",
-        "source_quote": "Mastercard Q3 2026 Form 10-Q Cash Flow Data (three months ended Sep 30, 2026): Q3 2026 Operating Cash Flow was $5.09 billion ($5,090 million, -10.2% YoY).",
-        "label_en": "Quarterly Operating Cash Flow"
+        "source_quote": "Mastercard TTM through Q3 2026 (12 months ended Sep 30, 2026; SEC Form 10-K/10-Q reconciliation): TTM Operating Cash Flow was $16.86 billion ($16,861 million = FY25 $17,648M + 9M26 $11,859M - 9M25 $12,646M; Q3 2026 single-quarter $5.09B, -10.2% YoY).",
+        "label_en": "TTM Operating Cash Flow"
       },
       {
-        "label": "单季自由现金流 (Free Cash Flow)",
-        "value": 4.87,
+        "label": "TTM 自由现金流 (Free Cash Flow)",
+        "value": 16.08,
         "unit": "USD Billion",
-        "period": "Q3 2026",
+        "period": "TTM (至2026-09-30)",
         "source_file": "MA_2026_public_sources.md",
-        "source_quote": "Mastercard Q3 2026 Form 10-Q Cash Flow Data (three months ended Sep 30, 2026): Q3 2026 Free Cash Flow was $4.87 billion ($4,868 million = $5,090M operating cash flow minus $222M CapEx).",
-        "label_en": "Quarterly Free Cash Flow"
+        "source_quote": "Mastercard TTM through Q3 2026 (12 months ended Sep 30, 2026; SEC Form 10-K/10-Q via Stock Analysis): TTM Free Cash Flow reached $16.08 billion ($16,082 million = $16,861M TTM OCF minus $779M TTM CapEx; FCF conversion 94.8% of GAAP Net Income).",
+        "label_en": "TTM Free Cash Flow"
       },
       {
-        "label": "单季资本开支 (CapEx)",
-        "value": 0.222,
+        "label": "TTM 资本开支 (CapEx)",
+        "value": 0.78,
         "unit": "USD Billion",
-        "period": "Q3 2026",
+        "period": "TTM (至2026-09-30)",
         "source_file": "MA_2026_public_sources.md",
-        "source_quote": "Mastercard Q3 2026 Form 10-Q Cash Flow Data (three months ended Sep 30, 2026): Q3 2026 Capital Expenditures (CapEx) were $222 million ($0.222 billion, +24.7% YoY).",
-        "label_en": "Quarterly CapEx"
+        "source_quote": "Mastercard TTM through Q3 2026 (12 months ended Sep 30, 2026; SEC Form 10-K/10-Q via Stock Analysis): TTM Capital Expenditures (CapEx) were $0.78 billion ($779 million, or 2.1% of TTM revenue; Q3 2026 single-quarter $222M, +24.7% YoY).",
+        "label_en": "TTM CapEx"
       },
       {
-        "label": "单季 GAAP 净利润 (Net Income)",
-        "value": 4.63,
+        "label": "TTM GAAP 净利润 (Net Income)",
+        "value": 16.96,
         "unit": "USD Billion",
-        "period": "Q3 2026",
+        "period": "TTM (至2026-09-30)",
         "source_file": "MA_2026_public_sources.md",
-        "source_quote": "Mastercard Q3 2026 Earnings Release & Form 10-Q (SEC / Mastercard IR): Q3 2026 GAAP Net Income reached $4.63 billion (+18% YoY; GAAP Diluted EPS $5.28; Adjusted Net Income $4.7B / Adjusted EPS $5.31).",
-        "label_en": "Quarterly GAAP Net Income"
+        "source_quote": "Mastercard TTM through Q3 2026 (12 months ended Sep 30, 2026; SEC Form 10-K/10-Q via Macrotrends): TTM GAAP Net Income reached $16.96 billion ($16,958 million; TTM GAAP Diluted EPS $19.12; Q3 2026 single-quarter $4.63B, +18% YoY).",
+        "label_en": "TTM GAAP Net Income"
       },
       {
         "label": "收盘股价 (Close Price)",
@@ -1034,51 +1097,51 @@
         "name": "巴菲特",
         "subtitle": "价值与护城河 · 安全边际核查",
         "status": "pass",
-        "reason": "Q3营收98.1亿美元增14%、营业利润率59.8%、单季FCF 48.7亿美元，双寡头网络壁垒深厚，持续复利能力突出。",
+        "reason": "TTM营收362.9亿、营业利润率58.6%、FCF 160.8亿美元，无DOJ借记卡直诉且率先卡位BVNK稳定币，长期复利质量稳健。",
         "source_prompt": "sou350121/investment-masters-handbook/investors/warren_buffett.md",
         "name_en": "Warren Buffett",
         "subtitle_en": "Moats & Intrinsic Value · Margin of Safety",
-        "reason_en": "Q3 revenue $9.81B (+14%), 59.8% margin and $4.87B FCF highlight durable duopoly compounding power."
+        "reason_en": "TTM revenue $36.29B, 58.6% margin and $16.08B FCF; avoids direct DOJ debit suit and leads on BVNK stablecoin rails."
       },
       "duan_yongping": {
         "name": "段永平",
         "subtitle": "本分与商业模式 · 自由现金流核查",
         "status": "pass",
-        "reason": "全球清算网络商业模式简单可理解，单季CapEx仅2.22亿美元（0.222 USD Billion）而FCF达48.7亿美元，现金流折现底座扎实。",
+        "reason": "TTM CapEx仅7.8亿美元（占营收2.1%，低于Visa的3.6%），FCF转化率达94.8%略胜Visa，现金创造效率优异。",
         "source_prompt": "sou350121/investment-masters-handbook/investors/duan_yongping.md",
         "name_en": "Duan Yongping",
         "subtitle_en": "Benfen & Business Model · Free Cash Flow",
-        "reason_en": "Simple global payment rail; $4.87B quarterly FCF on only $222M CapEx anchors long-term cash-flow visibility."
+        "reason_en": "TTM CapEx is just $0.78B (2.1% of revenue vs. Visa's 3.6%), yielding 94.8% FCF conversion with elite capital efficiency."
       },
       "munger": {
         "name": "芒格",
         "subtitle": "逆向思维 · 心理偏误与均值回归",
         "status": "watch",
-        "reason": "高利润率与轻资产属性极佳，但单季经营现金流同比回落10.2%且滚动GAAP PE达35.04倍，须防监管与估值回调。",
+        "reason": "TTM现金流扎实但Q3单季经营现金流同比降10.2%，跨境(+11%)与VAS(+19%)增速低于Visa，35.04倍PE仍须防中东旅游扰动。",
         "source_prompt": "sou350121/investment-masters-handbook/investors/charlie_munger.md",
         "name_en": "Charlie Munger",
         "subtitle_en": "Inversion · Biases & Mean Reversion",
-        "reason_en": "Elite margin and asset-light model, though Q3 OCF dipped 10.2% YoY and 35.04x GAAP P/E invites regulatory/valuation scrutiny."
+        "reason_en": "Solid TTM cash flow, yet Q3 OCF fell 10.2% YoY, cross-border (+11%) & VAS (+19%) trail Visa, and 35.04x P/E faces travel headwinds."
       },
       "michael_burry": {
         "name": "迈克尔·伯里",
         "subtitle": "大空头原型 · 逆向与泡沫核查",
         "status": "watch",
-        "reason": "单季CapEx同比增24.7%而经营现金流降10.2%，股价669.88美元对应35.04倍滚动PE偏贵，须跟踪现金流背离是否持续。",
+        "reason": "Q3单季CapEx同比增24.7%而经营现金流降10.2%，与营收+14%背离；669.88美元对应35.04倍滚动PE，须跟踪Q4是否修复。",
         "source_prompt": "sou350121/investment-masters-handbook/investors/michael_burry.md",
         "name_en": "Michael Burry",
         "subtitle_en": "Contrarian · Bubble & Stress-Test Review",
-        "reason_en": "CapEx rose 24.7% while OCF fell 10.2% YoY; at $669.88 (35.04x GAAP P/E), watch whether cash-flow divergence persists."
+        "reason_en": "Q3 CapEx jumped 24.7% while OCF fell 10.2% vs. +14% revenue; at $669.88 (35.04x P/E), watch if Q4 reverses the divergence."
       },
       "ray_dalio": {
         "name": "瑞·达利欧",
         "subtitle": "桥水创始人 · 周期与风险分散",
         "status": "insufficient",
-        "reason": "支付网络受全球名义消费与跨境周期驱动，但底稿缺实际利率、通胀走势与全球信贷违约数据，暂不足以判定宏观周期。",
+        "reason": "10Y美债5.02%、实际利率2.87%与核心CPI 2.9%高企，跨境旅游对地缘敏感；因缺全球居民信贷违约周期数据，暂保留证据不足。",
         "source_prompt": "jazzqi/ray-dalio-skill + sou350121/investment-masters-handbook/investors/ray_dalio.md",
         "name_en": "Ray Dalio",
         "subtitle_en": "Bridgewater · Macro Cycles & Risk Parity",
-        "reason_en": "Driven by nominal global consumption and cross-border flows, but real rates, inflation & credit data are absent."
+        "reason_en": "With 5.02% 10Y yield, 2.87% real yield and 2.9% core CPI, cross-border travel is exposed; global household credit-default data remain absent."
       }
     },
     "falsification_rules": [
@@ -1088,7 +1151,7 @@
     ],
     "name_en": "Mastercard Inc.",
     "chain_layer_en": "Global Payment Network / Financial Infrastructure Duopoly",
-    "one_line_summary_en": "Q3 single-quarter revenue $9.81B (+14%), 59.8% margin & $4.87B FCF at 35.04x trailing P/E.",
+    "one_line_summary_en": "TTM revenue $36.29B & 94.8% FCF conversion edge Visa; early BVNK stablecoin bet tempered by Q3 OCF -10.2% dip.",
     "falsification_rules_en": [
       "Cash-flow divergence: Operating cash flow YoY decline (Q3: -10.2%) persists for two more quarters despite double-digit revenue growth.",
       "Duopoly pressure: Regulatory fee caps or account-to-account rails push GAAP operating margin from 59.8% down below 53%.",

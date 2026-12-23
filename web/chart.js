@@ -208,10 +208,16 @@
     return DEFAULT_GROWTH;
   }
 
+  function isIndexStock(stock) {
+    var ticker = stock && typeof stock.ticker === "string" ? stock.ticker.trim().toUpperCase() : "";
+    return ticker === "SPX" || ticker === "NDX" || detectSeriesCadence(stock) === "monthly";
+  }
+
   function updateSliderLabels(stock) {
+    var isIdx = isIndexStock(stock);
     var cadence = detectSeriesCadence(stock);
     if (els.growthLabel) {
-      if (cadence === "monthly") {
+      if (isIdx) {
         els.growthLabel.textContent = i18nT("growthLabelMonthly");
       } else if (cadence === "quarterly") {
         els.growthLabel.textContent = i18nT("growthLabelQuarterly");
@@ -220,7 +226,7 @@
       }
     }
     if (els.marginLabel) {
-      if (cadence === "monthly") {
+      if (isIdx) {
         els.marginLabel.textContent = i18nT("marginLabelIndex");
       } else if (cadence === "quarterly") {
         els.marginLabel.textContent = i18nT("marginLabelEquity");

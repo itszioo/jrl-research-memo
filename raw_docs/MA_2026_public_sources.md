@@ -20,6 +20,20 @@
 - Mastercard Q3 2026 Earnings Release & Form 10-Q (SEC / Mastercard IR): Q3 2026 GAAP Net Income reached $4.63 billion (+18% YoY; GAAP Diluted EPS $5.28; Adjusted Net Income $4.7B / Adjusted EPS $5.31).
 - Market Data (December 22, 2026, Mastercard IR / Yahoo Finance parity): Mastercard (NYSE: MA) closed at $669.88 (+$10.89 / +1.65% vs. Dec 21 close of $658.99).
 - Valuation Basis (December 22, 2026, SEC TTM GAAP EPS basis): Trailing GAAP P/E = 35.04x ($669.88 Dec 22 close divided by $19.12 TTM GAAP diluted EPS through Q3 2026).
+- Macro Rate Backdrop (December 2026, FRED / BLS): U.S. 10Y Treasury yield 5.02% (DGS10, Dec 21), 10Y TIPS real yield 2.87% (DFII10, Dec 21), Core CPI 2.9% YoY (Nov 2026, released Dec 10).
+
+---
+
+## TTM Through Q3 2026 Financial Summary (12 Months Ended September 30, 2026)
+
+*(For direct full-year comparability with Visa FY2026 ended Sep 30, 2026; TTM = FY2025 Form 10-K + 9M 2026 Form 10-Q − 9M 2025 Form 10-Q, cross-verified via Stock Analysis & Macrotrends)*
+
+- Mastercard TTM through Q3 2026 (12 months ended Sep 30, 2026; SEC Form 10-K/10-Q via Stock Analysis & Macrotrends): TTM Net Revenue reached $36.29 billion ($36,288 million; Q3 2026 single-quarter $9.81B, +14% YoY).
+- Mastercard TTM through Q3 2026 (12 months ended Sep 30, 2026; SEC Form 10-K/10-Q via Macrotrends): TTM GAAP Operating Margin was 58.60% (TTM operating income $21.266 billion on $36.288 billion revenue; Q3 2026 single-quarter GAAP 59.8% / Adj. 60.5%).
+- Mastercard TTM through Q3 2026 (12 months ended Sep 30, 2026; SEC Form 10-K/10-Q reconciliation): TTM Operating Cash Flow was $16.86 billion ($16,861 million = FY25 $17,648M + 9M26 $11,859M - 9M25 $12,646M; Q3 2026 single-quarter $5.09B, -10.2% YoY).
+- Mastercard TTM through Q3 2026 (12 months ended Sep 30, 2026; SEC Form 10-K/10-Q via Stock Analysis): TTM Free Cash Flow reached $16.08 billion ($16,082 million = $16,861M TTM OCF minus $779M TTM CapEx; FCF conversion 94.8% of GAAP Net Income).
+- Mastercard TTM through Q3 2026 (12 months ended Sep 30, 2026; SEC Form 10-K/10-Q via Stock Analysis): TTM Capital Expenditures (CapEx) were $0.78 billion ($779 million, or 2.1% of TTM revenue; Q3 2026 single-quarter $222M, +24.7% YoY).
+- Mastercard TTM through Q3 2026 (12 months ended Sep 30, 2026; SEC Form 10-K/10-Q via Macrotrends): TTM GAAP Net Income reached $16.96 billion ($16,958 million; TTM GAAP Diluted EPS $19.12; Q3 2026 single-quarter $4.63B, +18% YoY).
 
 ---
 

@@ -319,6 +319,23 @@ def validate_dataset(data_path: Path, raw_docs_dir: Path) -> tuple[dict, int]:
                 f"[{label_id}] 规则3 缺失值与视角状态逻辑一致（缺失 {stock_null_count}/{metric_count} 项）"
             )
 
+        # Rule 3 extension: non-insufficient Dalio view requires macro rate/inflation card
+        dalio_status = (perspectives.get("ray_dalio") or {}).get("status") if isinstance(perspectives, dict) else None
+        if dalio_status and dalio_status != "insufficient":
+            has_macro_card = any(
+                isinstance(m, dict) and is_finite_number(m.get("value")) and any(
+                    kw in f"{m.get('label', '')} {m.get('label_en', '')}".lower()
+                    for kw in ("国债", "tips", "cpi", "实际利率", "treasury", "yield")
+                )
+                for m in (metrics if isinstance(metrics, list) else [])
+            )
+            if not has_macro_card:
+                failures.append(
+                    f"[{label_id}] 规则3 达利欧视角状态为 {dalio_status}，但 metrics 缺少非空宏观利率/通胀指标卡。"
+                )
+            else:
+                passes.append(f"[{label_id}] 规则3 达利欧宏观利率/通胀锚点完备（状态：{dalio_status}）")
+
         # Rule 6: Intra-ticker monetary unit scale consistency (Million vs Billion vs Trillion)
         usd_scales: dict[str, list[str]] = {}
         if isinstance(metrics, list):
@@ -341,14 +358,18 @@ def validate_dataset(data_path: Path, raw_docs_dir: Path) -> tuple[dict, int]:
         prose = gather_ticker_prose(item)
         prose_no_cape = re.sub(r"\bcape\b", "", prose, flags=re.IGNORECASE)
         mentions_pe = bool(PE_TEXT_RE.search(prose_no_cape))
+        mentions_cape = bool(re.search(r"\bcape\b", prose, flags=re.IGNORECASE))
         mentions_price = bool(PRICE_TEXT_RE.search(prose))
         has_pe_card = False
+        has_cape_card = False
         has_price_card = False
         if isinstance(metrics, list):
             for metric in metrics:
                 if not isinstance(metric, dict) or not is_finite_number(metric.get("value")):
                     continue
                 lbl_all = f"{metric.get('label', '')} {metric.get('label_en', '')}".lower()
+                if "cape" in lbl_all:
+                    has_cape_card = True
                 if "市盈率" in lbl_all or "p/e" in lbl_all:
                     has_pe_card = True
                 if "股价" in lbl_all or "price" in lbl_all:
@@ -357,11 +378,14 @@ def validate_dataset(data_path: Path, raw_docs_dir: Path) -> tuple[dict, int]:
         if mentions_pe and not has_pe_card:
             failures.append(f"[{label_id}] 规则7 结论/点评引用了 PE 或市盈率，但 metrics 缺少非空市盈率指标卡。")
             rule7_ok = False
+        if mentions_cape and not has_cape_card:
+            failures.append(f"[{label_id}] 规则7 结论/点评引用了 CAPE，但 metrics 缺少非空 CAPE 指标卡。")
+            rule7_ok = False
         if mentions_price and not has_price_card:
             failures.append(f"[{label_id}] 规则7 结论/点评引用了股价，但 metrics 缺少非空股价指标卡。")
             rule7_ok = False
         if rule7_ok:
-            passes.append(f"[{label_id}] 规则7 正文估值/股价引用均已入表溯源")
+            passes.append(f"[{label_id}] 规则7 正文估值/CAPE/股价引用均已入表溯源")
 
         # Rule 8: Cash-flow arithmetic reconciliation (OCF - CapEx = FCF)
         ocf_m = None

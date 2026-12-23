@@ -16,12 +16,21 @@
 ## Core Verbatim Facts & Excerpts
 
 - Nasdaq-100 (^NDX) closing level on December 22, 2026: 27,528.26 (-369.66 pts / -1.33% vs. December 21 close of 27,897.92; Yahoo Finance / Business Insider Markets).
-- Siblis Research (November 2026): Nasdaq-100 trailing P/E multiple stood at 28.61x at the close of November 2026.
-- Siblis Research (November 2026): Nasdaq-100 Forward P/E Ratio was 19.97x, with implied earnings growth of +43.3% and CAPE ratio of 50.90.
+- Siblis Research (November 30, 2026 month-end release; lags Dec 22 index close): Nasdaq-100 trailing P/E multiple stood at 28.61x.
+- Siblis Research (November 30, 2026 month-end release; lags Dec 22 index close): Nasdaq-100 Forward P/E Ratio was 19.97x (implied earnings growth +43.3%).
+- Siblis Research (November 30, 2026 month-end release; lags Dec 22 index close): Nasdaq-100 Cyclically Adjusted P/E (CAPE) ratio stood at 50.90x.
 - Nasdaq index commentary (late 2026): The Nasdaq-100 posted robust year-over-year Q3 2026 earnings growth tracking around 53.1% YoY.
 - Nasdaq-100 Q3 2026 Official Factsheet (nasdaq.com): Technology sector weight ~68%, Consumer Discretionary ~15.1%, Telecommunications ~5.9% (constituent weights updated to December 22, 2026 in Top 20 table below).
 - Nasdaq index commentary (late 2026): Pure index dividend yield commonly cited near ~0.6% (QQQ 30-day SEC yield ~0.45%); NDX fell 4.65% in November 2026 amid AI data-center spending fatigue and regulatory concerns.
 - 公开指数底稿未披露纳斯达克100指数口径的合并自由现金流与资本开支绝对值，按防幻觉规则记为 null。
+
+---
+
+## Official U.S. Macro Anchors (December 2026, FRED & BLS)
+
+- FRED / U.S. Department of the Treasury (series DGS10, December 21, 2026): U.S. 10-Year Treasury Constant Maturity nominal yield stood at 5.02%.
+- FRED / U.S. Department of the Treasury (series DFII10, December 21, 2026): U.S. 10-Year TIPS inflation-indexed real yield stood at 2.87% (implied 10Y breakeven inflation 2.15%).
+- U.S. Bureau of Labor Statistics (BLS CPI release on December 10, 2026, covering November 2026): Core CPI (all items less food and energy) rose 2.9% YoY (+0.2% MoM); Headline CPI rose 3.7% YoY.
 
 ---
 

@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
   "source_markdown": "logs/audit_log.md",
-  "status": "已记录 4 项真实纠偏",
-  "status_en": "4 Verified Corrections Logged",
+  "status": "已记录 5 项真实纠偏",
+  "status_en": "5 Verified Corrections Logged",
   "note": "以下记录全部来自 v1.0 发布前的人工审查与交叉核验（2026-12-23），对应问题均已修复并在 scripts/validate_data.py 中固化为自动拦截规则。",
   "note_en": "All entries below are real corrections identified during the pre-v1.0 manual audit (2026-12-23). Every issue has been resolved and codified into automated guardrails in scripts/validate_data.py.",
   "entries": [
@@ -69,6 +69,22 @@
       "source_truth_en": "Aligned to Visa FY26 10-K: OCF $23.73B ($23,728M) − CapEx $1.67B ($1,671M) = FCF $22.06B ($22,057M); unified MA CapEx to 0.222 USD Billion (quote preserves $222M) with clear basis labels.",
       "guardrail_rule": "在 scripts/validate_data.py 新增规则 6（同标的货币量级一致）与规则 8（OCF − CapEx = FCF 算术自洽，误差 ≤ 0.05），自动拦截单位混用与算术错误。",
       "guardrail_rule_en": "Added Rule 6 (intra-ticker monetary scale consistency) and Rule 8 (OCF − CapEx = FCF arithmetic check, tolerance ≤ 0.05) to scripts/validate_data.py."
+    },
+    {
+      "id": "AUDIT-005",
+      "date": "2026-12-23",
+      "date_en": "2026-12-23",
+      "ticker": "SPX / NDX / V / MA",
+      "ticker_en": "SPX / NDX / V / MA",
+      "is_template": false,
+      "error_type": "横向时间尺度与宏观锚补齐",
+      "error_type_en": "Cross-Peer Scale & Macro Anchor Upgrade",
+      "ai_misread": "Visa 为 FY26 全年口径而 Mastercard 为 Q3 单季，直接横比易误判体量；NDX 估值滞后至 11 月底且 50.9x CAPE 未单独入卡；指数缺利率与通胀锚导致达利欧视角长期搁置为证据不足。",
+      "ai_misread_en": "Visa used full-year FY26 while Mastercard used single-quarter Q3; NDX 50.9x CAPE lacked a card and Nov 30 lag wasn't labeled; indices lacked macro rate/CPI anchors.",
+      "source_truth": "MA 升级为截至 2026-09-30 的 TTM 口径（营收 $36.29B、OCF $16.86B − CapEx $0.78B = FCF $16.08B）；NDX 补齐 50.9x CAPE 并标明月末滞后；SPX/NDX 补齐 FRED DGS10(5.02%)、DFII10(2.87%) 与 BLS 核心 CPI(2.9%)，激活达利欧 watch 评估。",
+      "source_truth_en": "Upgraded MA to TTM ended Sep 30, 2026 ($36.29B rev, $16.86B OCF − $0.78B CapEx = $16.08B FCF); added NDX 50.9x CAPE card with Nov 30 lag label; added FRED DGS10 (5.02%), DFII10 (2.87%) & BLS Core CPI (2.9%) to activate Dalio's watch view.",
+      "guardrail_rule": "在 scripts/validate_data.py 扩展规则 3（达利欧给出非 insufficient 结论必须有非空宏观利率/通胀卡）与规则 7（正文引用 CAPE 必须有对应指标卡）。",
+      "guardrail_rule_en": "Extended Rule 3 (non-insufficient Dalio status requires a macro rate/CPI card) and Rule 7 (CAPE citations require a dedicated metric card) in scripts/validate_data.py."
     }
   ]
 }
