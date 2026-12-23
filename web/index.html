@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>投资研究观察备忘录</title>
+  <link rel="stylesheet" href="./styles.css?v=20261223g">
+  <script src="./i18n.js?v=20261223g" defer></script>
+  <script src="./chart.js?v=20261223g" defer></script>
+  <script src="./app.js?v=20261223g" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand-group">
+        <div class="brand-monogram" aria-hidden="true">
+          <span>JRl</span>
+          <span class="brand-monogram-sub">RESEARCH</span>
+        </div>
+        <div class="brand-titles">
+          <h1 class="site-title" data-i18n="siteTitle">投资研究观察备忘录</h1>
+          <span class="site-subtitle" data-i18n="siteSubtitle">Equity &amp; Index Research Note</span>
+        </div>
+      </div>
+
+      <nav class="ticker-nav" aria-label="标的切换">
+        <div id="ticker-tabs" class="ticker-tabs" role="tablist" aria-label="研究标的列表"></div>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          id="drawer-toggle-btn"
+          class="btn-outline"
+          type="button"
+          aria-controls="info-drawer"
+          aria-expanded="false"
+          data-i18n="drawerToggle"
+        >关于与纠偏日志</button>
+        <div id="lang-switch" class="lang-switch" role="group" aria-label="Language switch">
+          <button id="lang-zh-btn" class="lang-btn" type="button" data-lang="zh" aria-pressed="true">中文</button>
+          <button id="lang-en-btn" class="lang-btn" type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="app-main" class="page-main">
+    <div id="status-banner" class="status-banner" role="alert" hidden></div>
+
+    <section id="conclusion-header" class="conclusion-header" aria-live="polite">
+      <div class="conclusion-meta-row">
+        <span id="ticker-badge" class="ticker-badge">—</span>
+        <span id="chain-layer" class="chain-layer">正在读取底稿数据…</span>
+        <span class="meta-divider" aria-hidden="true">|</span>
+        <span class="updated-meta"><span data-i18n="updatedLabel">数据截止日期：</span><strong id="updated-at" class="tabular-num">—</strong></span>
+      </div>
+      <h2 id="ticker-name" class="conclusion-title">—</h2>
+      <p id="one-line-summary" class="conclusion-summary">请稍候，正在加载本地研究底稿。</p>
+    </section>
+
+    <section id="metrics-section" class="section-block" aria-labelledby="metrics-heading">
+      <div class="section-header">
+        <h3 id="metrics-heading" class="section-title" data-i18n="metricsHeading">核心财务与估值指标</h3>
+        <span class="section-hint" data-i18n="metricsHint">点击「查看摘录」展开或收起底稿原文</span>
+      </div>
+      <div id="metrics-grid" class="metrics-grid"></div>
+    </section>
+
+    <section id="chart-section" class="section-block" aria-labelledby="chart-heading">
+      <div class="section-header chart-section-header">
+        <div>
+          <h3 id="chart-heading" class="section-title" data-i18n="chartHeading">K 线成交量与情景推演</h3>
+          <span id="chart-metric-subtitle" class="section-hint">正在加载行情与序列…</span>
+        </div>
+        <div class="chart-mode-switch" role="tablist" aria-label="图表视图切换">
+          <button
+            id="chart-mode-kline"
+            class="chart-mode-btn"
+            type="button"
+            role="tab"
+            aria-selected="true"
+            data-i18n="modeKline"
+          >日K线与成交量</button>
+          <button
+            id="chart-mode-scenario"
+            class="chart-mode-btn"
+            type="button"
+            role="tab"
+            aria-selected="false"
+            data-i18n="modeScenario"
+          >走势与情景推演</button>
+        </div>
+      </div>
+
+      <div id="kline-view" class="kline-view">
+        <div id="kline-layout" class="kline-layout">
+          <div class="kline-main-col">
+            <div class="kline-toolbar">
+              <div id="kline-ohlc-bar" class="kline-ohlc-bar tabular-num">正在读取日线 OHLCV 数据…</div>
+              <div class="kline-range-switch" role="group" aria-label="K线周期">
+                <button class="kline-range-btn" type="button" data-days="20" data-i18n="range20">20日</button>
+                <button class="kline-range-btn is-active" type="button" data-days="40" data-i18n="range40">40日</button>
+                <button class="kline-range-btn" type="button" data-days="60" data-i18n="range60">60日</button>
+              </div>
+            </div>
+            <div class="chart-canvas-panel kline-canvas-panel">
+              <div class="chart-legend" aria-label="K线图例">
+                <span class="legend-item"><span class="legend-swatch legend-swatch--up" aria-hidden="true"></span><span data-i18n="legendUp">涨 (收 ≥ 开)</span></span>
+                <span class="legend-item"><span class="legend-swatch legend-swatch--down" aria-hidden="true"></span><span data-i18n="legendDown">跌 (收 &lt; 开)</span></span>
+                <span class="legend-item"><span class="legend-swatch legend-swatch--ma5" aria-hidden="true"></span>MA5</span>
+                <span class="legend-item"><span class="legend-swatch legend-swatch--ma10" aria-hidden="true"></span>MA10</span>
+                <span class="legend-item"><span class="legend-swatch legend-swatch--vol" aria-hidden="true"></span><span data-i18n="legendVol">成交量（下栏柱状）</span></span>
+              </div>
+              <div id="kline-stage" class="chart-stage">
+                <svg
+                  id="kline-chart-svg"
+                  class="kline-chart-svg"
+                  viewBox="0 0 920 400"
+                  role="img"
+                  aria-label="Daily K-Line and Volume Chart"
+                ></svg>
+                <div id="kline-tooltip" class="chart-tooltip" role="status" hidden></div>
+              </div>
+            </div>
+            <p id="kline-footnote" class="kline-footnote"></p>
+          </div>
+          <aside id="kline-intel-panel" class="kline-intel-panel" aria-label="财报日程与电话会看点" hidden></aside>
+        </div>
+      </div>
+
+      <div id="scenario-view" class="chart-layout" hidden>
+        <div class="chart-canvas-panel">
+          <div class="chart-legend" aria-label="图例">
+            <span class="legend-item">
+              <span class="legend-swatch legend-swatch--actual" aria-hidden="true"></span>
+              <span data-i18n="legendActual">历史实际（实线）</span>
+            </span>
+            <span class="legend-item">
+              <span class="legend-swatch legend-swatch--scenario" aria-hidden="true"></span>
+              <span data-i18n="legendScenario">情景假设推演（虚线）</span>
+            </span>
+            <span class="legend-item">
+              <span class="legend-swatch legend-swatch--warning" aria-hidden="true"></span>
+              <span data-i18n="legendWarning">警戒 / 证伪参考线（红色细点线）</span>
+            </span>
+          </div>
+          <div id="chart-stage" class="chart-stage">
+            <svg
+              id="scenario-chart-svg"
+              class="scenario-chart-svg"
+              viewBox="0 0 760 320"
+              role="img"
+              aria-label="Historical Trend and Scenario Projection Chart"
+            ></svg>
+            <div id="chart-tooltip" class="chart-tooltip" role="status" hidden></div>
+          </div>
+        </div>
+
+        <div class="chart-controls-panel">
+          <div class="chart-controls-head">
+            <h4 class="chart-controls-title" data-i18n="controlsTitle">情景假设参数</h4>
+            <button id="chart-reset-btn" class="btn-outline chart-reset-btn" type="button" data-i18n="resetBtn">重置默认</button>
+          </div>
+
+          <div class="chart-control-group">
+            <div class="chart-control-label-row">
+              <label for="chart-growth-slider" class="chart-control-label" data-i18n="growthLabel">未来单期增速假设</label>
+              <output id="chart-growth-value" for="chart-growth-slider" class="chart-control-output tabular-num">+2%</output>
+            </div>
+            <input
+              id="chart-growth-slider"
+              class="chart-slider"
+              type="range"
+              min="-20"
+              max="30"
+              step="1"
+              value="2"
+            >
+            <div class="chart-slider-bounds tabular-num">
+              <span>-20%</span>
+              <span>0%</span>
+              <span>+30%</span>
+            </div>
+          </div>
+
+          <div class="chart-control-group">
+            <div class="chart-control-label-row">
+              <label for="chart-margin-slider" class="chart-control-label" data-i18n="marginLabel">盈利 / 安全边际修正系数</label>
+              <output id="chart-margin-value" for="chart-margin-slider" class="chart-control-output tabular-num">1.00×</output>
+            </div>
+            <input
+              id="chart-margin-slider"
+              class="chart-slider"
+              type="range"
+              min="0.70"
+              max="1.20"
+              step="0.01"
+              value="1.00"
+            >
+            <div class="chart-slider-bounds tabular-num">
+              <span>0.70×</span>
+              <span>1.00×</span>
+              <span>1.20×</span>
+            </div>
+          </div>
+
+          <div id="chart-projection-summary" class="chart-projection-summary"></div>
+          <p id="chart-formula-text" class="chart-formula-text"></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="lookback-section" class="section-block" aria-labelledby="lookback-heading" hidden>
+      <div class="section-header">
+        <h3 id="lookback-heading" class="section-title" data-i18n="lookbackHeading">近 12 个月公告、雷点与兑现追踪</h3>
+        <div class="lookback-header-right">
+          <span id="lookback-period" class="section-hint tabular-num"></span>
+          <a id="lookback-brief-link" class="intel-deep-link intel-deep-link--inline" href="./brief.html#lookback" target="_blank" rel="noopener noreferrer" data-i18n="openLookbackBrief">独立页查看完整解读 ↗</a>
+        </div>
+      </div>
+      <div id="lookback-list" class="lookback-list"></div>
+      <p id="lookback-footnote" class="holdings-footnote"></p>
+    </section>
+
+    <section id="holdings-section" class="section-block" aria-labelledby="holdings-heading">
+      <div class="section-header">
+        <h3 id="holdings-heading" class="section-title" data-i18n="holdingsHeading">前 20 大成分股与权重</h3>
+        <span id="holdings-meta" class="section-hint tabular-num">正在加载成分股…</span>
+      </div>
+      <div id="holdings-grid" class="holdings-grid"></div>
+      <p id="holdings-footnote" class="holdings-footnote"></p>
+    </section>
+
+    <section id="perspectives-section" class="section-block" aria-labelledby="perspectives-heading">
+      <div class="section-header">
+        <h3 id="perspectives-heading" class="section-title" data-i18n="perspectivesHeading">多视角交叉核查</h3>
+        <span class="section-hint" data-i18n="perspectivesHint">5 位投资大师独立框架 · 点击「查看框架」展开 GitHub 蒸馏提示词</span>
+      </div>
+      <div id="perspectives-grid" class="perspectives-grid"></div>
+    </section>
+
+    <section id="falsification-section" class="section-block falsification-section" aria-labelledby="falsification-heading">
+      <div class="section-header">
+        <h3 id="falsification-heading" class="section-title" data-i18n="falsificationHeading">反方证伪红线</h3>
+        <span class="section-hint" data-i18n="falsificationHint">以下任一客观信号出现即推翻既有逻辑</span>
+      </div>
+      <ol id="falsification-list" class="falsification-list"></ol>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span><span data-i18n="footerLeftPrefix">纯静态离线研究备忘录 · 数据源自本地 </span><code>web/data/stocks.json</code></span>
+      <span data-i18n="footerRight">仅供事实整理与逻辑证伪参考，不构成投资建议</span>
+    </div>
+  </footer>
+
+  <div id="drawer-backdrop" class="drawer-backdrop" hidden></div>
+
+  <aside
+    id="info-drawer"
+    class="info-drawer"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="drawer-title"
+    aria-hidden="true"
+  >
+    <div class="drawer-header">
+      <div>
+        <div class="drawer-eyebrow" data-i18n="drawerEyebrow">METHODOLOGY &amp; AUDIT</div>
+        <h2 id="drawer-title" class="drawer-title" data-i18n="drawerTitle">关于与纠偏日志</h2>
+      </div>
+      <button id="drawer-close-btn" class="drawer-close-btn" type="button" aria-label="Close drawer" data-i18n="drawerClose">关闭</button>
+    </div>
+
+    <div class="drawer-body">
+      <section class="drawer-section" aria-labelledby="about-heading">
+        <h3 id="about-heading" class="drawer-section-title" data-i18n="aboutHeading">关于本项目</h3>
+        <p class="drawer-text" data-i18n="aboutText">
+          本页面为零后端、零登录、零外部依赖的纯静态研究观察备忘录。所有数字均直接读取本地核对后的 web/data/stocks.json，并保留对应的报告周期、底稿文件名与原文摘录供人工抽查。
+        </p>
+        <ul class="drawer-principles">
+          <li><strong data-i18n="principle1Lead">底稿优先：</strong><span data-i18n="principle1Body">每一项数值必须溯源至 raw_docs/ 归档的公开披露文本。</span></li>
+          <li><strong data-i18n="principle2Lead">严格防幻觉：</strong><span data-i18n="principle2Body">底稿缺失的口径一律记为 null 并显示“暂无数据 / 待核实”，不估算、不补全。</span></li>
+          <li><strong data-i18n="principle3Lead">可证伪导向：</strong><span data-i18n="principle3Body">每个标的均列出明确的反方证伪红线，确保研究结论可被客观信号推翻。</span></li>
+        </ul>
+      </section>
+
+      <section class="drawer-section" aria-labelledby="audit-heading">
+        <div class="drawer-section-head">
+          <h3 id="audit-heading" class="drawer-section-title" data-i18n="auditHeading">纠偏与审计日志</h3>
+          <span class="section-tag">PHASE 04</span>
+        </div>
+        <div id="audit-log-container" class="audit-log-container">
+          <p class="audit-placeholder-text" data-i18n="auditEmpty">纠偏日志模块已预留，将在第 4 阶段接入数据修正记录与版本对照。</p>
+        </div>
+      </section>
+    </div>
+  </aside>
+</body>
+</html>
