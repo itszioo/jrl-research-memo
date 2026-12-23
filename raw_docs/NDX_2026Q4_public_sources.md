@@ -1,0 +1,66 @@
+# Nasdaq-100 (NDX) 2026 Q4 Public Sources Archive
+
+- **Retrieval Date**: 2026-12-23
+- **Data Cutoff Date**: 2026-12-22
+- **Source Note**: Web-retrieved public market data and institutional index research archive (archived because `raw_docs/` was initially empty).
+- **Primary Sources Cited**:
+  - Business Insider Markets (December 22, 2026 US market close)
+  - Nasdaq Global Index Watch (`nasdaqomx.com`)
+  - Nasdaq Q3 2026 Factsheet & Index Commentary (`nasdaq.com`)
+  - Siblis Research (`siblisresearch.com`, November 2026)
+  - Invesco QQQ / Yahoo Finance Trackers (`invesco.com`, `finance.yahoo.com`)
+  - Historical Index Close Trackers: Digrin (`digrin.com`), Portfolio-Terminal (`portfolio-terminal.com`), HistoryOfMarket (`historyofmarket.com`)
+
+---
+
+## Core Verbatim Facts & Excerpts
+
+- Nasdaq-100 (NDX) closing price on December 22, 2026: 27,528.26 (-1.33% for the session; Business Insider Markets; December 21 close: 27,748.21 per Nasdaq Global Index Watch).
+- Siblis Research (November 2026): Nasdaq-100 trailing P/E multiple stood at 28.61x at the close of November 2026.
+- Siblis Research (November 2026): Nasdaq-100 Forward P/E Ratio was 19.97x, with implied earnings growth of +43.3% and CAPE ratio of 50.90.
+- Nasdaq index commentary (late 2026): The Nasdaq-100 posted robust year-over-year Q3 2026 earnings growth tracking around 53.1% YoY.
+- Nasdaq-100 Q3 2026 Factsheet (nasdaq.com): Technology sector weight ~68%, Consumer Discretionary ~15.1%, Telecommunications ~5.9%; top holdings NVDA ~8.36%, AAPL ~7.38%, MSFT ~5.78%, MU ~5.04%, AMD ~4.19%, AMZN ~4.08%.
+- Nasdaq index commentary (late 2026): Pure index dividend yield commonly cited near ~0.6% (QQQ 30-day SEC yield ~0.45%); NDX fell 4.65% in November 2026 amid AI data-center spending fatigue and regulatory concerns.
+- 公开指数底稿未披露纳斯达克100指数口径的合并自由现金流与资本开支绝对值，按防幻觉规则记为 null。
+
+---
+
+## Verified 2026 Monthly Closing Prices (May 2026 – December 2026)
+
+| Period | Exact Date | Closing Level (Points) | Sources |
+| --- | --- | ---: | --- |
+| 2026-05 | 2026-05-29 | 30,333.18 | HistoryOfMarket |
+| 2026-06 | 2026-06-30 | 30,276.35 | HistoryOfMarket & Digrin |
+| 2026-07 | 2026-07-31 | 28,274.20 | HistoryOfMarket |
+| 2026-08 | 2026-08-31 | 29,456.97 | HistoryOfMarket |
+| 2026-09 | 2026-09-30 | 30,408.50 | HistoryOfMarket & Portfolio-Terminal |
+| 2026-10 | 2026-10-30 | 28,384.85 | HistoryOfMarket & Portfolio-Terminal |
+| 2026-11 | 2026-11-30 | 27,065.43 | HistoryOfMarket & Portfolio-Terminal |
+| 2026-12 | 2026-12-22 | 27,528.26 | Business Insider Markets |
+
+---
+
+## Top 20 Constituents & Weights (December 22, 2026, Stock Analysis / QQQ)
+
+| Rank | Ticker | Company Name | Weight (%) |
+| ---: | --- | --- | ---: |
+| 1 | AAPL | Apple Inc. | 8.34% |
+| 2 | MSFT | Microsoft Corporation | 5.70% |
+| 3 | NVDA | NVIDIA Corporation | 5.44% |
+| 4 | AMZN | Amazon.com, Inc. | 4.93% |
+| 5 | MU | Micron Technology, Inc. | 4.04% |
+| 6 | META | Meta Platforms, Inc. | 3.64% |
+| 7 | AMD | Advanced Micro Devices, Inc. | 3.59% |
+| 8 | TSLA | Tesla, Inc. | 3.45% |
+| 9 | AVGO | Broadcom Inc. | 3.10% |
+| 10 | SPCX | Space Exploration Technologies Corp. (SpaceX) | 2.98% |
+| 11 | GOOGL | Alphabet Inc. (Class A) | 2.85% |
+| 12 | WMT | Walmart Inc. | 2.76% |
+| 13 | GOOG | Alphabet Inc. (Class C) | 2.65% |
+| 14 | CSCO | Cisco Systems, Inc. | 2.38% |
+| 15 | PLTR | Palantir Technologies Inc. | 2.19% |
+| 16 | COST | Costco Wholesale Corporation | 2.15% |
+| 17 | PANW | Palo Alto Networks, Inc. | 1.86% |
+| 18 | INTC | Intel Corporation | 1.38% |
+| 19 | TXN | Texas Instruments Incorporated | 1.23% |
+| 20 | NFLX | Netflix, Inc. | 1.22% |

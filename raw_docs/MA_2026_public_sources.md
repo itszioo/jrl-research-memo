@@ -1,0 +1,64 @@
+# Mastercard Inc. (MA) 2026 Public Sources Archive
+
+- **Retrieval Date**: 2026-12-23
+- **Data Cutoff Date**: 2026-12-22
+- **Primary Sources Cited**:
+  - Mastercard Q3 2026 Earnings Release (`q4cdn.com`, ended September 30, 2026)
+  - SEC 10-Q / Filings (`sec.gov`)
+  - Mastercard Investor Relations (`mastercard.com`)
+  - Market Data & Valuation Trackers: Macrotrends (`macrotrends.net`), YCharts (`ycharts.com`), Stock Analysis (`stockanalysis.com`), QuarterChart (`quarterchart.com`), GeminiQ (`geminiq.com`)
+
+---
+
+## Core Verbatim Facts & Excerpts
+
+- Mastercard Q3 2026 Earnings Release (q4cdn.com, ended Sep 30, 2026): Q3 2026 Net Revenue was $9.807 billion ($9.8 billion), up 14% YoY.
+- Mastercard Q3 2026 Earnings Release (q4cdn.com / sec.gov): GAAP Operating Margin was 59.8% (Adjusted Non-GAAP Operating Margin 60.5%).
+- Mastercard Q3 2026 Cash Flow Data: Q3 2026 Operating Cash Flow was approximately $5.09 billion (-10.2% YoY).
+- Mastercard Q3 2026 Cash Flow Data: Q3 2026 Free Cash Flow was approximately $4.87 billion (operating cash flow minus CapEx).
+- Mastercard Q3 2026 Cash Flow Data: Q3 2026 Capital Expenditures (CapEx) were $222 million (+24.7% YoY).
+- Mastercard Q3 2026 Earnings Release (q4cdn.com): GAAP Net Income reached $4.63 billion ($4.6 billion, +18% YoY; Adjusted $4.7 billion).
+- Market Data (December 22, 2026): Mastercard (NYSE: MA) closed at $669.88 (Macrotrends / Mastercard IR); Trailing P/E ~32.6x-34.5x (Macrotrends / YCharts).
+
+---
+
+## Quarterly Net Revenue Series (USD Billion)
+
+| Quarter | Net Revenue (USD Billion) | Source |
+| --- | ---: | --- |
+| 2025-Q1 | 7.25 | Captide |
+| 2025-Q2 | 8.13 | 24/7 Wall St. |
+| 2025-Q3 | 8.60 | SEC Filing (`sec.gov`) |
+| 2025-Q4 | 8.81 | QuarterChart |
+| 2026-Q1 | 8.40 | QuarterChart |
+| 2026-Q2 | 9.28 | QuarterChart |
+| 2026-Q3 | 9.81 | QuarterChart / Q3 2026 Release |
+
+---
+
+## Next Expected Earnings & Conference Call
+
+- **Quarter**: Q4 & Full-Year 2026
+- **Expected Date**: 2027-01-28 (Before Market Open, estimated; based on historical late-January schedule pending official confirmation on Mastercard IR)
+- **Sources**: Mastercard Investor Relations (`investor.mastercard.com`), HowManyTradingDays
+
+---
+
+## Last Earnings Call Highlights (Q3 2026, October 29, 2026)
+
+- **Revenue & EPS**: Q3 2026 net revenue $9.8B (+14% YoY), Adj. net income $4.7B (+18% YoY currency-neutral), diluted EPS $5.31 (+21% YoY), Adj. operating margin 60.5% (+0.7 pct YoY).
+- **Cross-Border Volume**: Global cross-border volume +11% YoY (local currency); travel rose sequentially to +8% (from +6% in Q2, partly tempered by Middle East tensions), non-travel CNP +15%.
+- **Value-Added Services (VAS)**: Net revenue surged +19% YoY, led by cybersecurity, fraud/risk mitigation, engagement, and data insights.
+- **Network Scale & Digital Rails**: GDV $3.0T (+7% local currency; U.S. +6%, intl +8%), switched transactions +9%, 3.8B cards/credentials globally; BVNK stablecoin platform integrated following Aug 2026 close.
+
+---
+
+## 12-Month Announcements, Risks & Materialization (Dec 2025 – Dec 2026)
+
+| Date | Category | Event / Risk | Materialization | Outcome |
+| --- | --- | --- | --- | --- |
+| 2026-11 | 监管雷点 | MDL 1720 商户刷卡费和解案 2026-11-16 举行最终公平听证，近千家商户反对 | 尚未兑现 · 待裁决 | 若协议被法官驳回，2027 年将进入联邦庭审；当前尚未直接压降营业利润率。 |
+| 2026 | 诉讼与立法 | 1.675 亿美元 ATM 费用和解案（万事达承担 7,870 万美元，2027-02 最终听证）；CCCA 法案持续推进 | 部分兑现 · 待终审 | ATM 和解金额可控；CCCA 年底仍停滞在委员会，未构成即时盈利冲击。 |
+| 2026-10 | 财务信号 | Q3 单季经营现金流同比降 10.2%（50.9 亿美元），而 CapEx 同比增 24.7%（2.22 亿美元） | 已出现 · 持续跟踪 | 与营收 +14% 形成短期背离，需在 Q4 财报确认是时间性波动还是趋势变化。 |
+| 2026-08 | 并购公告 | 2026-03 宣布、2026-08-03 完成最高 18 亿美元收购稳定币基建商 BVNK | 已兑现 · 已交割 | 打通法币与链上稳定币 B2B/跨境结算通道，对冲新型支付替代风险。 |
+| 2026-12 | 股东回报 | 2026-12-01 宣布季度股息上调 15% 至 $1.00/股，并新增 160 亿美元回购授权 | 已兑现 · 持续执行 | 叠加 2025-12 旧计划剩余 41 亿美元额度，总待回购规模充足。 |
