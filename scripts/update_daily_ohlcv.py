@@ -46,6 +46,12 @@ TICKER_MAP: dict[str, dict[str, str]] = {
         "unit": "USD",
         "name": "万事达 (Mastercard Inc.)",
     },
+    "PYPL": {
+        "yahoo": "PYPL",
+        "stooq": "pypl.us",
+        "unit": "USD",
+        "name": "贝宝 (PayPal Holdings)",
+    },
 }
 
 USER_AGENT = (
@@ -216,7 +222,7 @@ def main() -> int:
     configure_stdout()
     parser = argparse.ArgumentParser(description="Update daily OHLCV and volume JSON for the research dashboard.")
     parser.add_argument("--days", type=int, default=60, help="Maximum recent trading days to keep (default: 60)")
-    parser.add_argument("--tickers", type=str, default="SPX,NDX,V,MA", help="Comma-separated ticker list")
+    parser.add_argument("--tickers", type=str, default="SPX,NDX,V,MA,PYPL", help="Comma-separated ticker list")
     parser.add_argument("--output", type=Path, default=DEFAULT_OUTPUT, help="Output JSON path")
     parser.add_argument("--dry-run", action="store_true", help="Fetch and print summary without writing file")
     args = parser.parse_args()

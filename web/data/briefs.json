@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-29",
   "briefs": {
     "V": {
       "ticker": "V",
@@ -249,6 +249,131 @@
           "Operating cash flow declines YoY for a second straight quarter while CapEx keeps rising fast.",
           "U.S. GDV drops below 4% or geopolitical disruptions further weigh on cross-border travel.",
           "Court rejects MDL 1720 settlement, locking in a 2027 federal antitrust trial."
+        ]
+      }
+    },
+    "PYPL": {
+      "ticker": "PYPL",
+      "report_title": "PayPal (PYPL) 财报电话会深度解读与前瞻简报",
+      "report_title_en": "PayPal (PYPL) Earnings Call Deep Dive & Preview Brief",
+      "executive_takeaway": "PayPal 当前呈现典型的“深度价值转型期”画像：TTM 营收 $34.30B、自由现金流 $6.30B（转化率 133.2%），股价 $56.81 对应仅 10.82 倍滚动 GAAP PE——不足 Visa/Mastercard 估值的三分之一。Q3 2026 业绩稳中有升（Non-GAAP EPS $1.45，Venmo 借记卡 +55%+，股本降至 8.58 亿股），但核心品牌结账仅增 1%–2% 且受欧盟小额免税调整拖累，2027 年将是新 CEO Enrique Lores 检验转型成色的关键再投资年。",
+      "executive_takeaway_en": "PayPal profiles as a classic deep-value turnaround: $34.30B TTM revenue and $6.30B FCF (133.2% conversion) trade at just 10.82x trailing GAAP P/E ($56.81)—under one-third of Visa/Mastercard's multiple. Q3 2026 beat on Non-GAAP EPS ($1.45) with Venmo Debit Card MAAs up 55%+ and share count cut to 858M, yet 1%–2% branded checkout growth and EU de minimis headwinds make 2027 a pivotal execution year under CEO Enrique Lores.",
+      "kpis": [
+        {
+          "label": "Q3 净营收",
+          "label_en": "Q3 Net Revenue",
+          "value": "$8.58B",
+          "delta": "+2% YoY",
+          "period": "Q3 2026"
+        },
+        {
+          "label": "Q3 Non-GAAP EPS",
+          "label_en": "Q3 Non-GAAP EPS",
+          "value": "$1.45",
+          "delta": "+8% YoY",
+          "period": "Q3 2026"
+        },
+        {
+          "label": "总支付额 (TPV)",
+          "label_en": "Total Payment Vol.",
+          "value": "$487.1B",
+          "delta": "+7% FXN",
+          "period": "Q3 2026"
+        },
+        {
+          "label": "Venmo 借记卡月活",
+          "label_en": "Venmo Debit MAAs",
+          "value": "6.7M",
+          "delta": "+55%+ YoY",
+          "period": "Q3 2026"
+        }
+      ],
+      "call_sections": [
+        {
+          "title": "品牌结账与企业收单结构拆解",
+          "title_en": "Branded Checkout & Braintree Mix",
+          "summary": "核心高毛利品牌结账增速仍处低位，美国市场环比改善但欧洲税改拖累整体弹性。",
+          "summary_en": "High-margin branded checkout held low single digits, with sequential U.S. gains offset by European tax rules.",
+          "bullets": [
+            "Q3 2026 总支付额 (TPV) 达 $487.1B（报告口径 +6%，恒定汇率 +7%），活跃账户 4.40 亿（环比增 160 万）。",
+            "在线品牌结账恒定汇率增速稳定在 1%–2%（连续第 4 季平稳），其中美国市场环比连续改善。",
+            "欧盟小额免税（de minimis）豁免取消拖累品牌结账增速约 70bp；管理层预计 Q4 处于 1%–2% 区间下沿。"
+          ],
+          "bullets_en": [
+            "Q3 2026 TPV reached $487.1B (+6% reported, +7% FXN); active accounts reached 440M (+1.6M QoQ).",
+            "Online branded checkout held 1%–2% FXN for four straight quarters, with sequential improvement in the U.S.",
+            "EU de minimis tax exemption changes weighed ~70bp on branded checkout; Q4 guided toward the lower end of 1%–2%."
+          ]
+        },
+        {
+          "title": "Venmo 变现、金融服务与 PYUSD 生态",
+          "title_en": "Venmo Monetization, Financial Services & PYUSD",
+          "summary": "Venmo 与高附加值金融服务成为最亮眼的第二增长引擎，稳定币跨境基建同步铺开。",
+          "summary_en": "Venmo and higher-margin financial services drove growth while PYUSD broadened global settlement reach.",
+          "bullets": [
+            "Venmo 实现连续第 8 个季度双位数 TPV 增长，人均收入（ARPA）双位数提升。",
+            "Venmo 借记卡月活账户达 670 万（同比大增 55%+），带动线下与日常高频支付转化。",
+            "金融服务（含 Pay Later 与高息余额）占比突破交易毛利美元（TM$）的 20%；PYUSD 稳定币已覆盖全球 70 个市场。"
+          ],
+          "bullets_en": [
+            "Venmo delivered its 8th consecutive double-digit TPV growth quarter with double-digit ARPA expansion.",
+            "Venmo Debit Card reached 6.7M monthly active accounts (+55%+ YoY), capturing everyday offline spend.",
+            "Financial services (Pay Later, balances) exceeded 20% of TM$; PYUSD expanded to 70 global markets."
+          ]
+        },
+        {
+          "title": "CEO 重塑战略、降本计划与资本回报",
+          "title_en": "CEO Turnaround, Cost Plan & Capital Return",
+          "summary": "Enrique Lores 接任后严控费用、加速回购缩股，同时把 2027 年定位为产品再投资年。",
+          "summary_en": "CEO Enrique Lores emphasized disciplined execution and buybacks while earmarking 2027 for reinvestment.",
+          "bullets": [
+            "上调 FY2026 指引：Non-GAAP EPS 约 $5.60，调整后自由现金流上调至至少 $6.5B。",
+            "推进多年期结构性降本计划（目标节约超 $1.5B），计划 2-3 年滚动优化约 20% 人员；Q3 Non-GAAP 营业利润率升至 18.8%。",
+            "高强度回购推动稀释股本同比双位数下降至 8.58 亿股，并维持常规股息回馈股东。"
+          ],
+          "bullets_en": [
+            "Raised FY2026 guidance: Non-GAAP EPS ~$5.60 and adjusted FCF at least $6.5B.",
+            "Executing $1.5B+ structural cost plan (rolling ~20% headcount reduction); Q3 Non-GAAP op margin ticked up to 18.8%.",
+            "Heavy buybacks reduced diluted share count double digits YoY to 858M alongside a regular dividend."
+          ]
+        },
+        {
+          "title": "电话会遗留问题与核心雷点",
+          "title_en": "Open Questions & Key Risk Overhangs",
+          "summary": "估值已高度反映悲观预期，核心风险在于品牌结账失速与低毛利结构持续摊薄利润率。",
+          "summary_en": "Low multiples price in skepticism; the main risks are stalling branded checkout and ongoing take-rate mix dilution.",
+          "bullets": [
+            "Apple Pay、Stripe 与 Block 在线结账竞争持续加剧，Fastlane 能否把访客结账转化率拉升为可见营收增量仍待验证。",
+            "重组费用拉低 Q3 GAAP 营业利润率 173bp 至 16.3%，需关注 2027 年再投资开支是否吞噬降本红利。",
+            "Braintree 企业收单低取费率占比上升，若交易毛利美元（TM$）增速进一步放缓将延长估值修复周期。"
+          ],
+          "bullets_en": [
+            "Competition from Apple Pay, Stripe, and Block remains intense; Fastlane revenue lift requires clearer proof.",
+            "Restructuring trimmed Q3 GAAP op margin 173bp to 16.3%; watch whether 2027 reinvestment absorbs cost savings.",
+            "Enterprise Braintree mix shift pressures take rates; slower TM$ growth could prolong the value-trap overhang."
+          ]
+        }
+      ],
+      "next_earnings_deep": {
+        "bull_signals": [
+          "Q4 品牌结账增速守住或超出 1%–2% 区间上沿，Fastlane 商户采纳率明显加速。",
+          "2027 年指引在再投资背景下仍保持交易毛利美元（TM$）与 Non-GAAP EPS 正增长。",
+          "全年调整后 FCF 突破 $6.5B，并宣布新一轮高比例回购预算（维持股本加速缩减）。"
+        ],
+        "bull_signals_en": [
+          "Q4 branded checkout holds or beats the top of 1%–2% as Fastlane merchant adoption accelerates.",
+          "FY2027 outlook sustains positive TM$ and Non-GAAP EPS growth despite planned reinvestment.",
+          "FY2026 adjusted FCF exceeds $6.5B paired with strong 2027 share repurchase authorization."
+        ],
+        "bear_signals": [
+          "在线品牌结账增速滑落至 0% 附近甚至转负，证实高毛利钱包份额流失加速。",
+          "欧盟税改与竞争加剧导致交易毛利美元（TM$）同比转负或利润率指引显著下修。",
+          "重组与再投资费用超预期侵蚀现金流，全年 FCF 明显低于指引或放缓回购力度。"
+        ],
+        "bear_signals_en": [
+          "Branded checkout growth stalls near 0% or turns negative, confirming accelerated share loss.",
+          "EU tax drag and competition push TM$ negative YoY or prompt weaker margin guidance.",
+          "Higher restructuring/reinvestment spend erodes FCF below guidance or slows buyback pace."
         ]
       }
     }

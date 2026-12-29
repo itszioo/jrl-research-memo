@@ -2217,9 +2217,9 @@ code {
 
   .ticker-tabs {
     display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: repeat(5, minmax(0, 1fr));
     width: 100%;
-    gap: 6px;
+    gap: 4px;
     padding: 0;
     overflow-x: visible;
   }
@@ -2227,9 +2227,9 @@ code {
   .ticker-tab {
     width: 100%;
     text-align: center;
-    padding: 8px 4px;
+    padding: 8px 2px;
     min-height: 36px;
-    font-size: 13px;
+    font-size: 12px;
     border: 1px solid var(--border-hairline);
     border-bottom-width: 2px;
   }

@@ -1263,5 +1263,301 @@
         ]
       }
     }
+  },
+  {
+    "ticker": "PYPL",
+    "name": "贝宝 (PayPal Holdings)",
+    "chain_layer": "全球数字钱包与在线支付平台 / 结账基础设施",
+    "updated_at": "2026-12-28",
+    "one_line_summary": "TTM营收343亿、FCF 63亿对应10.82倍深度价值PE；Venmo与回购托底，但品牌结账仅增1%-2%。",
+    "metrics": [
+      {
+        "label": "TTM 净营收 (Net Revenue)",
+        "value": 34.3,
+        "unit": "USD Billion",
+        "period": "TTM (至2026-09-30)",
+        "source_file": "PYPL_2026_public_sources.md",
+        "source_quote": "PayPal TTM through Q3 2026 (12 months ended Sep 30, 2026; SEC Form 10-K/10-Q via Macrotrends & Stock Analysis): TTM Net Revenue reached $34.30 billion ($34,295 million; Q3 2026 single-quarter $8.58B, +2% YoY / +1% FXN).",
+        "label_en": "TTM Net Revenue"
+      },
+      {
+        "label": "TTM GAAP 营业利润率 (Operating Margin)",
+        "value": 16.99,
+        "unit": "%",
+        "period": "TTM (至2026-09-30)",
+        "source_file": "PYPL_2026_public_sources.md",
+        "source_quote": "PayPal TTM through Q3 2026 (12 months ended Sep 30, 2026; SEC Form 10-K/10-Q via Macrotrends): TTM GAAP Operating Margin was 16.99% (TTM GAAP operating income $5.828 billion on $34.295 billion revenue; Q3 2026 single-quarter GAAP 16.3% / Non-GAAP 18.8%).",
+        "label_en": "TTM GAAP Operating Margin"
+      },
+      {
+        "label": "TTM 经营现金流 (Operating Cash Flow)",
+        "value": 7.09,
+        "unit": "USD Billion",
+        "period": "TTM (至2026-09-30)",
+        "source_file": "PYPL_2026_public_sources.md",
+        "source_quote": "PayPal TTM through Q3 2026 (12 months ended Sep 30, 2026; SEC Form 10-K/10-Q via Stock Analysis): TTM Operating Cash Flow was $7.09 billion ($7,093 million).",
+        "label_en": "TTM Operating Cash Flow"
+      },
+      {
+        "label": "TTM 自由现金流 (Free Cash Flow)",
+        "value": 6.3,
+        "unit": "USD Billion",
+        "period": "TTM (至2026-09-30)",
+        "source_file": "PYPL_2026_public_sources.md",
+        "source_quote": "PayPal TTM through Q3 2026 (12 months ended Sep 30, 2026; SEC Form 10-K/10-Q via GuruFocus & Stock Analysis): TTM Free Cash Flow reached $6.30 billion ($6,299 million = $7,093M TTM OCF minus $794M TTM CapEx; FCF conversion 133.2% of GAAP Net Income).",
+        "label_en": "TTM Free Cash Flow"
+      },
+      {
+        "label": "TTM 资本开支 (CapEx)",
+        "value": 0.79,
+        "unit": "USD Billion",
+        "period": "TTM (至2026-09-30)",
+        "source_file": "PYPL_2026_public_sources.md",
+        "source_quote": "PayPal TTM through Q3 2026 (12 months ended Sep 30, 2026; SEC Form 10-K/10-Q via Finbox): TTM Capital Expenditures (CapEx) were $0.79 billion ($794 million, or 2.3% of TTM revenue; Q3 2026 single-quarter ~$161M).",
+        "label_en": "TTM CapEx"
+      },
+      {
+        "label": "TTM GAAP 净利润 (Net Income)",
+        "value": 4.73,
+        "unit": "USD Billion",
+        "period": "TTM (至2026-09-30)",
+        "source_file": "PYPL_2026_public_sources.md",
+        "source_quote": "PayPal TTM through Q3 2026 (12 months ended Sep 30, 2026; SEC Form 10-K/10-Q via Macrotrends & Stock Analysis): TTM GAAP Net Income reached $4.73 billion ($4,727 million; TTM GAAP Diluted EPS ~$5.25; Q3 2026 GAAP EPS $1.25 / Non-GAAP EPS $1.45).",
+        "label_en": "TTM GAAP Net Income"
+      },
+      {
+        "label": "收盘股价 (Close Price)",
+        "value": 56.81,
+        "unit": "USD",
+        "period": "2026-12-28",
+        "source_file": "PYPL_2026_public_sources.md",
+        "source_quote": "Market Data (December 28, 2026, Yahoo Finance query1 completed regular close): PayPal (NASDAQ: PYPL) closed at $56.81 (-$0.36 / -0.63% vs. Dec 24 close of $57.17; volume 4,923,500).",
+        "label_en": "Closing Stock Price"
+      },
+      {
+        "label": "滚动市盈率 (Trailing GAAP P/E)",
+        "value": 10.82,
+        "unit": "x",
+        "period": "2026-12-28",
+        "source_file": "PYPL_2026_public_sources.md",
+        "source_quote": "Valuation Basis (December 28, 2026, SEC TTM GAAP EPS basis): Trailing GAAP P/E = 10.82x ($56.81 Dec 28 close divided by $5.25 TTM GAAP diluted EPS).",
+        "label_en": "Trailing GAAP P/E"
+      }
+    ],
+    "series": [
+      {
+        "period": "2025-Q1",
+        "actual_value": 7.79,
+        "metric_name": "季度净营收 (USD Billion)",
+        "metric_name_en": "Quarterly Net Revenue (USD Billion)"
+      },
+      {
+        "period": "2025-Q2",
+        "actual_value": 8.29,
+        "metric_name": "季度净营收 (USD Billion)",
+        "metric_name_en": "Quarterly Net Revenue (USD Billion)"
+      },
+      {
+        "period": "2025-Q3",
+        "actual_value": 8.42,
+        "metric_name": "季度净营收 (USD Billion)",
+        "metric_name_en": "Quarterly Net Revenue (USD Billion)"
+      },
+      {
+        "period": "2025-Q4",
+        "actual_value": 8.68,
+        "metric_name": "季度净营收 (USD Billion)",
+        "metric_name_en": "Quarterly Net Revenue (USD Billion)"
+      },
+      {
+        "period": "2026-Q1",
+        "actual_value": 8.35,
+        "metric_name": "季度净营收 (USD Billion)",
+        "metric_name_en": "Quarterly Net Revenue (USD Billion)"
+      },
+      {
+        "period": "2026-Q2",
+        "actual_value": 8.68,
+        "metric_name": "季度净营收 (USD Billion)",
+        "metric_name_en": "Quarterly Net Revenue (USD Billion)"
+      },
+      {
+        "period": "2026-Q3",
+        "actual_value": 8.58,
+        "metric_name": "季度净营收 (USD Billion)",
+        "metric_name_en": "Quarterly Net Revenue (USD Billion)"
+      }
+    ],
+    "perspectives": {
+      "buffett": {
+        "name": "巴菲特",
+        "subtitle": "价值与护城河 · 安全边际核查",
+        "status": "watch",
+        "reason": "10.82倍PE与63亿美元TTM自由现金流极具性价比，但16.99%营业利润率远低于Visa/MA且面临Apple Pay等钱包竞争，护城河宽窄待观察。",
+        "source_prompt": "sou350121/investment-masters-handbook/investors/warren_buffett.md",
+        "name_en": "Warren Buffett",
+        "subtitle_en": "Moats & Intrinsic Value · Margin of Safety",
+        "reason_en": "10.82x P/E and $6.30B TTM FCF look cheap, but 16.99% margin lags Visa/MA and Apple Pay competition keeps moat durability on watch."
+      },
+      "duan_yongping": {
+        "name": "段永平",
+        "subtitle": "本分与商业模式 · 自由现金流核查",
+        "status": "watch",
+        "reason": "TTM FCF转化率133.2%且持续大额回购减股本，商业模式扎实；但品牌结账增速仅1%-2%且CEO更迭重组，需观察新团队能否恢复核心产品力。",
+        "source_prompt": "sou350121/investment-masters-handbook/investors/duan_yongping.md",
+        "name_en": "Duan Yongping",
+        "subtitle_en": "Benfen & Business Model · Free Cash Flow",
+        "reason_en": "133.2% FCF conversion and aggressive buybacks shine, yet 1%-2% branded checkout growth and CEO transition require proof of product renewal."
+      },
+      "munger": {
+        "name": "芒格",
+        "subtitle": "逆向思维 · 心理偏误与均值回归",
+        "status": "watch",
+        "reason": "低估值容易诱发“烟蒂股”幻觉：Braintree低费率占比抬升与欧盟小额免税调整压制取费率，若2027再投资期仍难提速，存在价值陷阱风险。",
+        "source_prompt": "sou350121/investment-masters-handbook/investors/charlie_munger.md",
+        "name_en": "Charlie Munger",
+        "subtitle_en": "Inversion · Biases & Mean Reversion",
+        "reason_en": "Low multiples risk value-trap bias: Braintree mix shift and EU de minimis rules pressure take rates; 2027 reinvestment must lift core growth."
+      },
+      "michael_burry": {
+        "name": "迈克尔·伯里",
+        "subtitle": "大空头原型 · 逆向与泡沫核查",
+        "status": "pass",
+        "reason": "与35倍PE的Visa/MA形成鲜明反差：股价56.81美元仅对应10.82倍滚动PE、TTM FCF达63亿美元且稀释股本缩减至8.58亿股，具备典型深度价值安全垫。",
+        "source_prompt": "sou350121/investment-masters-handbook/investors/michael_burry.md",
+        "name_en": "Michael Burry",
+        "subtitle_en": "Contrarian · Bubble & Stress-Test Review",
+        "reason_en": "Sharp contrast to 35x V/MA: at $56.81 (10.82x P/E) with $6.30B FCF and shrinking share count (858M), deep-value margin of safety is compelling."
+      },
+      "ray_dalio": {
+        "name": "瑞·达利欧",
+        "subtitle": "桥水创始人 · 周期与风险分散",
+        "status": "insufficient",
+        "reason": "10Y美债5.02%、实际利率2.87%叠加核心CPI 2.9%对中小电商与分期信贷形成考验；但底稿缺BNPL/Pay Later坏账率与逾期周期数据，暂保留证据不足。",
+        "source_prompt": "jazzqi/ray-dalio-skill + sou350121/investment-masters-handbook/investors/ray_dalio.md",
+        "name_en": "Ray Dalio",
+        "subtitle_en": "Bridgewater · Macro Cycles & Risk Parity",
+        "reason_en": "5.02% 10Y yield, 2.87% real yield and 2.9% core CPI test e-commerce credit; BNPL/Pay Later delinquency and loss data are absent."
+      }
+    },
+    "falsification_rules": [
+      "核心结账失速证伪：在线品牌结账（Branded Checkout）恒定汇率 TPV 增速连续两季跌至 0% 或转负，说明核心高毛利钱包护城河持续流失。",
+      "交易毛利侵蚀证伪：受 Braintree 低费率结构冲击与欧盟税改影响，交易毛利美元（TM$）连续两季同比下滑或 Non-GAAP 营业利润率跌破 16%。",
+      "现金流与资本回报失效：年度自由现金流跌破 45 亿美元，或管理层暂停高强度回购并转向大额低回报并购，削弱 10.8 倍估值下的安全垫。"
+    ],
+    "name_en": "PayPal Holdings, Inc.",
+    "chain_layer_en": "Global Digital Wallet & Online Checkout Platform",
+    "one_line_summary_en": "TTM $34.30B revenue & $6.30B FCF at deep-value 10.82x P/E; Venmo & buybacks cushion 1%-2% branded checkout growth.",
+    "falsification_rules_en": [
+      "Core checkout stall: Online branded checkout FXN TPV growth falls to 0% or negative for two consecutive quarters, confirming wallet share loss.",
+      "Margin dollar erosion: Transaction margin dollars (TM$) decline YoY for two straight quarters or Non-GAAP operating margin drops below 16%.",
+      "FCF & buyback failure: Annual FCF slips below $4.5B or management halts share repurchases for low-return M&A, eroding the 10.8x P/E cushion."
+    ],
+    "earnings_intel": {
+      "next_earnings": {
+        "quarter": "Q4 & FY2026",
+        "date": "2027-02-02",
+        "date_status": "confirmed",
+        "session": "美股盘前（已官宣）",
+        "session_en": "Before Market Open (Confirmed)",
+        "call_note": "管理层指引 Q4 品牌结账增速位于 1%–2% 区间下沿。",
+        "call_note_en": "Management expects Q4 branded checkout near lower end of 1%–2% range.",
+        "watchpoints": [
+          "品牌结账能否守住 1%–2% 正增长及欧盟小额免税影响是否见底",
+          "新任 CEO Enrique Lores 对 2027 “再投资年”的利润率与降本指引",
+          "全年调整后 FCF 是否兑现 ≥$6.5B 及 2027 年回购预算规模"
+        ],
+        "watchpoints_en": [
+          "Whether branded checkout holds 1%–2% growth as EU de minimis drag stabilizes",
+          "CEO Enrique Lores' 2027 reinvestment-year margin and cost-saving outlook",
+          "Delivery of ≥$6.5B FY26 adjusted FCF and 2027 buyback authorization pace"
+        ]
+      },
+      "last_call": {
+        "title": "Q3 2026 财报电话会",
+        "title_en": "Q3 2026 Earnings Call",
+        "date": "2026-10-27",
+        "source_file": "PYPL_2026_public_sources.md",
+        "highlights": [
+          "Q3 净营收 $8.58B (+2% YoY)，Non-GAAP EPS $1.45 (+8%，超预期)，GAAP EPS $1.25（受重组费用影响）。",
+          "总支付额 TPV $487.1B (+6% YoY / +7% FXN)，活跃账户 4.40 亿（环比 +160 万）。",
+          "Venmo 连续第 8 季双位数 TPV 增长，Venmo 借记卡月活达 670 万（同比 +55%+）。",
+          "上调 FY26 Non-GAAP EPS 指引至 ~$5.60、调整后 FCF 至 ≥$6.5B；稀释股本降至 8.58 亿股。"
+        ],
+        "highlights_en": [
+          "Q3 net revenue $8.58B (+2% YoY), Non-GAAP EPS $1.45 (+8% beat), GAAP EPS $1.25 (restructuring drag).",
+          "TPV reached $487.1B (+6% YoY / +7% FXN); active accounts rose to 440M (+1.6M QoQ).",
+          "Venmo logged 8th straight double-digit TPV quarter; Debit Card MAAs hit 6.7M (+55%+ YoY).",
+          "Raised FY26 Non-GAAP EPS guide to ~$5.60 and adj. FCF to ≥$6.5B; diluted shares down to 858M."
+        ]
+      },
+      "lookback_12m": {
+        "period": "2025-12 至 2026-12",
+        "period_en": "Dec 2025 – Dec 2026",
+        "source_file": "PYPL_2026_public_sources.md",
+        "items": [
+          {
+            "date": "2026-02",
+            "category": "管理层变动",
+            "category_en": "Leadership",
+            "event": "02-03 官宣 Enrique Lores 接替 Alex Chriss 出任总裁兼 CEO（03-01 生效）。",
+            "event_en": "Named Enrique Lores to succeed Alex Chriss as President & CEO (announced Feb 3, effective Mar 1).",
+            "status": "realized",
+            "status_label": "已兑现 · 已交割",
+            "status_label_en": "Completed",
+            "outcome": "战略重心转向纪律执行与成本重塑，并将 2027 年定位为产品再投资年。",
+            "outcome_en": "Refocused on execution discipline and cost restructuring; framed 2027 as an investment year."
+          },
+          {
+            "date": "2026",
+            "category": "裁员与重组",
+            "category_en": "Restructuring",
+            "event": "推进超 $1.5B 多年期结构性降本计划，2-3 年内滚动优化约 20% 员工规模。",
+            "event_en": "Executing $1.5B+ multi-year structural cost plan including rolling ~20% headcount reduction.",
+            "status": "partial",
+            "status_label": "进行中 · 已计提",
+            "status_label_en": "In Progress",
+            "outcome": "重组费用短期压低 Q3 GAAP 营业利润率 173bp 至 16.3%，但 Non-GAAP 升至 18.8%。",
+            "outcome_en": "Restructuring trimmed Q3 GAAP op margin by 173bp to 16.3%, while Non-GAAP rose to 18.8%."
+          },
+          {
+            "date": "2026-10",
+            "category": "增长雷点",
+            "category_en": "Growth Risk",
+            "event": "品牌结账增速停留在 1%–2% 低位，叠加欧盟小额免税调整拖累约 70bp。",
+            "event_en": "Branded checkout stuck at 1%–2% FXN with ~70bp drag from EU de minimis tax changes.",
+            "status": "realized",
+            "status_label": "已显现 · 持续承压",
+            "status_label_en": "Observed · Pressure",
+            "outcome": "Q4 仍看区间下沿，若 Fastlane/Venmo 难对冲，估值修复周期将被拉长。",
+            "outcome_en": "Q4 guided near low end; unless Fastlane/Venmo offset, re-rating could remain slow."
+          },
+          {
+            "date": "2026",
+            "category": "产品与稳定币",
+            "category_en": "Product & PYUSD",
+            "event": "Venmo 借记卡月活达 670 万（+55%+）；PYUSD 稳定币拓展至全球 70 个市场。",
+            "event_en": "Venmo Debit Card hit 6.7M MAAs (+55%+ YoY); PYUSD expanded across 70 global markets.",
+            "status": "realized",
+            "status_label": "已兑现 · 放量中",
+            "status_label_en": "Scaling",
+            "outcome": "Venmo 连续 8 季双位数 TPV 增长，金融服务贡献交易毛利美元超 20%。",
+            "outcome_en": "Venmo marked 8 straight double-digit TPV quarters; financial services topped 20% of TM$."
+          },
+          {
+            "date": "2026-10",
+            "category": "股东回报",
+            "category_en": "Capital Return",
+            "event": "高强度回购令稀释股本同比双位数降至 8.58 亿股，并维持常规股息；调整后 FCF 指引升至 ≥$6.5B。",
+            "event_en": "Aggressive buybacks cut diluted shares double digits to 858M with regular dividend; adj. FCF ≥$6.5B.",
+            "status": "realized",
+            "status_label": "已兑现 · 持续执行",
+            "status_label_en": "Executed",
+            "outcome": "约 10.82 倍滚动 PE 配高自由现金流回报，构筑厚实的估值安全垫。",
+            "outcome_en": "10.82x trailing P/E backed by strong FCF buybacks establishes a deep-value floor."
+          }
+        ]
+      }
+    }
   }
 ]
