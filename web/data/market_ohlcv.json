@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2027-01-01 02:58:48",
+  "updated_at": "2027-01-02 02:47:46",
   "tickers": {
     "SPX": {
       "ticker": "SPX",
@@ -12,7 +12,7 @@
       "latest_close": 7265.61,
       "prev_close": 7331.44,
       "change_pct": -0.9,
-      "latest_volume": 2139651000,
+      "latest_volume": 4319710000,
       "bars": [
         {
           "date": "2026-10-07",
@@ -492,7 +492,7 @@
           "high": 7322.6,
           "low": 7217.92,
           "close": 7265.61,
-          "volume": 2139651000
+          "volume": 4319710000
         }
       ]
     },
@@ -506,7 +506,7 @@
       "latest_close": 27264.36,
       "prev_close": 27555.18,
       "change_pct": -1.06,
-      "latest_volume": 1052304000,
+      "latest_volume": 6931840000,
       "bars": [
         {
           "date": "2026-10-07",
@@ -986,7 +986,7 @@
           "high": 27536.72,
           "low": 27027.94,
           "close": 27264.36,
-          "volume": 1052304000
+          "volume": 6931840000
         }
       ]
     },
